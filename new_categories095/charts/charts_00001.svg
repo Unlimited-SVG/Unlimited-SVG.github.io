@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956">
+  <defs>
+    <linearGradient id="page" x2="0" y2="1">
+      <stop stop-color="#f9fbfd"/>
+      <stop offset="1" stop-color="#f5f7fa"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-3%" width="110%" height="108%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#25364b" flood-opacity=".09"/>
+    </filter>
+    <filter id="buttonShadow" x="-50%" y="-40%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#8491a2" flood-opacity=".13"/>
+    </filter>
+    <pattern id="rowBands" width="546" height="76" patternUnits="userSpaceOnUse" x="166" y="37">
+      <rect x="0" y="38" width="546" height="38" fill="#fafafa"/>
+    </pattern>
+    <g id="toolButton">
+      <rect width="34" height="34" rx="6" fill="#fff" stroke="#edf0f4" stroke-width=".7" filter="url(#buttonShadow)"/>
+    </g>
+    <g id="infoIcon">
+      <circle r="5" fill="#008cff"/>
+      <circle cy="-2.5" r=".65" fill="#fff"/>
+      <path d="M0-1V3" stroke="#fff" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <rect width="800" height="956" fill="url(#page)"/>
+    <rect x="7" y="7" width="786" height="942" rx="6" fill="#fff" stroke="#edf0f3" stroke-width=".7" filter="url(#cardShadow)"/>
+  </g>
+
+  <g id="chart-background">
+    <rect x="166" y="37" width="546" height="722" fill="url(#rowBands)"/>
+    <path d="M257 37V759M348 37V759M439 37V759M529 37V759M620 37V759M712 37V759" fill="none" stroke="#d5d5d5" stroke-width="1" stroke-dasharray="1 2"/>
+  </g>
+
+  <g id="data-bars" fill="#2878e1">
+    <rect x="166" y="43" width="472" height="26"/>
+    <rect x="166" y="81" width="465" height="26"/>
+    <rect x="166" y="119" width="431" height="26"/>
+    <rect x="166" y="157" width="425" height="26"/>
+    <rect x="166" y="195" width="419" height="26"/>
+    <rect x="166" y="233" width="416" height="26"/>
+    <rect x="166" y="271" width="410" height="26"/>
+    <rect x="166" y="309" width="393" height="26"/>
+    <rect x="166" y="347" width="353" height="26"/>
+    <rect x="166" y="385" width="351" height="26"/>
+    <rect x="166" y="423" width="335" height="26"/>
+    <rect x="166" y="461" width="318" height="26"/>
+    <rect x="166" y="499" width="312" height="26"/>
+    <rect x="166" y="537" width="299" height="26"/>
+    <rect x="166" y="575" width="228" height="26"/>
+    <rect x="166" y="613" width="224" height="26"/>
+    <rect x="166" y="651" width="223" height="26"/>
+    <rect x="166" y="689" width="207" height="26"/>
+    <rect x="166" y="727" width="109" height="26"/>
+  </g>
+
+  <g id="category-labels" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing=".25" fill="#555" text-anchor="end">
+    <text x="154" y="60">Melilla</text>
+    <text x="154" y="98">Community of Madrid</text>
+    <text x="154" y="136">La Rioja</text>
+    <text x="154" y="174">Castile and Leon</text>
+    <text x="154" y="212">Navarre</text>
+    <text x="154" y="250">Castile la Mancha</text>
+    <text x="154" y="288">Aragon</text>
+    <text x="154" y="326">Basque Country</text>
+    <text x="154" y="364">Region of Valencia</text>
+    <text x="154" y="402">Catalonia</text>
+    <text x="154" y="440">Murcia</text>
+    <text x="154" y="478">Extremadura</text>
+    <text x="154" y="516">Ceuta</text>
+    <text x="154" y="554">Andalusia</text>
+    <text x="154" y="592">Asturias</text>
+    <text x="154" y="630">Cantabria</text>
+    <text x="154" y="668">Balearic Islands</text>
+    <text x="154" y="706">Galicia</text>
+    <text x="154" y="744">Canary Islands</text>
+  </g>
+
+  <g id="value-labels" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" letter-spacing=".3" fill="#505050">
+    <text x="644" y="60">10 402</text>
+    <text x="637" y="98">10 237</text>
+    <text x="603" y="136">9 482</text>
+    <text x="597" y="174">9 358</text>
+    <text x="591" y="212">9 234</text>
+    <text x="588" y="250">9 151</text>
+    <text x="582" y="288">9 022</text>
+    <text x="565" y="326">8 660</text>
+    <text x="525" y="364">7 783</text>
+    <text x="523" y="402">7 724</text>
+    <text x="507" y="440">7 386</text>
+    <text x="490" y="478">7 004</text>
+    <text x="484" y="516">6 861</text>
+    <text x="471" y="554">6 575</text>
+    <text x="400" y="592">5 015</text>
+    <text x="396" y="630">4 939</text>
+    <text x="395" y="668">4 919</text>
+    <text x="379" y="706">4 553</text>
+    <text x="281" y="744">2 391</text>
+  </g>
+
+  <g id="axes">
+    <path d="M166.5 37V759" stroke="#303030" stroke-width="1"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing=".4" fill="#727272" text-anchor="middle">
+      <text x="167" y="778">0</text>
+      <text x="258" y="778">2 000</text>
+      <text x="349" y="778">4 000</text>
+      <text x="440" y="778">6 000</text>
+      <text x="530" y="778">8 000</text>
+      <text x="622" y="778">10 000</text>
+      <text x="695" y="778">12 000</text>
+      <text x="439.5" y="797">Infections every 100,000 people</text>
+    </g>
+  </g>
+
+  <g id="toolbar" fill="#bec8d5">
+    <g transform="translate(746 20)">
+      <use href="#toolButton"/>
+      <path d="M17 9.5l2.1 4.3 4.8.7-3.5 3.4.8 4.8-4.2-2.3-4.3 2.3.8-4.8-3.4-3.4 4.7-.7z"/>
+    </g>
+    <g transform="translate(746 62)">
+      <use href="#toolButton"/>
+      <path d="M17 10c-3 0-4.4 2.5-4.4 5.2v3.4l-1.7 2.3v1h12.2v-1l-1.7-2.3v-3.4c0-2.7-1.4-5.2-4.4-5.2z"/>
+      <path d="M15.2 22.7c.1 2.6 3.5 2.6 3.6 0zM16 9h2v2h-2z"/>
+    </g>
+    <g transform="translate(746 104)">
+      <use href="#toolButton"/>
+      <path d="M15.5 11.5h3l.5 1.8 1.3.7 1.8-.5 1.5 2.6-1.3 1.3v1.4l1.3 1.3-1.5 2.6-1.8-.5-1.3.7-.5 1.6h-3l-.5-1.6-1.3-.7-1.8.5-1.5-2.6 1.3-1.3v-1.4l-1.3-1.3 1.5-2.6 1.8.5 1.3-.7z"/>
+      <circle cx="17" cy="18.1" r="2.2" fill="#fff"/>
+    </g>
+    <g transform="translate(746 146)">
+      <use href="#toolButton"/>
+      <path d="M14 17l7-4M14 17l7 4" fill="none" stroke="#bec8d5" stroke-width="1.8"/>
+      <circle cx="13.5" cy="17" r="2.6"/>
+      <circle cx="20.5" cy="13" r="2.6"/>
+      <circle cx="20.5" cy="21" r="2.6"/>
+    </g>
+    <g transform="translate(746 188)">
+      <use href="#toolButton"/>
+      <path d="M11 11h5v6.5c0 2.6-1.5 4.2-4 4.6v-2.3c1.4-.3 1.8-1.1 1.8-2.8H11zm7 0h5v6.5c0 2.6-1.5 4.2-4 4.6v-2.3c1.4-.3 1.8-1.1 1.8-2.8H18z"/>
+    </g>
+    <g transform="translate(746 230)">
+      <use href="#toolButton"/>
+      <path d="M13 11.5h8v5h-8z" fill="none" stroke="#bec8d5" stroke-width="1"/>
+      <path d="M12 15.5h10c1 0 1.5.6 1.5 1.5v5h-3v-2h-7v2h-3v-5c0-.9.5-1.5 1.5-1.5z"/>
+      <path d="M13 19h8v4h-8z" fill="#fff" stroke="#bec8d5" stroke-width="1"/>
+      <circle cx="21.5" cy="17.5" r=".6" fill="#fff"/>
+    </g>
+  </g>
+
+  <g id="collapse-control">
+    <rect x="295.5" y="837.5" width="169" height="36" rx="2" fill="#f4f9fe" stroke="#0089ff"/>
+    <g fill="none" stroke="#0089ff" stroke-width="1">
+      <rect x="312" y="849.5" width="10.5" height="11" rx="1.5"/>
+      <path d="M314 855h6.5"/>
+    </g>
+    <text x="332.5" y="861" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing=".3" fill="#0085ff">Collapse statistic</text>
+  </g>
+
+  <g id="footer" font-family="Arial, Helvetica, sans-serif" font-size="11.5" letter-spacing=".15">
+    <use href="#infoIcon" x="32" y="919.5"/>
+    <text x="40" y="924" fill="#0085ff">Additional Information</text>
+    <text x="671" y="900" fill="#536d8c">© Statista 2021</text>
+    <path d="M762.5 891v10M763 892c3-2 5 2 9.5-.2v6c-4.5 2.2-6.5-2-9.5.2z" fill="#4f4f4f" stroke="#4f4f4f" stroke-width=".7"/>
+    <text x="688" y="924" fill="#0085ff">Show source</text>
+    <use href="#infoIcon" x="768" y="919.5"/>
+  </g>
+</svg>

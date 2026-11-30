@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1415" viewBox="0 0 2000 1415">
+  <defs>
+    <g id="zone-numerals" fill="#111" font-family="serif" font-size="24" text-anchor="middle">
+      <text x="197" y="26" textLength="10" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="562" y="26" textLength="10" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="899" y="26" textLength="10" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="1236" y="26" textLength="10" lengthAdjust="spacingAndGlyphs">4</text>
+      <text x="1572" y="26" textLength="10" lengthAdjust="spacingAndGlyphs">5</text>
+      <text x="1870" y="26" textLength="10" lengthAdjust="spacingAndGlyphs">6</text>
+    </g>
+    <g id="side-zone-letters" fill="#111" font-family="serif" font-size="24" text-anchor="middle">
+      <text x="1983" y="194" textLength="10" lengthAdjust="spacingAndGlyphs">A</text>
+      <text x="1983" y="548" textLength="10" lengthAdjust="spacingAndGlyphs">B</text>
+      <text x="1983" y="884" textLength="10" lengthAdjust="spacingAndGlyphs">C</text>
+      <text x="1983" y="1238" textLength="10" lengthAdjust="spacingAndGlyphs">D</text>
+    </g>
+  </defs>
+
+  <g id="sheet-border-and-frame" fill="none" stroke="#111" stroke-width="1.45">
+    <rect x="0.5" y="0.5" width="1999" height="1414" stroke-width="1"/>
+    <rect x="168" y="33.7" width="1798.3" height="1347"/>
+    <path d="M168 128H572.3V33.7"/>
+    <path d="M393.7 0V33.7M730.3 0V33.7M1066.9 0V67.5M1403.7 0V33.7M1740.5 0V33.7"/>
+    <path d="M393.7 1380.7V1415M730.3 1380.7V1415M1403.7 1380.7V1415M1740.5 1380.7V1415"/>
+    <path d="M0 370.6H168M0 707.3H202.1M1966.3 370.6H2000M1932.4 707.3H2000M1966.3 1044.2H2000"/>
+    <use href="#zone-numerals" stroke="none"/>
+    <g fill="#111" stroke="none" font-family="serif" font-size="24" text-anchor="middle">
+      <text x="197" y="1406" textLength="10" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="562" y="1406" textLength="10" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="1572" y="1406" textLength="10" lengthAdjust="spacingAndGlyphs">5</text>
+      <text x="1870" y="1406" textLength="10" lengthAdjust="spacingAndGlyphs">6</text>
+      <text x="84" y="194" textLength="10" lengthAdjust="spacingAndGlyphs">A</text>
+      <text x="84" y="548" textLength="10" lengthAdjust="spacingAndGlyphs">B</text>
+    </g>
+    <use href="#side-zone-letters" stroke="none"/>
+  </g>
+
+  <g id="isometric-view" fill="#fff" stroke="#000" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="isometric-outlines">
+      <path d="M224.7 588.1L701 313.1L1177.1 588.1V670.4L701 945.4L224.7 670.4Z"/>
+      <path d="M224.7 588.1L701 863.1L1177.1 588.1" fill="none"/>
+      <path d="M701 863.1V945.4" fill="none"/>
+
+      <path d="M819 449.1L1057 586.5C1067.5 592.5 1067.3 598.7 1057 602.7C1049.5 606.9 1039.3 605.4 1032.1 601.2L819 478.2Z"/>
+      <path d="M1058.6 588.1V600.9" fill="none"/>
+
+      <path d="M343.2 573.7C351.1 569.2 360.3 569.5 368.8 574.4L724.3 779.5C734.8 785.6 733.2 792.3 723.6 796.3C715.4 799.7 706.4 798.2 699.1 794L343.1 588.6C335.1 584 335.1 578.2 343.2 573.7Z"/>
+      <path d="M368.8 574.4V603.2M725.2 780.5V794.5" fill="none"/>
+
+      <path d="M549.7 427.1C549.7 383.8 610.1 348.9 684.4 348.9C758.9 348.9 819.1 383.8 819.1 427.1V578.3C819.1 621.4 758.9 656.3 684.4 656.3C610.1 656.3 549.7 621.4 549.7 578.3Z"/>
+      <ellipse cx="684.4" cy="427.1" rx="134.7" ry="77.8"/>
+
+      <path d="M600.1 407.7C600.1 380.8 637.9 359 684.4 359C730.9 359 768.6 380.8 768.6 407.7V427.1C768.6 454 730.9 475.8 684.4 475.8C637.9 475.8 600.1 454 600.1 427.1Z"/>
+      <ellipse cx="684.4" cy="407.7" rx="84.2" ry="48.7"/>
+
+      <path d="M617.1 298.1H751.7V407.1C751.7 428.7 721.6 446.2 684.4 446.2C647.2 446.2 617.1 428.7 617.1 407.1Z"/>
+      <path d="M617.1 336.9C617.1 358.5 647.2 376 684.4 376C721.6 376 751.7 358.5 751.7 336.9V346C751.7 367.5 721.6 382 684.4 382C647.2 382 617.1 367.5 617.1 346Z" fill="#000" stroke-width="3.5"/>
+      <ellipse cx="684.4" cy="298.1" rx="67.3" ry="39"/>
+    </g>
+    <g id="isometric-hidden-lines" fill="none" stroke-width="1.5" stroke-dasharray="9 5"/>
+    <g id="isometric-centerlines" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="20 5 3 5"/>
+    <g id="isometric-hatching"/>
+  </g>
+
+  <g id="dimensions" fill="none" stroke="#000" stroke-width="1"/>
+
+  <g id="annotations" fill="#111" font-family="'FangSong','STFangsong','Noto Serif CJK SC',serif" font-size="27">
+    <text x="1458" y="207" textLength="176" lengthAdjust="spacingAndGlyphs">158和大齿轮轴焊接</text>
+    <text x="1685" y="207" textLength="42" lengthAdjust="spacingAndGlyphs">X2组</text>
+    <text x="1458" y="237" textLength="187" lengthAdjust="spacingAndGlyphs">零件15和齿轮轴焊接</text>
+    <text x="1685" y="237" textLength="42" lengthAdjust="spacingAndGlyphs">X2组</text>
+  </g>
+
+  <g id="title-block-and-notes">
+    <g id="registration-block" fill="none" stroke="#111" stroke-width="1.15">
+      <path d="M0 847.2H168M0 880.9H168M0 934.8H168M0 968.4H168M0 1020.7H168M0 1054.4H168M0 1108.3H168M0 1142H168M0 1195.9H168M0 1229.6H168M0 1283.5H168M0 1317.2H168"/>
+    </g>
+    <g id="registration-text" fill="#111" font-family="'FangSong','STFangsong','Noto Serif CJK SC',serif" font-size="28">
+      <text x="47" y="876" textLength="84" lengthAdjust="spacingAndGlyphs">零件代号</text>
+      <text x="17" y="963" textLength="136" lengthAdjust="spacingAndGlyphs">借(通)用件登记</text>
+      <text x="42" y="1051" textLength="103" lengthAdjust="spacingAndGlyphs">旧底图总号</text>
+      <text x="34" y="1139" textLength="112" lengthAdjust="spacingAndGlyphs">底 图 总 号</text>
+      <text x="46" y="1226" textLength="82" lengthAdjust="spacingAndGlyphs">签　字</text>
+      <text x="47" y="1313" textLength="80" lengthAdjust="spacingAndGlyphs">日　期</text>
+    </g>
+
+    <g id="title-block-grid" fill="none" stroke="#111" stroke-width="1.6">
+      <path d="M1292.6 1380.7V1064.6H1966.3"/>
+      <path d="M1621.8 1064.6V1380.7M1292.6 1124.3H1966.3M1292.6 1252.6H1966.3M1292.6 1332.6H1966.3"/>
+      <path d="M1292.6 1191.9H1621.8M1467.8 1124.3V1252.6M1548.6 1124.3V1252.6"/>
+      <path d="M1336.4 1191.9V1252.6M1380.3 1191.9V1252.6M1424.1 1191.9V1252.6M1467.8 1332.6V1380.7"/>
+    </g>
+
+    <g id="title-block-text" fill="#111" font-family="'FangSong','STFangsong','Noto Serif CJK SC',serif" font-size="28">
+      <text x="1444" y="1106" textLength="41" lengthAdjust="spacingAndGlyphs">从轴</text>
+      <text x="1329" y="1172" textLength="112" lengthAdjust="spacingAndGlyphs">阶 段 标 记</text>
+      <text x="1489" y="1172" textLength="39" lengthAdjust="spacingAndGlyphs">质量</text>
+      <text x="1568" y="1172" textLength="39" lengthAdjust="spacingAndGlyphs">比例</text>
+      <text x="1567" y="1225" font-family="serif" font-size="25" textLength="30" lengthAdjust="spacingAndGlyphs">1:2</text>
+      <text x="1774" y="1196" font-family="serif" font-size="25" textLength="41" lengthAdjust="spacingAndGlyphs">S45C</text>
+      <text x="1775" y="1302" textLength="40" lengthAdjust="spacingAndGlyphs">调质</text>
+      <text x="1308" y="1370" textLength="149" lengthAdjust="spacingAndGlyphs">共　张　第　张</text>
+      <text x="1479" y="1369" textLength="40" lengthAdjust="spacingAndGlyphs">版本</text>
+      <text x="1641" y="1369" textLength="41" lengthAdjust="spacingAndGlyphs">替代</text>
+    </g>
+
+    <g id="drawing-notes" fill="#111" font-family="'FangSong','STFangsong','Noto Serif CJK SC',serif" font-size="28">
+      <text x="225" y="1165" textLength="267" lengthAdjust="spacingAndGlyphs">表面光洁无毛刺缺料锐角倒钝</text>
+      <text x="225" y="1196" textLength="255" lengthAdjust="spacingAndGlyphs">未标注公差按标准公差处理.</text>
+    </g>
+  </g>
+</svg>

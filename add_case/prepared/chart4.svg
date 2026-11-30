@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="524" viewBox="0 0 710 524" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="710" height="524"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(0 -92.939774983455) scale(0.693359375 0.69358041032429)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <path id="horizontal-tick" d="M0 134V125" fill="none" stroke="#8c8c8c" stroke-width="2"/>
+    <path id="vertical-tick" d="M0 134H10" fill="none" stroke="#8c8c8c" stroke-width="2"/>
+  </defs>
+
+  <g id="background">
+    <path fill="#fff" d="M0 134H1024V890H0Z"/>
+  </g>
+
+  <g id="panel-rules" fill="none" stroke="#d88b1c" stroke-width="4">
+    <path d="M26 210H1008"/>
+    <path d="M26 830H1008"/>
+  </g>
+
+  <g id="chart-title" fill="#080808" font-family="SimSun, Songti SC, Noto Serif CJK SC, serif" font-size="23">
+    <text x="29" y="189" font-size="32" font-weight="700" letter-spacing="2">图 2: 营业收入</text>
+  </g>
+
+  <g id="axes" font-size="23">
+    <g id="left-scale" fill="#292929" font-family="Times New Roman, serif" font-size="26" text-anchor="end">
+      <text x="93" y="252">1600</text>
+      <text x="93" y="299">1400</text>
+      <text x="93" y="346">1200</text>
+      <text x="93" y="394">1000</text>
+      <text x="93" y="442">800</text>
+      <text x="93" y="489">600</text>
+      <text x="93" y="537">400</text>
+      <text x="93" y="584">200</text>
+      <text x="93" y="633">0</text>
+    </g>
+    <g id="right-scale" fill="#292929" font-family="Times New Roman, serif" font-size="26" text-anchor="end">
+      <text x="985" y="252">120</text>
+      <text x="985" y="306">100</text>
+      <text x="972" y="360">80</text>
+      <text x="972" y="415">60</text>
+      <text x="972" y="470">40</text>
+      <text x="972" y="524">20</text>
+      <text x="957" y="580">0</text>
+      <text x="980" y="633">-20</text>
+    </g>
+    <g id="horizontal-axis">
+      <use href="#horizontal-tick" x="124" y="490"/>
+      <use href="#horizontal-tick" x="166" y="490"/>
+      <use href="#horizontal-tick" x="197" y="490"/>
+      <use href="#horizontal-tick" x="230" y="490"/>
+      <use href="#horizontal-tick" x="262" y="490"/>
+      <use href="#horizontal-tick" x="293" y="490"/>
+      <use href="#horizontal-tick" x="326" y="490"/>
+      <use href="#horizontal-tick" x="358" y="490"/>
+      <use href="#horizontal-tick" x="390" y="490"/>
+      <use href="#horizontal-tick" x="422" y="490"/>
+      <use href="#horizontal-tick" x="453" y="490"/>
+      <use href="#horizontal-tick" x="486" y="490"/>
+      <use href="#horizontal-tick" x="518" y="490"/>
+      <use href="#horizontal-tick" x="550" y="490"/>
+      <use href="#horizontal-tick" x="581" y="490"/>
+      <use href="#horizontal-tick" x="614" y="490"/>
+      <use href="#horizontal-tick" x="645" y="490"/>
+      <use href="#horizontal-tick" x="678" y="490"/>
+      <use href="#horizontal-tick" x="709" y="490"/>
+      <use href="#horizontal-tick" x="742" y="490"/>
+      <use href="#horizontal-tick" x="774" y="490"/>
+      <use href="#horizontal-tick" x="805" y="490"/>
+      <use href="#horizontal-tick" x="838" y="490"/>
+      <use href="#horizontal-tick" x="869" y="490"/>
+      <use href="#horizontal-tick" x="901" y="490"/>
+      <use href="#horizontal-tick" x="919" y="490"/>
+    </g>
+  </g>
+
+  <g id="business-sales-bars" fill="#c52b00">
+    <path d="M146 547H175V625H146Z"/>
+    <path d="M218 471H248V625H218Z"/>
+    <path d="M290 422H320V625H290Z"/>
+    <path d="M362 435H392V625H362Z"/>
+    <path d="M434 419H464V625H434Z"/>
+    <path d="M506 318H536V625H506Z"/>
+    <path d="M579 262H609V625H579Z"/>
+    <path d="M651 299H681V625H651Z"/>
+    <path d="M723 325H753V625H723Z"/>
+    <path d="M796 353H826V625H796Z"/>
+    <path d="M868 465H898V625H868Z"/>
+  </g>
+
+  <g id="business-sales-trend">
+    <path d="M159 552 233 304 306 494 378 596 450 545 522 437 596 524 668 600 740 591 812 597 884 515" fill="none" stroke="#d3a000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g id="vertical-scale" fill="#292929" font-family="Times New Roman, serif" font-size="26" text-anchor="end">
+    <text y="134" transform="translate(61 599) rotate(-48)">2016</text>
+    <text y="134" transform="translate(133 599) rotate(-48)">2017</text>
+    <text y="134" transform="translate(205 599) rotate(-48)">2018</text>
+    <text y="134" transform="translate(277 599) rotate(-48)">2019</text>
+    <text y="134" transform="translate(349 599) rotate(-48)">2020</text>
+    <text y="134" transform="translate(421 599) rotate(-48)">2021</text>
+    <text y="134" transform="translate(493 599) rotate(-48)">2022</text>
+    <text y="134" transform="translate(565 599) rotate(-48)">2023</text>
+    <text y="134" transform="translate(637 599) rotate(-48)">2024</text>
+    <text y="134" transform="translate(709 599) rotate(-48)">2025</text>
+    <text y="134" transform="translate(782 619) rotate(-48)">2026H1</text>
+  </g>
+
+  <g id="legend" font-size="23">
+    <path d="M191 776H241V793H191Z" fill="#c52b00"/>
+    <path d="M506 784H556" fill="none" stroke="#d3a000" stroke-width="7" stroke-linecap="round"/>
+    <g fill="#606060" font-family="SimSun, Songti SC, Noto Serif CJK SC, serif" font-size="29">
+      <text x="247" y="793">营业收入（亿元）</text>
+      <text x="563" y="793">营业收入同比（%，右轴）</text>
+    </g>
+  </g>
+
+  <g id="source-caption" font-size="23">
+    <text x="29" y="880" fill="#080808" font-family="KaiTi, STKaiti, Kaiti SC, Noto Serif CJK SC, serif" font-size="32" font-style="italic" letter-spacing="1">数据来源：<tspan font-family="Times New Roman, serif" font-size="35">Wind，西南证券整理</tspan></text>
+  </g>
+</svg>
+</g></g>
+</svg>

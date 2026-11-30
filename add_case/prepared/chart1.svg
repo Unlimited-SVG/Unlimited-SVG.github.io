@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="678" height="606" viewBox="0 0 678 606" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="678" height="606"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(0 -35.744401966139) scale(0.662109375 0.66193336974331)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b2b50"/>
+      <stop offset="1" stop-color="#0b2b50"/>
+    </linearGradient>
+    <path id="tick" d="M0 54V65" fill="none" stroke="#858585" stroke-width="2"/>
+    <path id="minorTick" d="M0 54V59" fill="none" stroke="#858585" stroke-width="2"/>
+    <path id="majorTick" d="M0 54V68" fill="none" stroke="#858585" stroke-width="2"/>
+  </defs>
+
+  <g id="background">
+    <path fill="#fff" d="M0 54H1024V970H0Z"/>
+  </g>
+
+  <g id="heading" font-size="24">
+    <text x="40" y="112" fill="#080808" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="34">图2: 优利德 2025 年上半年归母净利润同比增长 42.82%</text>
+    <path d="M40 128H1008" fill="none" stroke="#111" stroke-width="2"/>
+  </g>
+
+  <g id="legend" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="28" fill="#111">
+    <path fill="#0b2b50" d="M212 179H295V199H212Z"/>
+    <text x="304" y="198">归母净利润（亿元）</text>
+    <path d="M609 189H693" fill="none" stroke="#8295ae" stroke-width="5" stroke-linecap="round"/>
+    <text x="702" y="198">同比增速</text>
+  </g>
+
+  <g id="axes" font-size="24">
+    <g fill="none" stroke="#858585" stroke-width="2">
+      <path d="M147 238H134V709H898V238H887"/>
+      <use href="#majorTick" x="134" y="234"/>
+      <use href="#minorTick" x="134" y="230"/>
+      <use href="#majorTick" x="134" y="277"/>
+      <use href="#minorTick" x="134" y="273"/>
+      <use href="#majorTick" x="134" y="323"/>
+      <use href="#minorTick" x="134" y="320"/>
+      <use href="#majorTick" x="134" y="369"/>
+      <use href="#minorTick" x="134" y="366"/>
+      <use href="#majorTick" x="134" y="416"/>
+      <use href="#minorTick" x="134" y="413"/>
+      <use href="#majorTick" x="134" y="463"/>
+      <use href="#minorTick" x="134" y="459"/>
+      <use href="#majorTick" x="134" y="509"/>
+      <use href="#minorTick" x="134" y="506"/>
+      <use href="#majorTick" x="134" y="556"/>
+      <use href="#minorTick" x="134" y="553"/>
+      <use href="#majorTick" x="134" y="602"/>
+      <use href="#minorTick" x="134" y="599"/>
+      <use href="#majorTick" x="899" y="234"/>
+      <use href="#minorTick" x="899" y="230"/>
+      <use href="#majorTick" x="898" y="273"/>
+      <use href="#minorTick" x="898" y="277"/>
+      <use href="#majorTick" x="898" y="320"/>
+      <use href="#minorTick" x="898" y="320"/>
+      <use href="#majorTick" x="898" y="366"/>
+      <use href="#minorTick" x="898" y="366"/>
+      <use href="#majorTick" x="898" y="413"/>
+      <use href="#minorTick" x="898" y="413"/>
+      <use href="#majorTick" x="898" y="459"/>
+      <use href="#minorTick" x="898" y="459"/>
+      <use href="#majorTick" x="898" y="506"/>
+      <use href="#minorTick" x="898" y="506"/>
+      <use href="#majorTick" x="898" y="553"/>
+      <use href="#minorTick" x="898" y="553"/>
+      <use href="#majorTick" x="897" y="599"/>
+      <use href="#minorTick" x="897" y="599"/>
+      <use href="#majorTick" x="134" y="655"/>
+      <use href="#minorTick" x="134" y="651"/>
+      <use href="#majorTick" x="220" y="655"/>
+      <use href="#minorTick" x="220" y="651"/>
+      <use href="#majorTick" x="305" y="655"/>
+      <use href="#minorTick" x="305" y="651"/>
+      <use href="#majorTick" x="390" y="655"/>
+      <use href="#minorTick" x="390" y="651"/>
+      <use href="#majorTick" x="476" y="655"/>
+      <use href="#minorTick" x="476" y="651"/>
+      <use href="#majorTick" x="561" y="655"/>
+      <use href="#minorTick" x="561" y="651"/>
+      <use href="#majorTick" x="646" y="655"/>
+      <use href="#minorTick" x="646" y="651"/>
+      <use href="#majorTick" x="732" y="655"/>
+      <use href="#minorTick" x="732" y="651"/>
+      <use href="#majorTick" x="817" y="655"/>
+      <use href="#minorTick" x="817" y="651"/>
+    </g>
+    <g fill="#111" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="27" text-anchor="end">
+      <text x="116" y="247">2.0</text>
+      <text x="116" y="294">1.8</text>
+      <text x="116" y="341">1.6</text>
+      <text x="116" y="387">1.4</text>
+      <text x="116" y="434">1.2</text>
+      <text x="116" y="482">1.0</text>
+      <text x="116" y="529">0.8</text>
+      <text x="116" y="576">0.6</text>
+      <text x="116" y="623">0.4</text>
+      <text x="116" y="670">0.2</text>
+      <text x="116" y="717">0.0</text>
+    </g>
+    <g fill="#111" font-family="Arial, sans-serif" font-size="27" text-anchor="end">
+      <text x="973" y="247">200%</text>
+      <text x="973" y="341">150%</text>
+      <text x="973" y="434">100%</text>
+      <text x="959" y="529">50%</text>
+      <text x="946" y="623">0%</text>
+      <text x="973" y="717">−50%</text>
+    </g>
+  </g>
+
+  <g id="bars" fill="url(#barBlue)">
+    <path d="M159 634H196V709H159Z"/>
+    <path d="M244 584H281V709H244Z"/>
+    <path d="M328 362H366V709H328Z"/>
+    <path d="M413 454H451V709H413Z"/>
+    <path d="M498 432H536V709H498Z"/>
+    <path d="M583 329H621V709H583Z"/>
+    <path d="M668 277H705V709H668Z"/>
+    <path d="M752 352H790V709H752Z"/>
+    <path d="M837 379H875V709H837Z"/>
+  </g>
+
+  <g id="trend-curve">
+    <path d="M176 581C199 562 221 542 242 521 265 497 277 469 290 431 305 385 318 332 332 296 337 284 342 277 347 280 359 288 368 321 376 361 388 420 395 494 407 561 415 601 425 644 434 663 437 670 441 670 447 666 470 649 494 622 519 600 543 579 568 555 588 548 604 540 618 544 634 553 662 567 690 588 714 609 735 628 752 645 766 648 779 651 793 640 805 623 823 598 839 564 856 534" fill="none" stroke="#8295ae" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g id="value-labels" fill="#111" font-family="Arial, sans-serif" font-size="27">
+    <text x="149" y="603">0.32</text>
+    <text x="233" y="553">0.53</text>
+    <text x="319" y="324">1.47</text>
+    <text x="403" y="423">1.09</text>
+    <text x="488" y="403">1.17</text>
+    <text x="573" y="299">1.61</text>
+    <text x="657" y="246">1.83</text>
+    <text x="744" y="311">1.51</text>
+    <text x="827" y="348">1.40</text>
+  </g>
+
+  <g id="year-labels" fill="#111" font-family="Arial, sans-serif" font-size="27">
+    <text x="0" y="54" transform="translate(85 759) rotate(-48)">2018</text>
+    <text x="0" y="54" transform="translate(170 759) rotate(-48)">2019</text>
+    <text x="0" y="54" transform="translate(256 759) rotate(-48)">2020</text>
+    <text x="0" y="54" transform="translate(340 759) rotate(-48)">2021</text>
+    <text x="0" y="54" transform="translate(425 759) rotate(-48)">2022</text>
+    <text x="0" y="54" transform="translate(508 759) rotate(-48)">2023</text>
+    <text x="0" y="54" transform="translate(593 759) rotate(-48)">2024</text>
+    <text x="0" y="54" transform="translate(677 759) rotate(-48)">2025</text>
+    <text x="0" y="54" transform="translate(760 783) rotate(-48)">2026H1</text>
+  </g>
+
+  <g id="source-footer" font-size="24">
+    <path d="M40 873H1008" fill="none" stroke="#111" stroke-width="2"/>
+    <text x="40" y="918" fill="#080808" font-family="'SimSun', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="33">资料来源: Wind、国信证券经济研究所整理</text>
+  </g>
+</svg>
+</g></g>
+</svg>

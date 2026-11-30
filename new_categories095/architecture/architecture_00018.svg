@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="962" height="295" viewBox="0 0 962 295">
+  <defs>
+    <marker id="arrowhead" markerWidth="7" markerHeight="7" refX="5.6" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 7 3.5 0 7 1.8 3.5Z" fill="#000"/>
+    </marker>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0H962V295H0Z" fill="#fff"/>
+  </g>
+
+  <g id="network-connections" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#arrowhead)">
+    <path d="M111 290V274"/>
+    <path d="M111 241V226"/>
+    <path d="M109 194V177"/>
+    <path d="M109 144V128"/>
+    <path d="M109 95V69"/>
+    <path d="M101 84.5H14.5V110"/>
+    <path d="M30 158.5H45"/>
+
+    <path d="M286 295V273"/>
+    <path d="M285 240V200"/>
+    <path d="M285 165V126"/>
+    <path d="M285 91V52"/>
+    <path d="M286 286H354Q364 286 364 276V232Q364 222 354 222H288"/>
+    <path d="M285 213H353Q363 213 363 203V159Q363 149 353 149H288"/>
+    <path d="M285 138H353Q363 138 363 128V85Q363 75 353 75H288"/>
+    <path d="M285 64H353Q363.5 64 363.5 54V10Q363.5 1 354 1H288"/>
+
+    <path d="M478 295V274"/>
+    <path d="M477 240V201"/>
+    <path d="M477 166V128"/>
+    <path d="M477 92V54"/>
+    <path d="M478 286H546Q556 286 556 276V232Q556 222 546 222H480"/>
+    <path d="M477 214H545Q555 214 555 204V159Q555 149 545 149H480"/>
+    <path d="M477 139H545Q555 139 555 129V85Q555 75 545 75H480"/>
+
+    <path d="M667 295V274"/>
+    <path d="M666 240V200"/>
+    <path d="M666 164V125"/>
+    <path d="M666 91V52"/>
+    <path d="M667 286H735Q745 286 745 276V232Q745 222 735 222H669"/>
+    <path d="M666 213H734Q744 213 744 203V159Q744 149 734 149H669"/>
+    <path d="M666 138H734Q744 138 744 128V85Q744 74 734 74H669"/>
+    <path d="M666 64H734Q744.5 64 744.5 54V10Q744.5 1 735 1H669"/>
+
+    <path d="M851 295V278"/>
+    <path d="M850 243V225"/>
+    <path d="M850 191V175"/>
+    <path d="M851 141V115"/>
+    <path d="M851 80V56"/>
+    <path d="M914 156H941.5V82Q941.5 71 931 71H855"/>
+    <path d="M851 294H951Q961 294 961 284V21Q961 10 951 10H856"/>
+  </g>
+
+  <g id="audio-recognition-modules" stroke="#000" stroke-width="2">
+    <path d="M47 241H174V270H47Z" fill="#ffe8d2"/>
+    <path d="M47 194H174V223H47Z" fill="#9c95f7"/>
+    <path d="M47 144H174V174H47Z" fill="#ffb660"/>
+    <path d="M47 95H174V125H47Z" fill="#d4e5d3"/>
+    <path d="M1 112H30V210H1Z" fill="#fc59ad"/>
+  </g>
+
+  <g id="attention-block-modules" stroke="#000" stroke-width="2">
+    <path d="M219 17H346V47H219Z" fill="#f6cfce"/>
+    <path d="M221 91.5H348V121H221Z" fill="#36f5f4"/>
+    <path d="M222 165H349V194H222Z" fill="#ffff83"/>
+    <path d="M222 240H349V269H222Z" fill="#65ff5b"/>
+  </g>
+
+  <g id="convolution-block-modules" stroke="#000" stroke-width="2">
+    <path d="M410.5 92.5H537.5V122H410.5Z" fill="#f6cfce"/>
+    <path d="M412.5 166.5H539.5V196H412.5Z" fill="#36f5f4"/>
+    <path d="M413 240H540V269H413Z" fill="#65ff5b"/>
+  </g>
+
+  <g id="gated-block-modules" stroke="#000" stroke-width="2">
+    <path d="M600 17H727V47H600Z" fill="#f6cfce"/>
+    <path d="M602.5 91.5H729.5V121H602.5Z" fill="#36f5f4"/>
+    <path d="M603 164.5H730V194H603Z" fill="#ff0909"/>
+    <path d="M603 240H730V269H603Z" fill="#65ff5b"/>
+  </g>
+
+  <g id="expanded-convolution-modules" stroke="#000" stroke-width="2">
+    <path d="M787.5 23.5H914.5V52.5H787.5Z" fill="#f6cfce"/>
+    <path d="M787.5 80.5H914.5V109.5H787.5Z" fill="#36f5f4"/>
+    <path d="M787.5 141H914.5V170.5H787.5Z" fill="#e1d4e4"/>
+    <path d="M787.5 191H914.5V220H787.5Z" fill="#ffffa0"/>
+    <path d="M787.5 243H914.5V272.5H787.5Z" fill="#65ff5b"/>
+  </g>
+
+  <g id="module-labels" fill="#000" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">
+    <text x="110.5" y="260" data-ocr="CNN Frontend">CNN Frontend</text>
+    <text x="110.5" y="213" data-ocr="Audio Encoder">Audio Encoder</text>
+    <text x="110.5" y="164" data-ocr="Joint Network">Joint Network</text>
+    <text x="110.5" y="115" data-ocr="SoftMax">SoftMax</text>
+    <text x="15" y="161" transform="rotate(90 15 161)" data-ocr="Label Encoder">Label Encoder</text>
+
+    <text x="282.5" y="37" data-ocr="Feedforward Module">Feedforward Module</text>
+    <text x="284.5" y="111" data-ocr="CNN Module">CNN Module</text>
+    <text x="285.5" y="184" data-ocr="MHSA Module">MHSA Module</text>
+    <text x="285.5" y="260" data-ocr="Feedforward Module">Feedforward Module</text>
+
+    <text x="474" y="112" data-ocr="Feedforward Module">Feedforward Module</text>
+    <text x="476" y="186" data-ocr="CNN Module">CNN Module</text>
+    <text x="476.5" y="260" data-ocr="Feedforward Module">Feedforward Module</text>
+
+    <text x="663.5" y="36" data-ocr="Feedforward Module">Feedforward Module</text>
+    <text x="666" y="111" data-ocr="CNN Module">CNN Module</text>
+    <text x="666.5" y="183" data-ocr="Gating CNN Module">Gating CNN Module</text>
+    <text x="666.5" y="260" data-ocr="Feedforward Module">Feedforward Module</text>
+
+    <text x="851" y="42" data-ocr="Feedforward">Feedforward</text>
+    <text x="851" y="100" data-ocr="Depth-Wise CNN">Depth-Wise CNN</text>
+    <text x="851" y="161" data-ocr="Split on feature">Split on feature</text>
+    <text x="851" y="210" data-ocr="GeLU Activation">GeLU Activation</text>
+    <text x="851" y="262" data-ocr="Feedforward">Feedforward</text>
+  </g>
+
+  <g id="input-output-labels" fill="#000" font-family="Arial, Helvetica, sans-serif" font-size="12">
+    <text x="45" y="286" data-ocr="Audio input">Audio input</text>
+    <text x="87" y="64" data-ocr="Text output">Text output</text>
+  </g>
+
+  <g id="residual-operation-labels" fill="#000" font-family="Arial, Helvetica, sans-serif">
+    <g font-size="12" text-anchor="middle">
+      <text x="277" y="77" data-ocr="+">+</text>
+      <text x="278" y="152" data-ocr="+">+</text>
+      <text x="278" y="225" data-ocr="+">+</text>
+      <text x="470" y="79" data-ocr="+">+</text>
+      <text x="470" y="153" data-ocr="+">+</text>
+      <text x="470" y="226" data-ocr="+">+</text>
+      <text x="658" y="77" data-ocr="+">+</text>
+      <text x="659" y="153" data-ocr="+">+</text>
+      <text x="659" y="225" data-ocr="+">+</text>
+      <text x="841" y="16" data-ocr="+">+</text>
+      <text x="844" y="75" data-ocr="x">x</text>
+    </g>
+    <g font-size="10">
+      <text x="257" y="14" data-ocr="0.5 x">0.5 x</text>
+      <text x="252" y="235" data-ocr="0.5 x">0.5 x</text>
+      <text x="449" y="89" data-ocr="0.5 x">0.5 x</text>
+      <text x="443" y="235" data-ocr="0.5 x">0.5 x</text>
+      <text x="638" y="14" data-ocr="0.5 x">0.5 x</text>
+      <text x="633" y="235" data-ocr="0.5 x">0.5 x</text>
+    </g>
+  </g>
+</svg>

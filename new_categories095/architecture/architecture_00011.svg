@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1072" height="460" viewBox="0 0 1072 460">
+  <defs>
+    <linearGradient id="room-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#504c42"/>
+      <stop offset=".6" stop-color="#8a8171"/>
+      <stop offset="1" stop-color="#c6c2b4"/>
+    </linearGradient>
+    <linearGradient id="room-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#736d62"/>
+      <stop offset="1" stop-color="#27282a"/>
+    </linearGradient>
+    <linearGradient id="window-light" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#adb8b9"/>
+      <stop offset=".55" stop-color="#e6eff0"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="lamp-glow">
+      <stop stop-color="#fff8c5" stop-opacity=".95"/>
+      <stop offset=".25" stop-color="#ffb754" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#ffaf43" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heatspot">
+      <stop stop-color="#d82523"/>
+      <stop offset=".55" stop-color="#f13d35"/>
+      <stop offset="1" stop-color="#ff6655" stop-opacity=".8"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#183b47"/>
+    </marker>
+    <marker id="small-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#263c43"/>
+    </marker>
+    <g id="sample-stack">
+      <path d="M0 0H29L36 7H7Z" fill="#fa1913" stroke="#fff8ae" stroke-width="1"/>
+      <path d="M0 0 7 7V15L0 8Z" fill="#ed3023" stroke="#fff8ae" stroke-width="1"/>
+      <path d="M7 7H36V15H7Z" fill="#fc2d17" stroke="#fff8ae" stroke-width="1"/>
+      <path d="M3 5H32L39 12H10Z" fill="#ffea00" stroke="#fff8ae" stroke-width="1"/>
+      <path d="M3 5 10 12V20L3 13Z" fill="#ffd400" stroke="#fff8ae" stroke-width="1"/>
+      <path d="M10 12H39V20H10Z" fill="#ffe500" stroke="#fff8ae" stroke-width="1"/>
+    </g>
+    <g id="muted-stack">
+      <path d="M0 0H29L36 7H7Z" fill="#7fa18b" stroke="#dae8d9" stroke-width="1"/>
+      <path d="M0 0 7 7V15L0 8Z" fill="#789282" stroke="#dae8d9" stroke-width="1"/>
+      <path d="M7 7H36V15H7Z" fill="#88a799" stroke="#dae8d9" stroke-width="1"/>
+      <path d="M3 5H32L39 12H10Z" fill="#847c9f" stroke="#d8d3e5" stroke-width="1"/>
+      <path d="M3 5 10 12V20L3 13Z" fill="#8c82a4" stroke="#d8d3e5" stroke-width="1"/>
+      <path d="M10 12H39V20H10Z" fill="#9486aa" stroke="#d8d3e5" stroke-width="1"/>
+    </g>
+    <g id="matrix-bars">
+      <path d="M0 0H3L7 4H4Z M4 0H7L11 4H8Z M8 0H11L15 4H12Z" fill="#f2b568" stroke="#e1ad75" stroke-width=".4"/>
+      <path d="M4 4H7V12H4Z M8 4H11V12H8Z M12 4H15V12H12Z" fill="#e9d48b"/>
+      <path d="M12 0H15L19 4H16Z M16 0H19L23 4H20Z M20 0H23L27 4H24Z" fill="#f35b65" stroke="#e1ad75" stroke-width=".4"/>
+      <path d="M16 4H19V12H16Z M20 4H23V12H20Z M24 4H27V12H24Z" fill="#ef7987"/>
+      <path d="M24 0H27L31 4H28Z M28 0H31L35 4H32Z" fill="#b2a4ca"/>
+      <path d="M28 4H31V12H28Z M32 4H35V12H32Z" fill="#bcb1ce"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0H1072V460H0Z" fill="#fff"/>
+  </g>
+
+  <g id="stage-panels" stroke-width="1.1">
+    <path d="M201 19H359C380 19 397 38 397 62V394C397 419 381 439 358 439H202C179 439 163 420 163 395V63C163 38 178 19 201 19Z" fill="#fff2e4" stroke="#f3c25e"/>
+    <path d="M440 19H618C640 19 657 38 657 63V395C657 420 641 439 618 439H440C417 439 402 419 402 394V64C402 38 418 19 440 19Z" fill="#eaf3e9" stroke="#b5d6a5"/>
+    <path d="M712 19H935C964 19 986 41 986 73V387C986 418 965 439 936 439H712C683 439 662 418 662 388V73C662 42 684 19 712 19Z" fill="#e4f4fe" stroke="#7bbfdf"/>
+  </g>
+
+  <g id="input-room">
+    <path d="M23 163H121V252H23Z" fill="#353431" stroke="#181b1b" stroke-width="1.6"/>
+    <path d="M24 164H120L103 178H41Z" fill="#605e56"/>
+    <path d="M41 178H103V225H41Z" fill="url(#room-wall)"/>
+    <path d="M24 164 41 178V225L24 251Z" fill="#898b82"/>
+    <path d="M103 178 120 164V252L103 225Z" fill="#53524a"/>
+    <path d="M41 225H103L120 251H24Z" fill="url(#room-floor)"/>
+    <path d="M55 178H60V223H55Z M76 178H81V223H76Z" fill="#797265"/>
+    <path d="M60 181H76V220H60Z" fill="#625e56"/>
+    <path d="M62 207H75V220H62Z" fill="#121b20"/>
+    <path d="M64 209H70V213H64Z" fill="#2b3941"/>
+    <path d="M57 221H80V225H57Z" fill="#c1beb1"/>
+    <path d="M46 179H51V215H46Z M85 179H90V215H85Z" fill="#655d4e"/>
+    <ellipse cx="49" cy="190" rx="12" ry="17" fill="url(#lamp-glow)"/>
+    <ellipse cx="87" cy="190" rx="12" ry="17" fill="url(#lamp-glow)"/>
+    <path d="M48 184H50V193H48Z M86 184H88V193H86Z" fill="#ffdea2"/>
+    <path d="M109 187 117 181V239L107 229Z" fill="url(#window-light)" stroke="#cdd1cc" stroke-width=".8"/>
+    <path d="M111 187V231M115 184V236M108 211 118 209" fill="none" stroke="#7a8684" stroke-width="1"/>
+    <path d="M26 218 40 211 52 218 37 225Z" fill="#91a6ae" fill-opacity=".75" stroke="#d5e1e4" stroke-width=".7"/>
+    <path d="M26 218V231M40 211V226M52 218V232M37 225V238" fill="none" stroke="#7c9fae" stroke-width=".8"/>
+    <path d="M24 236 31 229 38 231 30 239Z" fill="#b5aa90"/>
+    <path d="M31 229V239M37 231V242" fill="none" stroke="#282a29" stroke-width="1.2"/>
+    <path d="M25 244 39 226 53 227 39 249Z" fill="#af9e82" fill-opacity=".7"/>
+    <path d="M23 163H121V252H23Z" fill="none" stroke="#151515" stroke-width="1.4"/>
+  </g>
+
+  <g id="shared-feature-volume" stroke="#b58ad8" stroke-width="1.1">
+    <path d="M179 94H212L257 142H224Z" fill="#e8e5ed" fill-opacity=".7"/>
+    <path d="M179 94 224 142V312L179 263Z" fill="#e8dff0" fill-opacity=".55"/>
+    <path d="M224 142H257V312H224Z" fill="#e9e2ef" fill-opacity=".72"/>
+  </g>
+
+  <g id="junction-planes">
+    <path d="M278 86 342 137V313L278 261Z" fill="#fff9bd" fill-opacity=".48" stroke="#f28d35" stroke-width="1.1"/>
+    <path d="M316 86 393 139V313L316 258Z" fill="#ffe9b5" fill-opacity=".42" stroke="#ffaf6b" stroke-width="1.1"/>
+    <ellipse cx="299" cy="143" rx="9" ry="14" fill="url(#heatspot)"/>
+    <ellipse cx="299" cy="143" rx="4" ry="10" fill="#ed332c"/>
+    <ellipse cx="317" cy="271" rx="9" ry="14" fill="url(#heatspot)"/>
+    <ellipse cx="317" cy="271" rx="4" ry="10" fill="#e62c29"/>
+    <ellipse cx="347" cy="144" rx="3.5" ry="4" fill="#c62c25"/>
+    <ellipse cx="362" cy="271" rx="3.5" ry="4" fill="#c62c25"/>
+  </g>
+
+  <g id="aligned-feature-volume" stroke="#ae87da" stroke-width="1.1">
+    <path d="M408 98H441L486 147H453Z" fill="#e8e5ee" fill-opacity=".75"/>
+    <path d="M408 98 453 147V316L408 267Z" fill="#e3e1ec" fill-opacity=".62"/>
+    <path d="M453 147H486V316H453Z" fill="#e4e3ed" fill-opacity=".76"/>
+  </g>
+
+  <g id="aligned-line-samples" stroke-width="1">
+    <path d="M416 137H458L462 141H420Z" fill="#f17974" stroke="#e7aba3"/>
+    <path d="M420 141H462V149H420Z" fill="#ee928a" stroke="#e7aba3"/>
+    <path d="M416 137 420 141V149L416 145Z" fill="#f4aba0" stroke="#e7aba3"/>
+    <path d="M418 153H460L464 157H422Z" fill="#f5c26d" stroke="#ead5a0"/>
+    <path d="M422 157H464V165H422Z" fill="#f3ba66" stroke="#ead5a0"/>
+    <path d="M418 153 422 157V165L418 161Z" fill="#ffd495" stroke="#ead5a0"/>
+    <path d="M420 168H462L466 172H424Z" fill="#f6df73" stroke="#ece8b7"/>
+    <path d="M424 172H466V180H424Z" fill="#ecd668" stroke="#ece8b7"/>
+    <path d="M420 168 424 172V180L420 176Z" fill="#f4e9a3" stroke="#ece8b7"/>
+    <path d="M428 233H469L473 237H432Z" fill="#a5b8aa" stroke="#d0ded0"/>
+    <path d="M432 237H473V245H432Z" fill="#91aa9d" stroke="#d0ded0"/>
+    <path d="M428 233 432 237V245L428 241Z" fill="#b4c3b4" stroke="#d0ded0"/>
+    <path d="M431 249H472L476 253H435Z" fill="#abb7cf" stroke="#d6dfeb"/>
+    <path d="M435 253H476V261H435Z" fill="#929ab5" stroke="#d6dfeb"/>
+    <path d="M431 249 435 253V261L431 257Z" fill="#b7bdd3" stroke="#d6dfeb"/>
+    <path d="M433 265H474L478 269H437Z" fill="#b3a2c5" stroke="#dcd2e8"/>
+    <path d="M437 269H478V277H437Z" fill="#a18db7" stroke="#dcd2e8"/>
+    <path d="M433 265 437 269V277L433 273Z" fill="#c5b7d6" stroke="#dcd2e8"/>
+  </g>
+
+  <g id="sampling-boxes">
+    <path d="M539 93H609Q622 93 622 107V162Q622 176 609 176H539Q526 176 526 162V107Q526 93 539 93Z" fill="#dce7ff" stroke="#6c97ea" stroke-width="1.2"/>
+    <path d="M540 236H610Q623 236 623 250V305Q623 318 610 318H540Q527 318 527 305V250Q527 236 540 236Z" fill="#f8cdcd" stroke="#f44e5c" stroke-width="1.1"/>
+    <use href="#sample-stack" transform="translate(544 111)"/>
+    <use href="#muted-stack" transform="translate(561 140) scale(.95)"/>
+    <use href="#muted-stack" transform="translate(547 251) scale(.95)"/>
+    <use href="#sample-stack" transform="translate(563 279)"/>
+  </g>
+
+  <g id="adjacency-feature-volumes" stroke="#ad86d9" stroke-width="1.1">
+    <path d="M674 89H701L727 118H701Z" fill="#e7e4f0"/>
+    <path d="M674 89 701 118V186L674 158Z" fill="#e7e3f0" fill-opacity=".75"/>
+    <path d="M701 118H727V186H701Z" fill="#e6e1ef" fill-opacity=".85"/>
+    <path d="M675 237H702L728 266H702Z" fill="#e7e4f0"/>
+    <path d="M675 237 702 266V334L675 306Z" fill="#e7e3f0" fill-opacity=".75"/>
+    <path d="M702 266H728V334H702Z" fill="#e6e1ef" fill-opacity=".85"/>
+  </g>
+
+  <g id="adjacency-feature-samples">
+    <use href="#matrix-bars" transform="translate(678 127) scale(.85 .95)"/>
+    <use href="#matrix-bars" transform="translate(678 270) scale(.85 .95)"/>
+  </g>
+
+  <g id="inferred-adjacency-planes" stroke="#ecc24f" stroke-width="1.1">
+    <path d="M770 90 794 113V190L770 167Z" fill="#fff5cf" fill-opacity=".76"/>
+    <path d="M770 240 794 263V341L770 318Z" fill="#fff5cf" fill-opacity=".76"/>
+    <path d="M919 154 979 184V279L919 250Z" fill="#fff4cc" fill-opacity=".8"/>
+  </g>
+
+  <g id="graph-plane">
+    <path d="M992 120 1050 165V308L992 263Z" fill="#cbd7df" stroke="#54758a" stroke-width="1.2"/>
+  </g>
+
+  <g id="network-connections" fill="none">
+    <path d="M230 313V341H466V318" stroke="#183b47" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M492 212H526" stroke="#183b47" stroke-width="2.3" marker-end="url(#arrow)"/>
+    <path d="M245 131Q265 135 291 141" stroke="#565b59" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#small-arrow)"/>
+    <path d="M224 153Q244 154 248 136" stroke="#747271" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M240 267Q260 263 274 253L309 268" stroke="#777571" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#small-arrow)"/>
+    <path d="M351 144H414" stroke="#153b47" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#small-arrow)"/>
+    <path d="M366 271H428" stroke="#153b47" stroke-width="2.4" stroke-dasharray="7 6" marker-end="url(#small-arrow)"/>
+    <path d="M439 174 450 251" stroke="#969693" stroke-width="1" stroke-dasharray="4 4"/>
+    <path d="M656 133H723" stroke="#5f6c6b" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#small-arrow)"/>
+    <path d="M657 277H724" stroke="#5f6c6b" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#small-arrow)"/>
+    <path d="M791 143C812 153 801 190 821 212" stroke="#494f4e" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#small-arrow)"/>
+    <path d="M791 290C816 276 814 246 825 222" stroke="#494f4e" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#small-arrow)"/>
+    <path d="M957 214C978 201 989 190 1008 203" stroke="#818b8e" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+
+  <g id="inference-nodes">
+    <ellipse cx="787" cy="143" rx="2.3" ry="4" fill="#2f5d74"/>
+    <ellipse cx="787" cy="290" rx="2.3" ry="4" fill="#2f5d74"/>
+    <ellipse cx="952" cy="214" rx="4.5" ry="7.5" fill="#315c70"/>
+    <path d="M1005 171 1027 279" fill="none" stroke="#15373e" stroke-width="2.1"/>
+    <ellipse cx="1005.5" cy="171" rx="3.5" ry="3.8" fill="#b70738"/>
+    <ellipse cx="1027" cy="279" rx="3.5" ry="3.8" fill="#b70738"/>
+  </g>
+
+  <g id="threshold-block" stroke="#99c680" stroke-width="1">
+    <path d="M819 198H927L937 208H829Z" fill="#deedda"/>
+    <path d="M819 198 829 208V229L819 218Z" fill="#e0eedc"/>
+    <path d="M829 208H937V229H829Z" fill="#dbead4"/>
+    <path d="M860 198 872 208V229H861V208L850 198Z" fill="#d6e5d1" fill-opacity=".55"/>
+    <path d="M872 208V229" fill="none"/>
+  </g>
+
+  <g id="operation-boxes" fill="#12a4dc" stroke="#33596f" stroke-width="1.2">
+    <path d="M121 194H189V232H121Z"/>
+    <path d="M250 190H310V233H250Z"/>
+    <path d="M606 115H657V157H606Z"/>
+    <path d="M607 255H657V302H607Z"/>
+    <path d="M724 122H774V162H724Z"/>
+    <path d="M724 272H774V312H724Z"/>
+  </g>
+
+  <g id="annotation-guides" stroke="#909b96" stroke-width=".9" stroke-dasharray="1 2">
+    <path d="M213 302V378M310 281V376M358 290V376M574 319V379M714 334V378M944 271V377M1019 292V377" fill="none"/>
+  </g>
+
+  <g id="panel-titles" fill="#111" font-family="Times New Roman, Times, serif" font-weight="bold" font-size="16">
+    <text x="282" y="56" text-anchor="middle" data-ocr="(a) Junction Detection">(a) Junction Detection</text>
+    <text x="535" y="56" text-anchor="middle" data-ocr="(b) Line Segment Alignment">(b) Line Segment Alignment</text>
+    <text x="821" y="56" text-anchor="middle" data-ocr="(c) Adjacency Matrix Inference">(c) Adjacency Matrix Inference</text>
+  </g>
+
+  <g id="operation-labels" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="14">
+    <text x="155" y="218" text-anchor="middle" data-ocr="Backbone">Backbone</text>
+    <text x="268" y="209" data-ocr="2D Conv"><tspan x="268">2D</tspan><tspan x="266" dy="18">Conv</tspan></text>
+    <text x="631.5" y="133" text-anchor="middle" data-ocr="Conv1D Block"><tspan x="631.5">Conv1D</tspan><tspan x="631.5" dy="17">Block</tspan></text>
+    <text x="632" y="276" text-anchor="middle" data-ocr="Conv1D Block"><tspan x="632">Conv1D</tspan><tspan x="632" dy="18">Block</tspan></text>
+    <text x="749" y="139" text-anchor="middle" data-ocr="Conv2D Block"><tspan x="749">Conv2D</tspan><tspan x="749" dy="17">Block</tspan></text>
+    <text x="749" y="289" text-anchor="middle" data-ocr="Conv2D Block"><tspan x="749">Conv2D</tspan><tspan x="749" dy="17">Block</tspan></text>
+  </g>
+
+  <g id="threshold-labels" fill="#222" font-family="Arial, Helvetica, sans-serif" font-size="14">
+    <text x="850" y="224" text-anchor="middle" data-ocr="Min">Min</text>
+    <text x="904" y="224" text-anchor="middle" data-ocr="Threshold">Threshold</text>
+  </g>
+
+  <g id="feature-labels" fill="#222" font-family="Times New Roman, Times, serif" font-size="12.5">
+    <text x="72" y="272" text-anchor="middle" data-ocr="Input Image">Input Image</text>
+    <text x="72" y="287" text-anchor="middle" data-ocr="H × W × 3">H × W × 3</text>
+
+    <text x="222" y="392" text-anchor="middle" data-ocr="shared features">shared features</text>
+    <text x="201" y="415" text-anchor="middle" font-style="italic" data-ocr="C × H/4 × W/4">C ×<tspan x="222" y="406">H</tspan><tspan x="232" y="415">×</tspan><tspan x="246" y="406">W</tspan><tspan x="221" y="423" font-style="normal">4</tspan><tspan x="245" y="423" font-style="normal">4</tspan></text>
+    <path d="M215 409H228M239 409H253" fill="none" stroke="#222" stroke-width=".7"/>
+
+    <text x="311" y="387" text-anchor="middle" data-ocr="junction heatmap"><tspan x="311">junction</tspan><tspan x="311" dy="15">heatmap</tspan></text>
+    <text x="310" y="427" text-anchor="middle" font-style="italic" data-ocr="H/4 × W/4"><tspan x="298" y="415">H</tspan><tspan x="310" y="426">×</tspan><tspan x="323" y="415">W</tspan><tspan x="298" y="433" font-style="normal">4</tspan><tspan x="323" y="433" font-style="normal">4</tspan></text>
+    <path d="M292 419H304M317 419H330" fill="none" stroke="#222" stroke-width=".7"/>
+    <text x="362" y="387" text-anchor="middle" data-ocr="junction location"><tspan x="362">junction</tspan><tspan x="362" dy="15">location</tspan></text>
+
+    <text x="573" y="393" text-anchor="middle" font-size="14" data-ocr="sampled line feature"><tspan x="573">sampled</tspan><tspan x="573" dy="16">line feature</tspan></text>
+    <text x="573" y="426" text-anchor="middle" font-size="14" font-style="italic" data-ocr="C × L">C × L</text>
+
+    <text x="715" y="392" text-anchor="middle" data-ocr="adjacency matrix feature"><tspan x="715">adjacency</tspan><tspan x="715" dy="15">matrix feature</tspan></text>
+    <text x="715" y="422" text-anchor="middle" font-style="italic" data-ocr="C × N × N">C × N × N</text>
+
+    <text x="940" y="389" text-anchor="middle" data-ocr="adjacency matrix"><tspan x="940">adjacency</tspan><tspan x="940" dy="15">matrix</tspan></text>
+    <text x="940" y="419" text-anchor="middle" font-style="italic" data-ocr="N × N">N × N</text>
+    <text x="1021" y="387" text-anchor="middle" data-ocr="line graph">line graph</text>
+  </g>
+</svg>

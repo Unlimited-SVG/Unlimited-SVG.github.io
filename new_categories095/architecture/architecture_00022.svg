@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="566" height="451" viewBox="0 0 566 451">
+  <g id="background">
+    <path d="M0 0H566V451H0Z" fill="#fff"/>
+  </g>
+  <g id="model-boundary">
+    <path d="M19 49H549V434H19Z" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  </g>
+  <g id="shared-task-connections" fill="#777">
+    <path d="M280 398L119 365L120 361L107 363L118 370L119 366L280 400Z"/>
+    <path d="M279 399V375H275L280 364L285 375H281V399Z"/>
+    <path d="M280 398L445 365L444 361L458 363L447 370L446 366L280 400Z"/>
+  </g>
+  <g id="task-model-panels" fill="#e5b7ae" stroke="#888" stroke-width="1.7">
+    <path d="M34 90H181V363H34Z"/>
+    <path d="M207 90H353V363H207Z"/>
+    <path d="M385 90H532V363H385Z"/>
+  </g>
+  <g id="task-heads" fill="#df6363" stroke="#8d8080" stroke-width="1.7">
+    <path d="M43 126H170V223H43Z"/>
+    <path d="M216 126H343V223H216Z"/>
+    <path d="M394 126H522V223H394Z"/>
+  </g>
+  <g id="shared-encoders" fill="#9fc5e6" stroke="#444" stroke-width="1.7">
+    <path d="M43 242H170V354H43Z"/>
+    <path d="M216 242H343V354H216Z"/>
+    <path d="M394 242H522V354H394Z"/>
+  </g>
+  <g id="model-labels" fill="#080808" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="278" y="41" font-size="22" data-ocr="Multi-task Model">Multi-task Model</text>
+    <text x="105" y="79" font-size="20" data-ocr="Task 1 Model">Task 1 Model</text>
+    <text x="285" y="79" font-size="20" data-ocr="Task 2 Model">Task 2 Model</text>
+    <text x="456" y="79" font-size="20" data-ocr="Task 3 Model">Task 3 Model</text>
+  </g>
+  <g id="task-head-labels" fill="#000" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle">
+    <text x="107" y="170" data-ocr="Task Head 1"><tspan x="107" y="170">Task</tspan><tspan x="107" y="197">Head 1</tspan></text>
+    <text x="280" y="170" data-ocr="Task Head 2"><tspan x="280" y="170">Task</tspan><tspan x="280" y="197">Head 2</tspan></text>
+    <text x="458" y="170" data-ocr="Task Head 3"><tspan x="458" y="170">Task</tspan><tspan x="458" y="197">Head 3</tspan></text>
+  </g>
+  <g id="encoder-labels" fill="#000" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="107" y="298" font-size="24" data-ocr="Encoder">Encoder</text>
+    <text x="107" y="318" font-size="16" data-ocr="(shared)">(shared)</text>
+    <text x="280" y="298" font-size="24" data-ocr="Encoder">Encoder</text>
+    <text x="280" y="318" font-size="16" data-ocr="(shared)">(shared)</text>
+    <text x="458" y="298" font-size="24" data-ocr="Encoder">Encoder</text>
+    <text x="458" y="318" font-size="16" data-ocr="(shared)">(shared)</text>
+  </g>
+  <g id="mapping-label" fill="#080808" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="280" y="418" font-size="20" data-ocr="map from task">map from task</text>
+  </g>
+</svg>

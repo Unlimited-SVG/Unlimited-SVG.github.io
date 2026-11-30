@@ -1,0 +1,408 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1532" viewBox="0 0 1600 1532">
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2=".25" y2="1">
+      <stop stop-color="#41403e"/>
+      <stop offset=".5" stop-color="#383638"/>
+      <stop offset="1" stop-color="#302c31"/>
+    </linearGradient>
+    <linearGradient id="left-paper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b59a71"/>
+      <stop offset=".027" stop-color="#d4ba8e"/>
+      <stop offset=".1" stop-color="#dfc59b"/>
+      <stop offset=".55" stop-color="#dfc59c"/>
+      <stop offset=".91" stop-color="#dcc098"/>
+      <stop offset=".973" stop-color="#ccb087"/>
+      <stop offset="1" stop-color="#ad8e62"/>
+    </linearGradient>
+    <linearGradient id="right-paper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b6976c"/>
+      <stop offset=".03" stop-color="#ceb087"/>
+      <stop offset=".12" stop-color="#ddc299"/>
+      <stop offset=".55" stop-color="#dfc69e"/>
+      <stop offset=".84" stop-color="#dcc29b"/>
+      <stop offset=".97" stop-color="#ccb08a"/>
+      <stop offset="1" stop-color="#b79972"/>
+    </linearGradient>
+    <linearGradient id="paper-light" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f9e0b3" stop-opacity=".13"/>
+      <stop offset=".32" stop-color="#fff1ce" stop-opacity=".08"/>
+      <stop offset=".7" stop-color="#cfac79" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#a68459" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="edges" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b39772"/>
+      <stop offset=".22" stop-color="#bca17b"/>
+      <stop offset=".7" stop-color="#967b5b"/>
+      <stop offset="1" stop-color="#b09a79"/>
+    </linearGradient>
+    <pattern id="table-grain" width="87" height="103" patternUnits="userSpaceOnUse">
+      <path d="M8 19h2m33 18h1m31 49h2M19 92h1M65 4h1" stroke="#b7b2a0" stroke-width=".7" opacity=".16"/>
+      <path d="M24 52h2m29 24h1M4 71h1M70 39h2" stroke="#100e13" opacity=".13"/>
+    </pattern>
+    <pattern id="paper-grain" width="113" height="97" patternUnits="userSpaceOnUse">
+      <path d="M3 13l9-2 5 1m28 4 12-2m24 8 13 1M18 40l17-1m27 4 9-2M91 48l13 1M4 72l16-2m18 9 11-1m23-11 15 2M9 91l8 1m80-3 12-2" fill="none" stroke="#f4dfb9" stroke-width="1.1" opacity=".19"/>
+      <path d="M14 27l7-1m36 9 5 2m24-27 3 1M32 64l11-1m49 13 7-2M54 88l5 1M4 48l8 1" fill="none" stroke="#a78b61" stroke-width=".75" opacity=".13"/>
+      <circle cx="24" cy="14" r=".65" fill="#917856" opacity=".15"/>
+      <circle cx="76" cy="57" r=".8" fill="#ab8a5b" opacity=".16"/>
+      <circle cx="48" cy="75" r=".5" fill="#fff0ce" opacity=".4"/>
+      <path d="M67 21l2 3-2 1-1-2zM10 83l2-2 1 2z" fill="#b99969" opacity=".1"/>
+    </pattern>
+    <pattern id="page-lines" width="12" height="80" patternUnits="userSpaceOnUse">
+      <path d="M1 0v80M5 0v80M9 0v80" fill="none" stroke="#6e583f" stroke-width=".8" opacity=".43"/>
+      <path d="M2.4 0v80M6.6 0v80M10.2 0v80" fill="none" stroke="#e5cba5" stroke-width="1" opacity=".5"/>
+      <path d="M4 0v80" fill="none" stroke="#a58a65" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="grid-left" width="63.3" height="44.3" patternUnits="userSpaceOnUse" x="89" y="440">
+      <path d="M0 0H63.3M0 0V44.3" fill="none" stroke="#8e9865" stroke-width="1.25" opacity=".34"/>
+      <path d="M1.6 2V43M2 1.4h60" fill="none" stroke="#9fa574" stroke-width=".65" opacity=".14"/>
+    </pattern>
+    <pattern id="grid-right" width="63.5" height="44.3" patternUnits="userSpaceOnUse" x="810" y="443">
+      <path d="M0 0H63.5M0 0V44.3" fill="none" stroke="#8e9865" stroke-width="1.25" opacity=".36"/>
+      <path d="M1.5 1v42M2 1.5h60" fill="none" stroke="#a0a576" stroke-width=".6" opacity=".12"/>
+    </pattern>
+    <clipPath id="left-clip">
+      <path d="M56 55Q64 48 100 51L697 48 723 49Q730 63 728 100L728 1475Q721 1486 673 1485L50 1477Z"/>
+    </clipPath>
+    <clipPath id="right-clip">
+      <path d="M728 62Q757 50 800 50L1404 51 1410 1469Q1393 1484 1350 1483L795 1485Q749 1487 728 1475Z"/>
+    </clipPath>
+
+    <g id="glyph-one">
+      <path d="M2 21Q12 20 22 17L29 17 34 20Q30 22 24 22L10 24Q4 25 2 23Z"/>
+    </g>
+    <g id="glyph-ten">
+      <path d="M3 15Q9 16 17 14L29 12Q33 12 35 15L34 17 22 17 10 19Q5 20 3 18Z"/>
+      <path d="M17 2Q22 2 23 5L22 14 23 27Q23 33 21 36L18 32 18 22 17 10 15 4Z"/>
+    </g>
+    <g id="glyph-two">
+      <path d="M10 9Q15 9 22 7L27 8 28 11Q24 13 15 12L10 12 8 10Z"/>
+      <path d="M3 24Q14 25 26 21L33 22 36 25Q33 28 25 27L9 28 3 27 1 25Z"/>
+    </g>
+    <g id="glyph-three">
+      <path d="M11 7Q18 8 25 5L28 6 29 9Q26 11 16 11L10 10Z"/>
+      <path d="M10 17Q17 17 25 15L29 16 28 19 13 21 8 19Z"/>
+      <path d="M3 29Q17 29 28 26L34 27 37 30Q35 33 29 32L9 33 2 32 1 30Z"/>
+    </g>
+    <g id="glyph-wen">
+      <path d="M18 2Q22 3 23 6L21 9 17 7 15 4Z"/>
+      <path d="M5 12Q13 12 24 9L30 10 32 12Q23 15 8 16L4 14Z"/>
+      <path d="M23 14L27 15Q26 19 21 24L14 29 5 32 1 32Q12 27 17 21L21 15Z"/>
+      <path d="M10 16L13 16Q17 25 26 29L36 33 38 35Q29 37 22 33L15 26 10 19Z"/>
+    </g>
+    <g id="glyph-ju">
+      <path d="M12 1L17 3Q15 8 10 12L5 16 1 16 7 9Z"/>
+      <path d="M12 8Q18 11 20 15L16 15 11 11Z"/>
+      <path d="M7 17L17 15 20 17 18 19 7 20 5 18Z"/>
+      <path d="M4 24L17 21 20 23 18 25 5 27 2 26Z"/>
+      <path d="M11 18L14 17 14 32 12 36 10 34Z"/>
+      <path d="M4 22Q7 23 7 27L5 29 3 26Z"/>
+      <path d="M18 22L20 23 17 29 14 31 15 27Z"/>
+      <path d="M1 33Q8 32 18 29L19 31 8 36 2 37 0 35Z"/>
+      <path d="M22 7Q28 4 34 3L38 5 36 7 27 8 24 9 25 31 34 31 39 29 40 32Q37 35 31 34L23 35 21 33 22 22 21 10Z"/>
+      <path d="M26 14L35 11 39 13 37 22 35 24 27 24 25 22 33 21 34 15 27 17Z"/>
+      <path d="M22 20L28 19 28 22 23 23Z"/>
+      <path d="M11 5l1 1-4 5 1-3Z" fill="#d9be95" opacity=".45"/>
+    </g>
+    <g id="glyph-bu">
+      <path d="M11 2L16 3 18 7 15 9 12 7Z"/>
+      <path d="M4 10Q12 11 21 8L25 10 24 12 6 14 2 13Z"/>
+      <path d="M7 14Q11 16 12 21L9 23 7 19 5 15Z"/>
+      <path d="M19 13L23 14Q23 17 17 23L13 23 17 18Z"/>
+      <path d="M2 23L24 20 27 22 24 24 6 27 2 26Z"/>
+      <path d="M7 27L10 28 10 35 18 34 18 27 12 28 10 26 19 24 22 26 21 35 18 38 10 38 8 40 6 35Z"/>
+      <path d="M27 7L35 5 39 7 35 16Q41 21 37 28L32 30 29 27 32 27Q38 24 32 17L34 10 30 10 30 35 28 40 26 37 27 17Z"/>
+    </g>
+    <g id="glyph-hua">
+      <path d="M17 1L21 3 20 15 19 32 16 35 15 31 17 18Z"/>
+      <path d="M8 6L27 3 30 5 28 8 9 9 6 8Z"/>
+      <path d="M6 12L27 9 31 11 29 13 8 15 4 14Z"/>
+      <path d="M8 18L25 16 29 18 26 20 9 21 6 20Z"/>
+      <path d="M7 24L27 21 31 23 28 25 8 27 4 26Z"/>
+      <path d="M10 29L27 27 29 29 25 31 10 33 7 32Z"/>
+      <path d="M9 34L12 35 13 38 28 35 29 31 32 32 32 37 29 39 12 41 9 39Z"/>
+      <path d="M5 32L8 34 8 39 5 43 3 41 4 36Z"/>
+      <path d="M33 34L36 35 39 41 36 42 32 39 30 38Z"/>
+      <path d="M5 40L28 37 33 39 32 41 7 44 4 43Z"/>
+    </g>
+    <g id="glyph-juan">
+      <path d="M14 1L18 2 17 11 14 18 9 25 3 30 0 30 8 21 12 12Z"/>
+      <path d="M4 9L29 5 34 7 33 9 8 12 3 11Z"/>
+      <path d="M5 17L28 13 33 15 31 17 8 20 3 19Z"/>
+      <path d="M20 2L25 3 23 8 20 10 19 9Z"/>
+      <path d="M4 3Q9 4 10 7L8 9 5 7Z"/>
+      <path d="M21 17Q25 25 33 28L40 31 39 33Q30 33 24 27L19 20Z"/>
+      <path d="M12 23L26 21 29 23 27 29 23 31 18 30 21 28 24 27 24 24 16 26 15 33Q18 37 27 35L31 33 32 36 28 39 18 40Q11 38 11 34Z"/>
+      <path d="M15 27L18 27 17 34 22 34 25 32 25 35 20 36 16 35Z"/>
+    </g>
+    <g id="glyph-jiu">
+      <path d="M9 1L12 3 11 10 8 13 7 10Z"/>
+      <path d="M27 0L30 2 28 8 25 10 24 8Z"/>
+      <path d="M2 7L28 5 34 6 33 8 5 10 1 9Z"/>
+      <path d="M14 10L17 11Q14 17 9 20L5 21 9 16Z"/>
+      <path d="M22 10L25 12 23 14 21 13Z"/>
+      <path d="M13 16L33 13 35 15 29 17 14 18 10 18Z"/>
+      <path d="M12 17L15 18 14 26 31 24 34 26 32 28 13 29 11 27Z"/>
+      <path d="M21 16L24 17 23 26 21 27Z"/>
+      <path d="M15 21L31 18 33 20 30 22 15 24Z"/>
+      <path d="M12 31L16 32 16 40 29 39 29 30 24 31 23 35 28 34 28 36 22 38 20 36 20 31 16 32 14 30 29 28 32 30 32 40 30 43 16 43 12 41Z"/>
+    </g>
+    <g id="glyph-ti">
+      <path d="M9 2L22 1 25 3 24 14 21 17 10 17 7 15Z"/>
+      <path d="M11 5L11 13 21 13 21 5Z" fill="#dbc198"/>
+      <path d="M10 8L22 6 22 9 10 11Z"/>
+      <path d="M3 21L23 18 27 20 24 22 5 24 1 23Z"/>
+      <path d="M14 22L18 22 17 33 14 35 13 32Z"/>
+      <path d="M17 26L24 24 26 26 24 28 17 29Z"/>
+      <path d="M7 25L10 26 9 31 5 36 1 38 4 31Z"/>
+      <path d="M9 30Q16 35 26 37L40 38 41 40 34 42Q19 40 11 35L7 33Z"/>
+      <path d="M28 2L38 0 41 2 39 4 33 5 31 9 38 8 41 10 39 30 36 32 35 30 36 12 30 13 29 30 26 31 27 13 28 10 30 5 27 5Z"/>
+      <path d="M30 16L36 14 36 17 30 19ZM29 22L36 20 36 23 29 25Z"/>
+      <path d="M31 29L33 31 29 35 25 36 27 32Z"/>
+      <path d="M36 30Q42 32 41 35L38 35 35 32Z"/>
+    </g>
+    <g id="glyph-ming">
+      <path d="M2 6L6 6 7 19 13 18 13 7 6 8 4 6 14 3 17 6 16 22 13 25 11 22 6 23 3 25 2 21Z"/>
+      <path d="M6 13L13 11 13 14 6 16Z"/>
+      <path d="M22 3L33 1 37 3 37 31 35 35 32 34 28 29 33 30 33 6 25 7 25 19Q24 29 18 33L16 33 20 25 21 16Z"/>
+      <path d="M24 12L33 10 34 13 24 15ZM23 20L33 18 33 21 23 23Z"/>
+    </g>
+    <g id="glyph-tu">
+      <path d="M17 1L21 2 22 5 18 7 15 5Z"/>
+      <path d="M10 6L30 3 35 5 34 12 30 14 14 15 13 22Q11 33 3 39L0 39 7 29 9 18 9 10Z"/>
+      <path d="M14 9L14 12 30 10 31 7Z" fill="#d8bc91"/>
+      <path d="M17 19L32 16 36 18 32 20 17 22 14 21Z"/>
+      <path d="M24 14L27 15 26 27 23 30 23 21Z"/>
+      <path d="M12 27L35 23 39 25 36 27 14 30 10 29Z"/>
+      <path d="M32 12L35 14Q30 23 19 30L9 35 6 34 16 28 26 19Z"/>
+      <path d="M20 31L34 28 37 30 36 39 33 41 31 38 22 39 19 40 18 37Z"/>
+      <path d="M22 33L22 36 32 35 33 32Z" fill="#d9be96"/>
+    </g>
+    <g id="glyph-long">
+      <path d="M3 5L12 2 16 4 11 14Q17 18 13 24L9 25 7 23 10 22Q13 20 8 14L11 7 7 7 7 32 5 37 3 35 4 17Z"/>
+      <path d="M23 1L27 3 25 7 20 12 16 14 16 12Z"/>
+      <path d="M23 7L33 4 37 6Q33 14 22 20L16 21 20 17 30 10 31 8 23 10Z"/>
+      <path d="M22 10Q29 17 40 18L42 20 37 22Q27 20 20 14Z"/>
+      <path d="M24 21L28 22 27 26 34 24 38 26 34 28 27 29 27 33 37 31 40 33 37 35 17 38 14 36 24 34 24 30 18 31 16 29 23 27Z"/>
+      <path d="M20 22L23 24 19 29 15 31 14 30Z"/>
+      <path d="M26 35L28 36 27 40 37 38 41 40 38 42 14 44 11 42 24 40Z"/>
+    </g>
+    <g id="glyph-zhuan">
+      <path d="M7 2L11 3 12 12 18 10 21 12 17 14 12 15 13 32 10 36 5 33 3 30 9 32 9 18 3 20 0 18 1 16 9 14Z"/>
+      <path d="M3 25L18 18 19 20 9 27 3 29 1 27Z"/>
+      <path d="M23 1L29 2 31 6 29 10 24 9 23 7 28 7 27 4 24 4 23 14 28 13 32 11 31 15 27 17 21 16 20 13 21 5Z"/>
+      <path d="M33 1L38 3 39 8 37 11 34 10 36 7 35 4 33 5 33 14 37 15 41 13 41 16 37 18 31 17 30 14Z"/>
+      <path d="M23 20L25 21 24 25 31 24 32 19 35 20 34 24 40 23 42 25 35 27 34 30 40 29 42 31 37 33 20 34 18 32 23 30 23 27 19 27 18 25Z"/>
+      <path d="M26 27L26 30 31 29 31 26Z" fill="#d8bc91"/>
+      <path d="M24 34L27 35 23 39 17 41 16 40Z"/>
+      <path d="M33 34Q39 35 42 40L40 42 36 39 31 36Z"/>
+    </g>
+    <g id="glyph-zong">
+      <path d="M9 1L13 3 11 7 5 14 9 14 14 9 17 11 12 17 5 23 13 21 14 18 17 20 17 25 14 26 12 24 3 27 0 25 2 21 7 17 2 17 1 14Z"/>
+      <path d="M8 26L12 25 12 37 10 41 8 37Z"/>
+      <path d="M4 28L6 29 4 37 1 39 0 36Z"/>
+      <path d="M14 27Q19 30 17 34L14 34 12 29Z"/>
+      <path d="M25 1L29 3 24 9 22 14 29 13 31 5 35 4 39 6 39 22 36 25 33 24 24 25 21 23 21 13 23 6Z"/>
+      <path d="M25 16L25 21 34 20 35 8 33 9 31 15Z" fill="#dbc198"/>
+      <path d="M27 16Q32 16 33 19L31 21 27 19Z"/>
+      <path d="M24 27L27 28 28 31 26 33 22 30Z"/>
+      <path d="M20 29L23 30 22 36Q26 39 33 36L36 33 38 35 36 39 30 41 23 40 19 36Z"/>
+      <path d="M17 29L20 31 18 37 15 38 14 35Z"/>
+      <path d="M36 27Q43 28 44 32L42 34 39 31 35 29Z"/>
+    </g>
+    <g id="glyph-ji">
+      <path d="M13 1L17 3Q14 9 7 15L3 16 8 10Z"/>
+      <path d="M18 3L22 4 24 7 22 9 18 7Z"/>
+      <path d="M11 10L15 10 14 22 32 20 35 22 31 24 12 26 10 24Z"/>
+      <path d="M15 9L30 6 34 8 31 10 15 12Z"/>
+      <path d="M15 15L29 12 32 14 29 16 15 18Z"/>
+      <path d="M14 21L29 18 32 19 30 21 15 24Z"/>
+      <path d="M21 10L24 10 23 23 21 25Z"/>
+      <path d="M18 25L23 26 22 38 20 42 18 40Z"/>
+      <path d="M3 30L29 26 35 28 36 30 28 31 5 34 1 33Z"/>
+      <path d="M16 32Q12 38 4 40L0 40 8 35 13 31Z"/>
+      <path d="M25 32Q32 35 40 37L41 40Q31 41 24 35L22 32Z"/>
+    </g>
+    <g id="glyph-cun">
+      <path d="M14 1L19 3 17 9 10 22 3 28 0 28 8 17 13 8Z"/>
+      <path d="M4 9L27 5 34 7 34 9 28 10 7 13 2 12Z"/>
+      <path d="M11 20L14 20 13 36 11 41 9 38 10 25Z"/>
+      <path d="M20 16L31 12 36 14Q33 19 27 23L26 27 25 37 22 40 18 38 15 34 22 36 23 25 22 23 27 17 20 19 17 18Z"/>
+      <path d="M16 27L31 24 37 26 35 28 18 30 15 29Z"/>
+    </g>
+    <g id="glyph-four">
+      <path d="M2 9L9 8 28 4 35 6 36 10 31 28 28 31 10 33 6 32 3 27Z"/>
+      <path d="M8 12L10 27 27 25 30 10 23 11 22 22 19 24 16 23 16 21 19 20 20 11 16 12 15 20 10 25 9 23 12 17 12 12Z" fill="#ceb48d"/>
+      <path d="M36 3L40 6 38 12 35 15 35 11Z"/>
+    </g>
+    <g id="glyph-zero">
+      <path d="M21 3Q31 3 31 13 30 24 21 28 13 31 8 26 4 22 8 13 12 5 21 3ZM20 7Q14 8 12 15 8 23 15 24 23 25 26 17 29 8 20 7Z" fill-rule="evenodd"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0H1600V1532H0Z" fill="url(#table)"/>
+    <path d="M510 0V1532M1022 0V1532" stroke="#211f20" stroke-width="6" opacity=".5"/>
+    <path d="M517 0V1532M1028 0V1532" stroke="#57534d" stroke-width="2" opacity=".24"/>
+    <path d="M0 583H1600M0 729H1600" stroke="#171619" stroke-width="7" opacity=".35"/>
+    <path d="M0 582H1600M0 722H1600" stroke="#77716a" stroke-width="2" opacity=".3"/>
+    <path d="M713 0H832V56H713Z" fill="#211e20" opacity=".7"/>
+    <path d="M0 0H1600V1532H0Z" fill="url(#table-grain)"/>
+    <path d="M54 69L701 52 743 65 1432 56Q1542 58 1556 93L1548 1469 1536 1487 1398 1498 796 1500 724 1495 70 1492 43 1485Z" fill="#211b1d" opacity=".42"/>
+    <g id="page-block">
+      <path d="M1387 50Q1438 48 1493 57 1538 58 1551 87L1554 111 1540 1468 1517 1471 1504 1469 1486 1477 1468 1474 1455 1480 1410 1482 1388 1465Z" fill="url(#edges)"/>
+      <path d="M1396 51Q1469 51 1507 62L1538 75 1547 94 1537 1467 1398 1480Z" fill="url(#page-lines)"/>
+      <path d="M1408 57L1414 1478M1421 55L1425 1477M1436 55L1440 1477M1450 57L1453 1475M1468 59L1470 1475M1483 61L1482 1472M1500 65L1495 1472M1520 68L1513 1469M1536 79L1528 1469" fill="none" stroke="#66523d" opacity=".28"/>
+      <path d="M1429 56L1433 1478M1460 58L1463 1476M1489 61L1489 1474M1511 65L1504 1471" fill="none" stroke="#e6caa1" stroke-width="2" opacity=".45"/>
+    </g>
+    <g id="left-page">
+      <path d="M56 55Q64 48 100 51L697 48 723 49Q730 63 728 100L728 1475Q721 1486 673 1485L50 1477Z" fill="url(#left-paper)"/>
+      <g clip-path="url(#left-clip)">
+        <path d="M47 47H735V1490H47Z" fill="url(#paper-light)"/>
+        <path d="M47 47H735V1490H47Z" fill="url(#paper-grain)"/>
+        <path d="M63 59Q365 64 711 55M62 1473Q425 1480 707 1479" fill="none" stroke="#f0d6ab" stroke-width="3" opacity=".37"/>
+        <path d="M63 59L59 1476M67 60L64 1475" fill="none" stroke="#8d7655" stroke-width="1.5" opacity=".43"/>
+        <path d="M89 405L90 1278 661 1284 663 397 70 391 69 1254" fill="none" stroke="#92996a" stroke-width="2.6" opacity=".38"/>
+        <path d="M90 402H660V1281H90Z" fill="url(#grid-left)"/>
+        <path d="M92 439L657 442M93 1012L655 1017M93 1188L654 1194" fill="none" stroke="#999f70" stroke-width=".8" opacity=".18"/>
+        <path d="M105 655l3 7-2 10-5 4 3-12-2-6Z" fill="#a08056" opacity=".22"/>
+        <path d="M105 657l4 6" fill="none" stroke="#a17c4e" stroke-width="2" opacity=".19"/>
+        <path d="M377 70l2 5-1 2-2-6ZM335 487l2 3-1 3-2-3ZM468 536l2 1-1 4-2-1ZM139 1030l3-2-1 5-4 2ZM500 1386l5-1 1 2-4 2Z" fill="#92754e" opacity=".37"/>
+        <path d="M290 1138l29-4 33 5-14 12-31 1Z" fill="#d1b383" opacity=".14"/>
+        <path d="M83 950Q232 930 330 969T660 962M102 191Q263 204 427 189T690 201" fill="none" stroke="#f0d6ad" stroke-width="5" opacity=".055"/>
+      </g>
+      <path d="M55 55Q357 45 692 49L724 48" fill="none" stroke="#cbb18b" stroke-width="3"/>
+      <path d="M50 1477Q343 1487 676 1485 717 1486 727 1475" fill="none" stroke="#9a7f5a" stroke-width="2"/>
+    </g>
+    <g id="right-page">
+      <path d="M728 62Q757 50 800 50L1404 51 1410 1469Q1393 1484 1350 1483L795 1485Q749 1487 728 1475Z" fill="url(#right-paper)"/>
+      <g clip-path="url(#right-clip)">
+        <path d="M724 44H1415V1491H724Z" fill="url(#paper-light)"/>
+        <path d="M724 44H1415V1491H724Z" fill="url(#paper-grain)"/>
+        <path d="M748 65Q1031 55 1399 61" fill="none" stroke="#f3d8ac" stroke-width="5" opacity=".2"/>
+        <path d="M810 510L809 401Q1049 395 1402 397L1406 1283 816 1285 812 1279 810 686" fill="none" stroke="#909768" stroke-width="2.5" opacity=".42"/>
+        <path d="M811 410H1405V1282H811Z" fill="url(#grid-right)"/>
+        <path d="M818 710L1399 708M819 932L1400 927M820 1197L1403 1193" fill="none" stroke="#989f6d" stroke-width=".9" opacity=".18"/>
+        <path d="M1402 59L1408 1470" fill="none" stroke="#8e7353" stroke-width="1.4" opacity=".35"/>
+        <path d="M1052 467Q1059 466 1061 472L1058 477 1053 475 1049 471Z" fill="#b09167" opacity=".2"/>
+        <path d="M1053 469l5 2-2 2-3-1Z" fill="#e8cea6" opacity=".5"/>
+        <path d="M944 1068l3 1-1 4-3-1ZM945 1104l5 1-2 3-4-1ZM1190 1008l3-1 1 3-4 2ZM1128 1179l3 2-2 4-2-3ZM812 253l2 1-1 3ZM774 286l2 2-1 4-2-1Z" fill="#aa8657" opacity=".38"/>
+        <path d="M791 1082l6-4 2 2-6 4Z" fill="#f2d9b2" opacity=".52"/>
+        <path d="M800 883Q958 852 1105 889T1373 875M832 272Q1041 294 1344 278" fill="none" stroke="#efdab5" stroke-width="4" opacity=".06"/>
+      </g>
+      <path d="M729 63Q753 49 802 50L1404 51" fill="none" stroke="#c6aa80" stroke-width="2"/>
+      <path d="M729 1475Q756 1489 805 1485L1374 1482 1409 1475" fill="none" stroke="#9e815c" stroke-width="2" opacity=".7"/>
+      <path d="M728 65V1474" stroke="#977448" stroke-width="2" opacity=".23"/>
+    </g>
+  </g>
+
+  <g id="calligraphy" fill="#49463b" opacity=".91">
+    <g id="column-1">
+      <g id="character-1-1" transform="translate(614 497) scale(.83 .68) rotate(-4 20 20)">
+        <use href="#glyph-ten"/>
+      </g>
+      <g id="character-1-2" transform="translate(613 542) scale(.88 .68) rotate(-3 20 20)">
+        <use href="#glyph-three"/>
+      </g>
+      <g id="character-1-3" transform="translate(613 577) scale(.86 .94) rotate(-3 20 20)">
+        <use href="#glyph-hua"/>
+        <path d="M18 4l.7 11-.6 9-.4-14Z" fill="#dbc198" opacity=".5"/>
+      </g>
+    </g>
+    <g id="column-2">
+      <g id="character-2-1" transform="translate(546 449) scale(1.05 .88) rotate(-3 20 20)">
+        <use href="#glyph-ju"/>
+      </g>
+      <g id="character-2-2" transform="translate(545 536) scale(1.01 .92) rotate(-5 20 20)">
+        <use href="#glyph-bu"/>
+      </g>
+    </g>
+    <g id="column-3">
+      <g id="character-3-1" transform="translate(481 400) scale(1.02 .92) rotate(-4 20 20)">
+        <use href="#glyph-ju"/>
+      </g>
+      <g id="character-3-2" transform="translate(486 450) scale(1.03 .78) rotate(1 20 20)">
+        <use href="#glyph-wen"/>
+      </g>
+      <g id="character-3-3" transform="translate(491 496) scale(.69 .61) rotate(-4 20 20)">
+        <use href="#glyph-ten"/>
+      </g>
+      <g id="character-3-4" transform="translate(488 540) scale(.86 .67) rotate(-2 20 20)">
+        <use href="#glyph-two"/>
+      </g>
+      <g id="character-3-5" transform="translate(486 575) scale(1.07 .94) rotate(2 20 20)">
+        <use href="#glyph-juan"/>
+      </g>
+      <g id="character-3-6" transform="translate(503 624) scale(.71 .77) rotate(-4 20 20)">
+        <use href="#glyph-jiu"/>
+      </g>
+      <g id="character-3-7" transform="translate(498 669) scale(.82 .8) rotate(2 20 20)">
+        <use href="#glyph-ti"/>
+      </g>
+      <g id="character-3-8" transform="translate(501 718) scale(.81 .72) rotate(-2 20 20)">
+        <use href="#glyph-ming"/>
+      </g>
+      <g id="character-3-9" transform="translate(498 756) scale(.86 .82) rotate(1 20 20)">
+        <use href="#glyph-tu"/>
+      </g>
+      <g id="character-3-10" transform="translate(500 800) scale(.74 .74) rotate(-2 20 20)">
+        <use href="#glyph-long"/>
+      </g>
+      <g id="character-3-11" transform="translate(498 846) scale(.75 .73) rotate(1 20 20)">
+        <use href="#glyph-zhuan"/>
+      </g>
+      <g id="character-3-12" transform="translate(483 1110) scale(.91 .83) rotate(-3 20 20)">
+        <use href="#glyph-zong"/>
+      </g>
+      <g id="character-3-13" transform="translate(485 1151) scale(.9 .83) rotate(-2 20 20)">
+        <use href="#glyph-ji"/>
+      </g>
+      <g id="character-3-14" transform="translate(485 1197) scale(.93 .86) rotate(1 20 20)">
+        <use href="#glyph-cun"/>
+      </g>
+      <g id="character-3-15" transform="translate(484 1245) scale(.95 .77) rotate(-3 20 20)">
+        <use href="#glyph-three"/>
+      </g>
+    </g>
+    <g id="column-4">
+      <g id="character-4-1" transform="translate(67 705) scale(.76 .58) rotate(-3 20 20)">
+        <use href="#glyph-ten"/>
+      </g>
+      <g id="character-4-2" transform="translate(69 733) scale(.54 .51)">
+        <use href="#glyph-three"/>
+      </g>
+      <g id="character-4-3" transform="translate(67 751) scale(.63 .79) rotate(1 20 20)">
+        <use href="#glyph-hua"/>
+      </g>
+      <g id="character-4-4" transform="translate(65 885) scale(.7 .68) rotate(-3 20 20)">
+        <use href="#glyph-ju"/>
+      </g>
+      <g id="character-4-5" transform="translate(66 1239) scale(.63 .57)">
+        <use href="#glyph-one"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="seals-and-inscriptions" fill="#49453d">
+    <g id="right-edge-inscription" opacity=".9">
+      <g id="edge-character-1" transform="translate(1381 1108) scale(.79 .78) rotate(-6 20 20)">
+        <use href="#glyph-one"/>
+      </g>
+      <g id="edge-character-2" transform="translate(1383 1158) scale(.68 .6) rotate(-4 20 20)">
+        <use href="#glyph-four"/>
+      </g>
+      <g id="edge-character-3" transform="translate(1384 1200) scale(.67 .69) rotate(5 20 20)">
+        <use href="#glyph-zero"/>
+      </g>
+      <g id="edge-character-4" transform="translate(1383 1244) scale(.71 .78) rotate(-4 20 20)">
+        <use href="#glyph-one"/>
+      </g>
+      <g id="edge-ink-traces" opacity=".55">
+        <path d="M1407 1113l3 1-1 5-2-1ZM1418 1116l2 1v4l-2-2ZM1427 1115l1 1v7l-1-3ZM1433 1119l2 1-1 4-1-2ZM1453 1112l1 1v5l-1-2Z"/>
+        <path d="M1427 1158l2 2-1 8-1-2ZM1424 1167l2 2v4l-2-1ZM1410 1155l2 1-1 5-2-1Z"/>
+        <path d="M1415 1210l2 1v4l-2-1ZM1420 1215l2 1-1 4-1-1ZM1426 1208l2 1-1 5-1-2ZM1433 1212l1 1 1 5-2-2ZM1453 1201l2 2-1 6-1-2Z"/>
+        <path d="M1421 1252l2 1-1 6-1-2ZM1429 1257l2 1-1 5-2-1ZM1432 1248l2 1v4l-2-1ZM1423 1266l1-1 1 3-1 3-1-1Z"/>
+      </g>
+    </g>
+  </g>
+  <g id="other-elements"/>
+</svg>

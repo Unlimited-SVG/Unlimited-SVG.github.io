@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#344659"/>
+      <stop offset=".48" stop-color="#293c50"/>
+      <stop offset="1" stop-color="#172a3a"/>
+    </linearGradient>
+    <radialGradient id="skyGlow" cx=".33" cy=".02" r=".64" gradientTransform="translate(0 -.15) scale(1 1.3)">
+      <stop stop-color="#a3a18a" stop-opacity=".29"/>
+      <stop offset=".48" stop-color="#74766b" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#777b72" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="distantGreen" x2=".2" y2="1">
+      <stop stop-color="#1b2524"/>
+      <stop offset=".55" stop-color="#111d1b"/>
+      <stop offset="1" stop-color="#121914"/>
+    </linearGradient>
+    <linearGradient id="leftHedge" x1="0" y1="0" x2="1" y2=".65">
+      <stop stop-color="#0a1413"/>
+      <stop offset=".55" stop-color="#17201a"/>
+      <stop offset="1" stop-color="#1d271d"/>
+    </linearGradient>
+    <linearGradient id="rightHedge" x1=".1" y1="1" x2=".65" y2="0">
+      <stop stop-color="#101816"/>
+      <stop offset=".48" stop-color="#090f10"/>
+      <stop offset="1" stop-color="#060b0e"/>
+    </linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#141c18"/>
+      <stop offset=".48" stop-color="#303629"/>
+      <stop offset=".72" stop-color="#3d4031"/>
+      <stop offset="1" stop-color="#1a221b"/>
+    </linearGradient>
+    <linearGradient id="verge" x1=".2" y1="0" x2=".5" y2="1">
+      <stop stop-color="#1b261f"/>
+      <stop offset=".5" stop-color="#353a2b"/>
+      <stop offset="1" stop-color="#444534"/>
+    </linearGradient>
+    <linearGradient id="asphalt" x1=".4" y1="0" x2=".55" y2="1">
+      <stop stop-color="#303a34"/>
+      <stop offset=".25" stop-color="#55594e"/>
+      <stop offset=".6" stop-color="#64655b"/>
+      <stop offset="1" stop-color="#51544a"/>
+    </linearGradient>
+    <radialGradient id="headlights" cx=".49" cy=".34" r=".64" gradientTransform="translate(0 .08) scale(1 .87)">
+      <stop stop-color="#aaa597" stop-opacity=".62"/>
+      <stop offset=".35" stop-color="#a39e8d" stop-opacity=".4"/>
+      <stop offset=".7" stop-color="#8a8979" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#b1ac95" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paint" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#72786c"/>
+      <stop offset=".42" stop-color="#a7a79a"/>
+      <stop offset="1" stop-color="#b9baad"/>
+    </linearGradient>
+    <linearGradient id="curb" x1=".7" y1="0" x2=".3" y2="1">
+      <stop stop-color="#535748"/>
+      <stop offset=".5" stop-color="#686b59"/>
+      <stop offset="1" stop-color="#777968"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx=".5" cy=".51" r=".71">
+      <stop offset=".36" stop-color="#02070a" stop-opacity="0"/>
+      <stop offset=".79" stop-color="#02070a" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#02070a" stop-opacity=".42"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="smallSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.3"/>
+    </filter>
+    <path id="leafSpray" d="M0 26C-12 17-27 22-31 12C-29 7-22 6-15 9C-26-4-17-12-8-4C-10-19 0-24 4-11C12-26 24-17 18-6C31-15 40-5 29 2C46 2 47 14 31 17C41 27 30 34 18 27C20 41 8 40 4 31C-4 42-15 37-11 28Z"/>
+    <g id="twig" fill="none" stroke="#111b1a" stroke-linecap="round">
+      <path d="M0 180L15 102L24 35L20 0M15 103L-22 57L-37 8M18 78L58 39L80-2M24 37L46 18M-17 62L-52 37M57 40L91 30" stroke-width="5"/>
+      <path d="M-29 34L-10 16M-24 52L-66 7M65 24L57 3M35 62L73 58" stroke-width="2"/>
+    </g>
+    <clipPath id="roadClip">
+      <path d="M289 900L518 715L679 587Q707 556 720 541L750 527L705 513L759 511L843 518Q879 522 917 549L1600 900Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="background">
+    <path fill="url(#sky)" d="M0 0H1600V900H0Z"/>
+    <path fill="url(#skyGlow)" d="M0 0H1600V600H0Z"/>
+    <path fill="#71796c" opacity=".08" filter="url(#soft)" d="M248 0H662L623 100L590 237L533 252L454 166L389 70Z"/>
+    <path fill="#536474" opacity=".17" d="M217 0L348 0L390 133L463 227L232 222Z"/>
+  </g>
+
+  <g id="distant-woodland">
+    <g fill="none" stroke="#172422" stroke-linecap="round">
+      <path stroke-width="18" d="M633 426L631 274L619 201L617 134L633 43L640-15"/>
+      <path stroke-width="10" d="M625 269L584 196L553 169L539 110L522 35M619 185L670 120L707 88L742 25M630 133L586 72L571 3"/>
+      <path stroke-width="5" d="M558 178L497 121L475 66L446 32M538 104L574 42L578 0M583 195L582 105M677 114L680 41M699 95L762 84L811 24M633 45L698 0M498 124L431 99L410 49"/>
+      <path stroke-width="11" d="M686 382L699 271L731 223L751 160L790 111L807 55"/>
+      <path stroke-width="5" d="M731 224L693 176L685 115M751 164L819 124L837 91M789 112L755 62L758 5M816 123L865 117L909 71"/>
+      <path stroke-width="14" d="M1009 371L1006 237L1003 151L1002 56L1009-10"/>
+      <path stroke-width="7" d="M1003 191L963 151L943 88L918 62M1004 156L1044 112L1075 49M1004 102L963 57L955 6"/>
+      <path stroke-width="3" d="M963 151L907 129L877 81M943 91L980 45M1043 112L1100 94L1136 66M1047 108L1037 55M1003 57L1042 13"/>
+      <path stroke-width="16" d="M1039 337L1048 224L1064 130L1080 37L1102-15"/>
+      <path stroke-width="11" d="M1099 306L1111 206L1108 126L1119 39L1120 0"/>
+      <path stroke-width="5" d="M1110 176L1168 131L1186 65M1107 126L1071 94M1118 62L1161 27M1061 139L1028 94"/>
+      <path stroke-width="9" d="M1264 255L1253 158L1261 76L1257 0M1328 204L1332 92L1360 0"/>
+      <path stroke-width="4" d="M1255 134L1214 95L1200 44M1260 77L1304 42M1333 92L1298 60L1288 12M1334 78L1378 54"/>
+    </g>
+    <g fill="#26312a" opacity=".54">
+      <use href="#leafSpray" transform="translate(347 3) scale(2.5)"/>
+      <use href="#leafSpray" transform="translate(420 59) scale(2.8)"/>
+      <use href="#leafSpray" transform="translate(485 129) scale(2.4)"/>
+      <use href="#leafSpray" transform="translate(544 180) scale(2)"/>
+      <use href="#leafSpray" transform="translate(575 26) scale(2.7)"/>
+      <use href="#leafSpray" transform="translate(674 53) scale(2.4)"/>
+      <use href="#leafSpray" transform="translate(733 29) scale(2.3)"/>
+      <use href="#leafSpray" transform="translate(785 85) scale(1.9)"/>
+      <use href="#leafSpray" transform="translate(847 73) scale(2.1)"/>
+      <use href="#leafSpray" transform="translate(911 15) scale(2.4)"/>
+    </g>
+    <path fill="url(#distantGreen)" d="M0 223L35 190L104 206L139 178L220 210L277 214L321 229L382 230L426 243L478 224L527 235L570 261L601 267L632 295L670 320L707 304L751 287L789 276L811 260L830 285L867 282L890 302L926 284L950 276L979 251L1009 250L1029 298L1060 290L1082 274L1120 251L1172 211L1236 192L1316 193L1375 178L1490 194L1600 165V663H0Z"/>
+    <path fill="#0d1716" d="M688 396L745 379L783 390L820 365L859 379L895 353L942 373L971 349L1022 361L1080 334L1133 335L1196 316L1248 327L1294 307L1338 334L1425 317L1600 361V616L917 559L852 523L734 515L674 553Z"/>
+  </g>
+
+  <g id="overhead-canopy">
+    <path fill="#0c1515" d="M0 0H236L227 35L210 62L213 102L197 127L184 178L151 181L128 165L111 139L94 148L66 121L43 118L20 92L0 82Z"/>
+    <path fill="#101917" d="M332 0H774L760 30L734 39L711 66L681 65L653 100L626 95L608 118L579 116L560 149L535 147L523 173L497 174L480 152L454 148L449 118L425 111L418 86L390 78L387 49L363 42Z" opacity=".73"/>
+    <path fill="#0b1313" d="M851 0H1600V197L1576 191L1556 162L1517 173L1488 146L1459 155L1434 144L1395 165L1358 143L1314 164L1288 144L1257 155L1228 125L1196 129L1178 102L1144 110L1128 87L1097 92L1078 60L1043 72L1024 51L989 71L962 61L942 78L918 50L893 60L871 33Z"/>
+    <g fill="#0d1615">
+      <use href="#leafSpray" transform="translate(953 10) scale(2.4)"/>
+      <use href="#leafSpray" transform="translate(1084 35) scale(2.4)"/>
+      <use href="#leafSpray" transform="translate(1154 67) scale(2.5)"/>
+      <use href="#leafSpray" transform="translate(1251 99) scale(2.2)"/>
+      <use href="#leafSpray" transform="translate(1364 90) scale(3.8)"/>
+      <use href="#leafSpray" transform="translate(1498 114) scale(3.5)"/>
+    </g>
+    <path d="M1168 0L1179 115L1192 151M1191 0L1194 92M1223 0L1237 133M1289 0L1282 124M1444 0L1433 165" fill="none" stroke="#090f10" stroke-width="9"/>
+  </g>
+
+  <g id="roadside-ground">
+    <path fill="url(#verge)" d="M0 528L294 509L496 504L669 524L736 533L633 621L508 737L302 900H0Z"/>
+    <path fill="#243126" d="M0 589L162 569L307 581L443 564L562 544L672 518L729 525L664 564L558 606L459 660L338 712L222 775L0 828Z"/>
+    <path fill="#161f1a" d="M0 692L83 668L169 632L239 640L305 608L387 617L461 581L552 572L595 550L658 544L621 574L552 602L462 641L389 673L317 709L247 739L165 772L88 802L0 817Z"/>
+    <path fill="#283326" d="M907 527L1046 523L1175 561L1600 662V900H1295L1108 721L998 612Z"/>
+    <path fill="#354034" opacity=".55" d="M967 552L1036 536L1118 561L1166 596L1263 617L1308 646L1421 673L1600 713V817L1441 741L1265 679L1144 640L1024 584Z"/>
+    <path fill="#4d5140" opacity=".4" d="M0 845L132 795L214 770L309 716L366 703L317 754L198 832L94 900H0Z"/>
+  </g>
+
+  <g id="roadway">
+    <path fill="url(#asphalt)" d="M289 900L518 715L679 587Q707 556 720 541L750 527L705 513L759 511L843 518Q879 522 917 549L1600 900Z"/>
+    <path fill="url(#headlights)" clip-path="url(#roadClip)" d="M200 507H1600V900H200Z"/>
+    <path fill="#b8b3a1" opacity=".11" filter="url(#soft)" d="M424 891L612 680L739 567L797 562L753 625L687 704L643 851Z"/>
+    <path fill="#bcb6a5" opacity=".09" filter="url(#soft)" d="M852 569L925 597L1048 707L1185 866L1013 900L955 727L872 646Z"/>
+    <path fill="#202922" opacity=".24" filter="url(#smallSoft)" d="M720 557L766 540L853 540L909 558L933 580L873 568L815 562L774 563L749 574Z"/>
+    <path fill="#747a6a" d="M704 505L764 508L800 513L860 515L858 523L790 522L750 527L722 522L711 517Z" opacity=".7"/>
+    <path fill="#909181" opacity=".4" d="M751 518L858 518L856 522L784 525L750 530L724 524Z"/>
+    <path fill="#1d241e" d="M289 900L374 827L464 761L537 695L625 626L677 577L711 549L730 535L733 539L711 558L683 588L642 628L581 677L524 727L459 780L385 841L317 900Z"/>
+    <path fill="url(#curb)" d="M227 900L306 845L369 802L436 758L491 711L554 663L605 617L653 581L690 557L711 539L726 532L723 538L699 557L676 577L641 597L610 625L566 666L525 701L479 740L451 762L394 812L351 843L279 900Z" opacity=".72"/>
+    <path fill="#92917d" opacity=".25" d="M238 895L319 840L379 802L420 777L431 776L365 827L286 885L272 900H235Z"/>
+    <path fill="#444a3e" d="M581 570L628 552L666 546L684 551L663 565L606 580L586 588L571 586Z"/>
+    <path fill="#676c5a" opacity=".53" d="M587 565L628 552L670 548L685 552L675 560L632 566L603 578L584 577Z"/>
+    <path fill="url(#paint)" d="M881 526L892 533L957 593L1047 673L1158 771L1307 900H1278L1139 777L1036 683L950 601L889 540Z"/>
+    <path fill="#d5d2be" opacity=".2" d="M975 618L1068 699L1167 786L1299 900H1291L1159 786L1062 705Z"/>
+  </g>
+
+  <g id="left-hedgerow">
+    <path fill="url(#leftHedge)" d="M0 249L24 232L49 245L77 221L110 236L133 216L167 220L192 202L229 213L259 230L304 225L337 240L376 228L413 242L459 235L492 249L526 239L559 260L585 258L609 282L632 291L647 321L667 335L673 384L681 421L676 463L661 492L648 520L616 540L578 551L548 567L500 580L464 599L416 615L356 638L307 651L255 682L207 692L148 718L93 729L44 754L0 754Z"/>
+    <path fill="#253023" opacity=".36" d="M217 235L276 248L322 241L337 269L381 264L411 294L455 282L494 313L541 307L561 348L593 365L604 416L625 439L615 481L591 495L583 525L537 532L514 547L470 550L441 567L385 573L331 602L287 601L252 625L204 621L175 643L173 592L199 544L220 487L224 408L206 365Z"/>
+    <path fill="#0b1412" d="M0 394L56 376L92 397L139 391L156 435L198 442L188 490L210 511L185 557L181 606L147 641L115 648L92 677L56 680L41 711L0 719Z"/>
+    <g fill="#17241b">
+      <use href="#leafSpray" transform="translate(274 259) scale(2.1)"/>
+      <use href="#leafSpray" transform="translate(373 270) scale(2.2)"/>
+      <use href="#leafSpray" transform="translate(471 287) scale(2.1)"/>
+      <use href="#leafSpray" transform="translate(552 335) scale(1.9)"/>
+      <use href="#leafSpray" transform="translate(610 391) scale(1.5)"/>
+      <use href="#leafSpray" transform="translate(573 467) scale(1.5)"/>
+      <use href="#leafSpray" transform="translate(490 486) scale(1.9)"/>
+      <use href="#leafSpray" transform="translate(395 501) scale(2.2)"/>
+      <use href="#leafSpray" transform="translate(299 539) scale(2.1)"/>
+      <use href="#leafSpray" transform="translate(225 601) scale(1.8)"/>
+    </g>
+    <g fill="none" stroke="#394331" opacity=".35" stroke-linecap="round">
+      <path d="M396 608L420 546L437 500M420 551L405 521M437 510L461 483M527 561L548 511L540 478M548 518L574 499M595 537L611 481M244 657L261 618L254 581M269 617L286 594" stroke-width="3"/>
+      <path d="M373 622L380 590M357 634L362 604M457 592L465 571M547 558L565 551M603 542L632 529" stroke-width="2"/>
+    </g>
+  </g>
+
+  <g id="foreground-tree">
+    <path fill="url(#trunk)" d="M120 0L202 0L199 91L188 161L181 234L177 297L182 365L177 419L187 471L182 517L188 559L177 588L150 598L119 583L104 555L107 512L115 469L113 425L120 378L116 334L119 287L109 244L118 195L119 140L115 89Z"/>
+    <path fill="#56583e" opacity=".16" d="M155 0L177 0L168 160L159 255L156 317L165 391L155 462L163 523L153 575L137 569L132 533L143 474L139 403L145 351L135 277L143 212L142 113Z"/>
+    <path fill="#101b16" opacity=".65" d="M120 0L137 0L136 114L129 202L135 243L128 289L133 337L126 388L131 429L124 483L127 533L119 565L104 555L107 512L115 469L113 425L120 378L116 334L119 287L109 244L118 195Z"/>
+    <path fill="none" stroke="#65664a" opacity=".15" stroke-width="4" d="M162 312L152 389L160 414L151 450M155 493L150 535M159 216L149 269M162 104L153 162"/>
+    <path fill="#0f1c16" d="M81 576L104 556L127 565L146 586L172 574L192 563L216 572L211 596L186 610L153 604L134 620L111 609L86 617L68 600Z"/>
+  </g>
+
+  <g id="right-woodland">
+    <path fill="url(#rightHedge)" d="M911 435L930 407L967 393L982 366L1019 347L1046 321L1083 306L1091 269L1124 258L1135 227L1160 218L1173 183L1205 177L1219 149L1255 154L1280 131L1316 148L1341 126L1375 133L1404 118L1434 132L1459 106L1490 114L1521 95L1553 110L1600 91V723L1544 697L1502 691L1461 674L1425 684L1377 661L1331 646L1300 632L1259 625L1225 598L1182 604L1148 581L1110 570L1071 543L1033 536L1004 522L968 526L930 514L902 516L887 494Z"/>
+    <path fill="#101b16" opacity=".51" d="M1145 291L1175 260L1197 263L1229 229L1265 235L1294 211L1331 220L1359 193L1398 218L1450 185L1484 211L1538 192L1600 212V454L1558 430L1524 452L1487 427L1447 446L1404 419L1374 432L1332 401L1293 417L1247 391L1208 403L1172 373L1138 384L1106 353Z"/>
+    <path fill="#080f11" d="M1201 450L1232 406L1260 417L1285 397L1317 412L1341 387L1386 401L1405 375L1447 391L1476 367L1520 382L1553 365L1600 386V687L1550 656L1502 650L1466 626L1423 630L1384 608L1341 601L1298 574L1253 580L1222 550L1182 543L1174 503Z"/>
+    <g fill="#101917">
+      <use href="#leafSpray" transform="translate(1143 411) scale(1.9)"/>
+      <use href="#leafSpray" transform="translate(1231 347) scale(2.6)"/>
+      <use href="#leafSpray" transform="translate(1356 299) scale(3.1)"/>
+      <use href="#leafSpray" transform="translate(1467 299) scale(2.9)"/>
+      <use href="#leafSpray" transform="translate(1547 518) scale(3.3)"/>
+      <use href="#leafSpray" transform="translate(1423 505) scale(2.7)"/>
+      <use href="#leafSpray" transform="translate(1305 498) scale(2.5)"/>
+      <use href="#leafSpray" transform="translate(1089 476) scale(1.9)"/>
+    </g>
+    <path fill="#202a20" opacity=".39" d="M999 498L1025 489L1050 510L1077 503L1100 525L1132 523L1150 544L1185 551L1209 576L1237 571L1257 596L1289 599L1304 619L1268 615L1230 598L1194 590L1160 571L1122 561L1085 543L1046 539L1019 524L989 521Z"/>
+    <g stroke="#18231c" fill="none" stroke-linecap="round">
+      <use href="#twig" transform="translate(982 311) scale(.7 .95)"/>
+      <use href="#twig" transform="translate(1133 423) scale(.47 .5)"/>
+      <path stroke-width="6" d="M1444 627L1450 561L1436 491L1449 423M1450 562L1485 527M1438 505L1409 474M1556 664L1541 595L1554 549"/>
+    </g>
+  </g>
+
+  <g id="roadside-details">
+    <path fill="#16211c" d="M682 422L688 423L685 535L677 539Z"/>
+    <path fill="#252e26" d="M677 424L741 424L742 448L679 449Z"/>
+    <path fill="#858b80" d="M684 432L737 432L737 442L683 442Z"/>
+    <path fill="#b8b8aa" opacity=".6" d="M685 434H735V439H685Z"/>
+    <path fill="#535c51" d="M691 436L703 436L703 438L691 438ZM709 436H719V438H709ZM725 436H732V438H725Z"/>
+    <path fill="#495447" d="M685 409L706 409L706 417L684 417Z" opacity=".68"/>
+    <path fill="#7b8270" opacity=".55" d="M687 406L698 406L698 409L687 409Z"/>
+    <path fill="#98a695" opacity=".4" d="M979 442L986 442L984 465L980 467Z"/>
+    <path fill="#bac3ae" opacity=".45" d="M980 446L983 446L982 459L980 459Z"/>
+    <path fill="#889383" opacity=".45" d="M1132 501L1137 501L1137 510L1132 510Z"/>
+    <path fill="#323e33" d="M743 348L748 349L730 409L727 409Z"/>
+    <path fill="#c6cfbf" opacity=".83" d="M743 348L750 349L750 352L744 352Z"/>
+    <path fill="#becbc0" opacity=".66" d="M688 386L694 385L694 388L689 389Z"/>
+    <path fill="#84907f" opacity=".43" d="M659 483L663 481L664 490L659 490Z"/>
+    <path fill="#d3d9ce" d="M722 227L727 227L730 225L732 226L731 228L735 229L733 231L723 231L721 230Z"/>
+    <path fill="#dae1d7" opacity=".19" filter="url(#smallSoft)" d="M719 226L735 226L736 233L720 233Z"/>
+  </g>
+
+  <g id="foreground-verge-details" fill="none" stroke-linecap="round">
+    <g stroke="#4a503b" opacity=".5">
+      <path d="M65 844L61 827L52 818M72 843L84 824M113 822L110 805L102 799M153 798L148 781M169 795L181 779M226 760L221 745M250 747L260 732M303 714L300 698M323 702L336 691M380 672L377 658M406 660L416 647M480 613L487 602" stroke-width="3"/>
+      <path d="M1294 699L1288 678L1279 670M1335 720L1342 696M1387 744L1380 719L1367 707M1432 755L1446 733M1491 795L1485 772M1538 812L1550 788M1186 642L1188 628M1237 666L1230 648" stroke-width="3"/>
+    </g>
+    <g stroke="#18231b" opacity=".6">
+      <path d="M19 889L29 859L19 844M121 856L133 835M182 823L184 803M273 771L285 754M454 641L449 624M1395 794L1391 769L1380 760M1462 825L1472 796M1551 876L1536 843M1577 848L1584 823" stroke-width="4"/>
+    </g>
+  </g>
+
+  <g id="night-lighting">
+    <path fill="url(#skyGlow)" opacity=".38" d="M0 0H1000V650H0Z"/>
+    <path fill="url(#vignette)" d="M0 0H1600V900H0Z"/>
+  </g>
+</svg>

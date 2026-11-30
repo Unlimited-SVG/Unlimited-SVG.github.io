@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.7" y2="1">
+      <stop stop-color="#202c34"/>
+      <stop offset=".55" stop-color="#303742"/>
+      <stop offset="1" stop-color="#555052"/>
+    </linearGradient>
+    <linearGradient id="road" x1=".35" y1="0" x2=".6" y2="1">
+      <stop stop-color="#29231d"/>
+      <stop offset=".4" stop-color="#302111"/>
+      <stop offset="1" stop-color="#100e08"/>
+    </linearGradient>
+    <radialGradient id="roadLight">
+      <stop stop-color="#815322" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#6e3e17" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampGlow">
+      <stop stop-color="#ffffe3"/>
+      <stop offset=".12" stop-color="#fff5a7"/>
+      <stop offset=".28" stop-color="#ffc765" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#ff982e" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#ff813c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow">
+      <stop stop-color="#ffe0bc"/>
+      <stop offset=".15" stop-color="#ff5442"/>
+      <stop offset=".4" stop-color="#e02c21" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#d22d19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pole">
+      <stop stop-color="#484435"/>
+      <stop offset=".48" stop-color="#a68553"/>
+      <stop offset=".73" stop-color="#c08c4a"/>
+      <stop offset="1" stop-color="#4c463d"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#514a39"/>
+      <stop offset=".45" stop-color="#343024"/>
+      <stop offset="1" stop-color="#1d2018"/>
+    </linearGradient>
+    <linearGradient id="blueSign" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#112b38"/>
+      <stop offset="1" stop-color="#17333d"/>
+    </linearGradient>
+    <linearGradient id="greenSign" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#283f23"/>
+      <stop offset="1" stop-color="#16432a"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7a7c71"/>
+      <stop offset=".3" stop-color="#a7a89a"/>
+      <stop offset=".7" stop-color="#bbb6a0"/>
+      <stop offset="1" stop-color="#6b6b5b"/>
+    </linearGradient>
+    <linearGradient id="nearCar" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b3b09a"/>
+      <stop offset=".4" stop-color="#d0c8ab"/>
+      <stop offset="1" stop-color="#888677"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#413024"/>
+      <stop offset=".5" stop-color="#4b3729"/>
+      <stop offset="1" stop-color="#181713"/>
+    </linearGradient>
+    <path id="arrow" d="M-3-12H3V-3L9-5V0L0 9-9 0V-5L-3-3Z"/>
+    <g id="smallLamp">
+      <ellipse rx="12" ry="13" fill="url(#lampGlow)"/>
+      <ellipse rx="2.2" ry="1.5" fill="#fff1b8"/>
+    </g>
+    <g id="tail">
+      <ellipse rx="12" ry="15" fill="url(#redGlow)"/>
+      <rect x="-2" y="-4" width="4" height="8" rx="1.2" fill="#ffb0a2"/>
+    </g>
+    <g id="distantCar">
+      <path d="M0 10 4 3 19 2 25 6 26 15 0 15Z" fill="#6d6b5e"/>
+      <path d="M6 4H18L22 8H3Z" fill="#181c1b"/>
+      <rect x="1" y="10" width="3" height="3" fill="#fa6d56"/>
+      <rect x="22" y="10" width="3" height="3" fill="#f57459"/>
+      <rect x="10" y="12" width="6" height="2" fill="#c6ad66"/>
+      <path d="M2 15V18M23 15V18" stroke="#0e100d" stroke-width="4"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <path fill="url(#sky)" d="M0 0H1280V720H0Z"/>
+    <path d="M0 165 467 189M0 184 393 204M430 164 745 0M443 179 858 0M449 197 1020 0M390 194 679 1" fill="none" stroke="#19262d" stroke-width="2" opacity=".35"/>
+    <path d="M415 330 432 98 448 331M427 137H440M424 186H444M421 235H447M417 282H450M406 120H458M431 105V337" fill="none" stroke="#1a2327" stroke-width="3" opacity=".65"/>
+    <path d="M0 322 26 328 48 317 78 325 100 319 116 334 151 333 175 329 195 341 216 327 241 334 265 326 297 339 320 329 361 338 404 331 445 338 485 324 522 323 564 321 605 306 653 294 695 290 753 269 815 266 869 249 917 244 978 225 1038 217 1102 188 1174 171 1280 163V397H0Z" fill="#242823"/>
+  </g>
+
+  <g id="roadside-wall">
+    <path d="M543 327 669 295 672 288 686 281 692 279 692 285 718 280 725 273 737 276 855 250 860 245 881 242 894 245 966 230 969 222 991 218 1000 222 1100 196 1106 186 1132 168 1166 190 1252 161 1280 143V388L544 381Z" fill="url(#wall)"/>
+    <path d="M674 295 678 287 688 281 693 285M714 280 724 263 735 277M1098 195 1132 170 1165 189M1118 159 1273 144" fill="none" stroke="#6b6b5f" stroke-width="3" opacity=".5"/>
+    <path d="M555 338 680 305 806 279 949 250 1102 218 1280 177M679 309V359M726 295V354M784 285V349M846 271V342M914 255V336M978 245V329M1051 229V319M1138 212V307M1226 195V298" fill="none" stroke="#191f18" stroke-width="5" opacity=".6"/>
+    <path d="M574 352 704 320 846 292 997 266 1280 214" fill="none" stroke="#65604a" stroke-width="3" opacity=".16"/>
+  </g>
+
+  <g id="vegetation">
+    <path d="M0 349V336L12 331 24 335 34 327 47 335 68 332 88 345 129 341 157 348 183 337 201 344 228 335 245 342 252 320 258 305 267 310 274 305 282 317 287 337 302 340 315 332 325 343 347 335 356 321 364 319 371 339 391 332 405 326 423 337 434 322 450 326 461 315 475 319 483 311 493 319 508 301 516 308 531 295 543 303 554 331 568 326 576 334 583 315 595 307 605 329 624 322 641 333 664 323 685 326 703 321 721 304 739 302 751 291 765 295 782 308 799 294 824 295 832 280 851 275 871 279 882 258 897 264 913 257 935 259 953 244 976 252 989 233 1006 230 1002 216 977 219 993 211 1014 210 1021 198 1040 194 1032 206 1055 214 1086 210 1109 203 1127 213 1150 202 1170 205 1185 192 1210 194 1232 184 1255 182 1280 170V501L606 413 345 380 0 377Z" fill="#11180f"/>
+    <path d="M585 350Q658 324 711 343T823 325Q878 285 929 310Q972 278 1032 286Q1094 247 1145 265Q1210 231 1280 239V464L582 393Z" fill="#10150d" opacity=".65"/>
+    <path d="M493 328V271L502 258 515 256 522 265 522 321M478 322V286L485 280 491 284" fill="#151b17"/>
+    <path d="M1 341H220" stroke="#656052" stroke-width="4" opacity=".45"/>
+    <path d="M0 354 251 359" stroke="#191d18" stroke-width="7"/>
+  </g>
+
+  <g id="highway">
+    <path d="M0 371 271 360 393 371 569 398 1280 479V720H0Z" fill="url(#road)"/>
+    <ellipse cx="436" cy="524" rx="516" ry="171" fill="url(#roadLight)"/>
+    <path d="M0 410 186 381 302 371" fill="none" stroke="#6e5e40" stroke-width="2" opacity=".12"/>
+    <path d="M321 378 407 396 479 413 548 435 630 461 705 488 806 522 928 562 1084 610 1221 655" fill="none" stroke="#8b7850" stroke-width="3" opacity=".2" stroke-dasharray="32 41 57 53 83 66"/>
+    <path d="M227 399 219 415 226 415 232 400M190 446 183 486 196 486 204 443" fill="#a69877" opacity=".35"/>
+    <path d="M159 535 147 582 161 582 174 536" fill="#716345" opacity=".09"/>
+    <path d="M287 379 286 386M289 399 290 409" stroke="#a2936d" stroke-width="3" opacity=".19"/>
+    <path d="M0 385 57 379 85 377" fill="none" stroke="#555448" stroke-width="3"/>
+  </g>
+
+  <g id="guardrails">
+    <path d="M379 375 524 390 731 418 989 454 1280 491" fill="none" stroke="#090e09" stroke-width="14"/>
+    <path d="M373 373 544 391 743 416 1004 447 1280 480" fill="none" stroke="#595647" stroke-width="5"/>
+    <path d="M384 373 570 392 809 423 1060 451 1280 473" fill="none" stroke="#91816b" stroke-width="2" opacity=".55"/>
+    <path d="M436 381V395M484 386V404M601 401V423M690 412V437M804 426V451M952 444V472M1116 465V494M1260 481V510" stroke="#1a1b13" stroke-width="7"/>
+    <path d="M0 379 68 372 91 371" fill="none" stroke="#5e6051" stroke-width="4"/>
+  </g>
+
+  <g id="sign-supports">
+    <path d="M279 195 528 205 534 351M284 222 527 234M284 195V351M473 229V341" fill="none" stroke="#615a45" stroke-width="7"/>
+    <path d="M279 195 529 205 533 344M284 220 528 231" fill="none" stroke="#8b7855" stroke-width="2" opacity=".55"/>
+    <path d="M287 198 312 223 337 199 363 226 389 202 413 228 438 204 464 230 489 206 524 231" fill="none" stroke="#766b52" stroke-width="2" opacity=".5"/>
+    <path d="M314 250V342M345 252V343M369 252V340M396 254V331M422 255V333M444 256V333" fill="none" stroke="#777466" stroke-width="2" opacity=".45"/>
+  </g>
+
+  <g id="overhead-signs">
+    <path d="M60 145 281 163 281 244 59 232Z" fill="#131f24" stroke="#777e74" stroke-width="2.5"/>
+    <path d="M64 150 277 167 277 239 63 228Z" fill="url(#blueSign)"/>
+    <path d="M298 140 480 156 478 254 296 245Z" fill="url(#greenSign)" stroke="#858d6f" stroke-width="2.5"/>
+    <path d="M299 184 478 196" stroke="#b3ae84" stroke-width="2" opacity=".8"/>
+    <g fill="#c1b894" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">
+      <g transform="rotate(4 170 190)">
+        <text x="111" y="169" font-size="15">בן גוריון</text>
+        <text x="110" y="184" font-size="11">بن غوريون</text>
+        <text x="115" y="200" font-size="13" letter-spacing=".6">Ben Gurion</text>
+        <text x="227" y="168" font-size="16">ירושלים</text>
+        <text x="226" y="184" font-size="11">القدس</text>
+        <text x="229" y="199" font-size="12" letter-spacing=".4">Jerusalem</text>
+      </g>
+      <g transform="rotate(4 386 197)">
+        <text x="345" y="162" font-size="15">באר שבע</text>
+        <text x="346" y="176" font-size="12" letter-spacing=".7">Beer Sheva</text>
+        <text x="448" y="163" font-size="15">אשדוד</text>
+        <text x="447" y="177" font-size="12" letter-spacing=".5">Ashdod</text>
+        <text x="336" y="203" font-size="15">רמלה</text>
+        <text x="336" y="218" font-size="12" letter-spacing="1">Ramla</text>
+        <text x="433" y="204" font-size="15">יפו</text>
+        <text x="433" y="220" font-size="12" letter-spacing=".8">Jaffa</text>
+      </g>
+    </g>
+    <g fill="#d6c69f">
+      <use href="#arrow" transform="translate(85 216) rotate(4)"/>
+      <use href="#arrow" transform="translate(174 222) rotate(4)"/>
+      <use href="#arrow" transform="translate(258 229) rotate(4)"/>
+      <use href="#arrow" transform="translate(352 233) rotate(4)"/>
+      <use href="#arrow" transform="translate(426 238) rotate(4)"/>
+    </g>
+    <g stroke="#c0b68f" stroke-width="2">
+      <rect x="165" y="175" width="17" height="17" rx="2" fill="#c7ba95" transform="rotate(4 174 183)"/>
+      <path d="M174 177 177 184 180 186 175 185 174 189 172 185 168 185 172 182Z" fill="#5a594d" stroke="none"/>
+      <path d="M117 208 144 210 143 227 116 225Z" fill="#485758"/>
+      <path d="M121 210 139 211 138 224 120 223Z" fill="#b18b60" stroke="none"/>
+      <path d="M204 216 231 218 230 234 203 232Z" fill="#565e54"/>
+      <path d="M208 218 227 220 226 231 207 230Z" fill="#c39770" stroke="none"/>
+      <rect x="393" y="161" width="25" height="19" rx="3" fill="#b95736" transform="rotate(4 405 170)"/>
+      <rect x="376" y="200" width="26" height="19" rx="3" fill="#b74b33" transform="rotate(4 389 209)"/>
+    </g>
+    <g fill="#ddc8a3" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+      <text x="130" y="222">1</text>
+      <text x="216" y="231">1</text>
+      <text x="405" y="175">4</text>
+      <text x="389" y="215">44</text>
+    </g>
+    <path d="M59 145 281 163M297 139 480 155" fill="none" stroke="#afb29a" stroke-width="1" opacity=".35"/>
+  </g>
+
+  <g id="street-lights">
+    <path d="M600 358 609 126 615 28 612 30 606 126 598 357Z" fill="url(#pole)"/>
+    <path d="M615 29Q609 14 578 11" fill="none" stroke="#716356" stroke-width="4"/>
+    <ellipse cx="574" cy="13" rx="73" ry="82" fill="url(#lampGlow)" opacity=".62"/>
+    <ellipse cx="574" cy="12" rx="31" ry="38" fill="url(#lampGlow)"/>
+    <ellipse cx="574" cy="12" rx="9" ry="11" fill="#fff8be"/>
+    <path d="M362 345 365 264 372 260M352 342 356 286 360 282M474 333 476 301M343 343 342 311M309 340 309 308M237 349 238 294M221 343 221 306M228 326 228 311M61 341 62 295M74 342 75 316M17 333 17 294M5 326 5 277" fill="none" stroke="#655e4b" stroke-width="2"/>
+    <use href="#smallLamp" x="365" y="263"/>
+    <use href="#smallLamp" x="357" y="283" transform="translate(89 71) scale(.75)"/>
+    <use href="#smallLamp" x="475" y="300"/>
+    <use href="#smallLamp" x="343" y="311"/>
+    <use href="#smallLamp" x="309" y="306"/>
+    <use href="#smallLamp" x="237" y="294"/>
+    <use href="#smallLamp" x="221" y="304"/>
+    <use href="#smallLamp" x="228" y="315" transform="translate(68 94) scale(.7)"/>
+    <use href="#smallLamp" x="62" y="294"/>
+    <use href="#smallLamp" x="55" y="303"/>
+    <use href="#smallLamp" x="74" y="315"/>
+    <use href="#smallLamp" x="60" y="326"/>
+    <use href="#smallLamp" x="17" y="293"/>
+    <use href="#smallLamp" x="5" y="277"/>
+    <use href="#smallLamp" x="7" y="280"/>
+    <use href="#smallLamp" x="13" y="328" transform="translate(4 98) scale(.7)"/>
+    <use href="#smallLamp" x="45" y="327" transform="translate(13 98) scale(.7)"/>
+    <use href="#smallLamp" x="367" y="320"/>
+    <path d="M367 321V352" stroke="#645d46"/>
+  </g>
+
+  <g id="roadside-markers">
+    <path d="M398 338 411 335 414 365 399 366Z" fill="#d37849"/>
+    <path d="M399 346 411 335M399 355 412 344M401 364 414 353" stroke="#201d15" stroke-width="5"/>
+    <path d="M400 346 409 338M401 356 410 349M403 365 412 358" stroke="#ff7951" stroke-width="3"/>
+    <ellipse cx="407" cy="350" rx="16" ry="28" fill="url(#redGlow)" opacity=".45"/>
+    <path d="M371 348 391 344 391 360 371 363Z" fill="#365e32"/>
+    <path d="M375 350V358M379 350V357M384 348V355M389 348V354" stroke="#a8bf83" stroke-width="2" opacity=".6"/>
+    <path d="M299 358 305 358 307 368 297 368Z" fill="#77735a"/>
+    <path d="M300 361H304" stroke="#ffd6a0" stroke-width="2"/>
+  </g>
+
+  <g id="distant-traffic">
+    <use href="#distantCar" transform="translate(323 361) scale(.62)"/>
+    <use href="#distantCar" transform="translate(337 365) scale(.53)"/>
+    <use href="#distantCar" transform="translate(352 365) scale(.62)"/>
+    <use href="#distantCar" transform="translate(294 360) scale(.7)"/>
+    <use href="#distantCar" transform="translate(178 345) scale(.64)"/>
+    <use href="#distantCar" transform="translate(196 347) scale(.55)"/>
+    <use href="#distantCar" transform="translate(153 342) scale(.55)"/>
+    <path d="M328 367H330M340 371H343M355 374H357M366 375H369M302 366H307" stroke="#ffcda5" stroke-width="2"/>
+    <path d="M329 367H331M344 371H346M363 374H367" stroke="#e5543a" stroke-width="3"/>
+    <path d="M28 350 44 348 48 354 48 363 23 363 23 354Z" fill="#34382d"/>
+    <path d="M30 351H41L45 355H27Z" fill="#141c19"/>
+    <path d="M25 357H28M45 357H48" stroke="#d47d5a" stroke-width="2"/>
+  </g>
+
+  <g id="left-vehicles">
+    <ellipse cx="124" cy="391" rx="42" ry="12" fill="#090d09" opacity=".8"/>
+    <path d="M85 367 90 350 102 343 132 344 143 352 153 367 153 387 91 389 84 381Z" fill="#30362e"/>
+    <path d="M99 348 129 348 139 361 93 359Z" fill="#111c1c"/>
+    <path d="M87 367 94 365 94 373 87 374M144 362 151 363 153 374 146 374" fill="#c37359"/>
+    <path d="M91 381 146 382 148 389 94 391Z" fill="#42483b"/>
+    <path d="M114 376 133 375 133 381 114 382Z" fill="#9e956e"/>
+    <path d="M90 384 93 396M146 385 146 397" stroke="#10120d" stroke-width="7"/>
+    <use href="#tail" x="99" y="361"/>
+    <use href="#tail" x="151" y="361"/>
+    <ellipse cx="179" cy="391" rx="30" ry="10" fill="#090c08"/>
+    <path d="M154 367 160 351 171 346 187 347 201 358 204 381 198 390 158 387Z" fill="#45483c"/>
+    <path d="M164 351 184 351 195 361 159 360Z" fill="#19211d"/>
+    <path d="M157 368 201 369 199 383 160 383Z" fill="#5c5c4b"/>
+    <path d="M169 373H189" stroke="#b6a680" stroke-width="5"/>
+    <path d="M157 363H164M195 364H202" stroke="#f4b18a" stroke-width="4"/>
+    <path d="M159 383V393M197 384V394" stroke="#11140d" stroke-width="6"/>
+  </g>
+
+  <g id="white-car-left">
+    <ellipse cx="234" cy="399" rx="39" ry="11" fill="#0b0c07"/>
+    <path d="M201 369 208 354Q211 348 220 349L246 350Q254 352 258 363L266 370 266 391 260 398 203 396 199 388Z" fill="url(#nearCar)"/>
+    <path d="M211 355Q230 351 248 355L254 366 208 366Z" fill="#17211f"/>
+    <path d="M213 355 247 356 250 359 211 358Z" fill="#495047" opacity=".5"/>
+    <path d="M201 371Q229 376 263 373L264 390Q236 395 202 389Z" fill="#b9b49b"/>
+    <path d="M211 369 252 370 251 383 214 382Z" fill="#ccc1a0" opacity=".5"/>
+    <path d="M202 367 209 367 210 376 202 377M258 367 263 369 264 376 257 375" fill="#ff9c7c"/>
+    <use href="#tail" x="205" y="370"/>
+    <use href="#tail" x="261" y="371"/>
+    <path d="M224 375 243 375 242 382 224 382Z" fill="#bca46d"/>
+    <path d="M227 377H239" stroke="#d5c68e" stroke-width="2"/>
+    <path d="M204 391 261 392" stroke="#64695b" stroke-width="3"/>
+    <path d="M204 395V401M259 395V401" stroke="#0b100b" stroke-width="7"/>
+    <path d="M199 365 204 364M259 364 266 366" stroke="#979988" stroke-width="3"/>
+  </g>
+
+  <g id="right-car">
+    <ellipse cx="542" cy="418" rx="48" ry="12" fill="#0c0d08" opacity=".8"/>
+    <path d="M498 387 508 376 518 366Q527 362 548 364L564 367 574 382 581 389 581 411 574 420 507 415 498 409Z" fill="url(#carBody)"/>
+    <path d="M523 369Q541 366 558 370L567 382 522 382Z" fill="#111b1b"/>
+    <path d="M510 377 517 370 519 381 506 387Z" fill="#202b28"/>
+    <path d="M499 390 514 385 520 405 510 412 499 408Z" fill="#656e64"/>
+    <path d="M521 383 573 384 578 395 576 409 526 409Z" fill="#b0afa0"/>
+    <path d="M530 386Q546 390 569 387L570 400 533 400Z" fill="#999e92"/>
+    <path d="M526 383 531 384 532 392 525 392M575 384 580 386 580 394 575 393" fill="#ffb194"/>
+    <use href="#tail" x="527" y="387"/>
+    <use href="#tail" x="578" y="389"/>
+    <path d="M547 399 563 399 564 405 547 405Z" fill="#e5c17d"/>
+    <path d="M551 400H559" stroke="#f6dc9e" stroke-width="2"/>
+    <path d="M527 409 575 411" stroke="#5a6254" stroke-width="4"/>
+    <path d="M505 408V417M522 411V420M576 410V421" stroke="#11150f" stroke-width="7"/>
+    <path d="M500 391 498 402M517 385 523 410" stroke="#a7a895" stroke-width="1" opacity=".5"/>
+  </g>
+
+  <g id="foreground-hood">
+    <path d="M0 642Q247 628 480 637Q723 642 924 678L1111 707 1280 720H0Z" fill="url(#hood)"/>
+    <path d="M0 700Q296 688 457 684Q759 676 1045 705L1280 718V720H0Z" fill="#050907"/>
+    <path d="M0 643Q257 629 471 638Q796 650 1013 696" fill="none" stroke="#66503a" stroke-width="2" opacity=".22"/>
+    <ellipse cx="130" cy="687" rx="16" ry="9" fill="url(#redGlow)" opacity=".5"/>
+    <path d="M126 691 131 682M76 696 79 687M192 677 194 673M563 682 564 675" stroke="#fa7d6f" stroke-width="3" opacity=".8"/>
+    <path d="M146 682 149 678M166 681 171 678M517 680 518 676" stroke="#eab48a" stroke-width="2"/>
+    <ellipse cx="1141" cy="673" rx="9" ry="8" fill="url(#lampGlow)" opacity=".5"/>
+    <ellipse cx="1141" cy="673" rx="2" ry="2.4" fill="#e7b06b"/>
+  </g>
+</svg>

@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1415" viewBox="0 0 2000 1415">
+  <defs>
+    <path id="arrow" d="M0 0 L24 -4 L24 4 Z" fill="#000"/>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V12" fill="none" stroke="#000" stroke-width="0.8"/>
+    </pattern>
+    <g id="revision-mark" fill="none" stroke="#000" stroke-width="1.2">
+      <path d="M0 30L29 0L58 30"/>
+    </g>
+  </defs>
+
+  <g id="sheet-border-and-frame" fill="none">
+    <rect x="0.5" y="0.5" width="1999" height="1414" fill="#fff" stroke="#333" stroke-width="1"/>
+    <rect x="134.5" y="33.5" width="1832" height="1347" stroke="#400000" stroke-width="3.3"/>
+    <path d="M720.5 33.5V189 M720.5 1203.5H1966.5 M720.5 1203.5V1380.5" stroke="#400000" stroke-width="3.3"/>
+    <path d="M720 67.5H1966 M720 98H1966 M720 128H1966 M720 158H1966 M720 188.5H1966
+      M1339.5 33.5V188.5 M1398.5 33.5V188.5 M1452.5 33.5V188.5 M1540.5 33.5V188.5 M1825 33.5V188.5 M1892.5 33.5V188.5
+      M889.5 67.5V188.5 M968 67.5V188.5 M1047 67.5V188.5 M1182.5 67.5V188.5 M1261 67.5V188.5" stroke="#000" stroke-width="1.2"/>
+    <use href="#revision-mark" x="1340" y="68"/>
+    <use href="#revision-mark" x="1340" y="98"/>
+    <use href="#revision-mark" x="1340" y="128"/>
+    <use href="#revision-mark" x="1340" y="158"/>
+  </g>
+
+  <g id="front-view" fill="none" stroke="#000">
+    <g stroke-width="2.4">
+      <path d="M1207.84 606.2 A303 303 0 1 0 1207.84 626.4"/>
+      <path d="M1200.84 606.2 A296 296 0 1 0 1200.82 626.4"/>
+      <path d="M1092.73 606.2 A188 188 0 1 0 1092.71 626.4"/>
+      <path d="M1092.73 606.2H1207.84 M1092.71 626.4H1207.84"/>
+    </g>
+    <g stroke-width="1.1" stroke-dasharray="119 9 8 9">
+      <path d="M547.5 616H1243 M905.3 275V970"/>
+    </g>
+    <path d="M857.5 616H956 M905.3 569V665" stroke-width="1.1" stroke-dasharray="9 9"/>
+  </g>
+
+  <g id="side-view" fill="none" stroke="#000" stroke-width="2.4">
+    <path d="M1450.5 320L1457 313.5H1578.5L1585 320V912.8L1578.5 919.5H1457L1450.5 912.8Z"/>
+    <path d="M1457 313.5V919.5 M1578.5 313.5V919.5"/>
+  </g>
+
+  <g id="isometric-view">
+    <path d="M345 777
+      C316 780 287 796 258 813
+      L200 850
+      C177 867 163 897 158 934
+      C145 1020 172 1120 225 1204
+      C267 1271 326 1338 383 1365
+      C417 1382 452 1382 480 1375
+      C507 1367 553 1341 594 1311
+      C639 1279 661 1240 665 1200
+      L667 1179L657 1173L667 1167
+      C664 1111 651 1053 623 998
+      C586 918 529 851 474 818
+      C436 796 384 771 345 777Z" fill="#020202"/>
+    <path d="M345 777
+      C310 783 290 800 269 821
+      C239 854 233 903 239 957
+      C247 1033 281 1117 331 1189
+      C377 1255 437 1304 489 1320
+      C532 1335 569 1328 602 1307
+      C640 1282 660 1241 665 1200
+      L667 1179L657 1173L667 1167
+      C664 1111 651 1053 623 998
+      C586 918 529 851 474 818
+      C436 796 384 771 345 777Z
+      M330 936
+      C360 946 390 965 415 993
+      C446 1026 473 1071 488 1110
+      L496 1173L511 1181L496 1189L492 1217
+      C470 1209 448 1198 429 1181
+      C389 1148 355 1097 340 1051
+      C327 1010 323 974 330 936Z" fill="#000" fill-rule="evenodd"/>
+    <path d="M240 933
+      C238 1006 274 1103 329 1185
+      C374 1251 434 1303 489 1321
+      C531 1335 566 1330 601 1309
+      L589 1317
+      C552 1339 519 1343 482 1328
+      C428 1308 368 1257 322 1191
+      C271 1113 239 1023 240 933Z" fill="#181818"/>
+    <path d="M330 936
+      C360 946 390 965 415 993
+      C446 1026 473 1071 488 1110
+      L496 1173L511 1181L496 1189L492 1217
+      C470 1209 448 1198 429 1181
+      C389 1148 355 1097 340 1051
+      C327 1010 323 974 330 936Z" fill="#fff"/>
+    <path d="M789 1164L792 1162" stroke="#000" stroke-width="1"/>
+  </g>
+
+  <g id="dimensions" fill="none" stroke="#000" stroke-width="1.1">
+    <path d="M905.3 616L657 349.5H572.5"/>
+    <use href="#arrow" transform="translate(699.8 395.5) rotate(-132.97)" stroke="none"/>
+    <path d="M905.3 616L614 443H520.5"/>
+    <use href="#arrow" transform="translate(743.8 520.1) rotate(-149.29)" stroke="none"/>
+    <path d="M1214.5 606.2H1321.5 M1214.5 626.4H1321.5 M1314.5 560.5V674"/>
+    <use href="#arrow" transform="translate(1314.5 606.2) rotate(-90)" stroke="none"/>
+    <use href="#arrow" transform="translate(1314.5 626.4) rotate(90)" stroke="none"/>
+    <path d="M1450.5 313V245.5 M1585 313V245.5 M1450.5 252.5H1585"/>
+    <use href="#arrow" x="1450.5" y="252.5" stroke="none"/>
+    <use href="#arrow" transform="translate(1585 252.5) rotate(180)" stroke="none"/>
+    <path d="M1454 917L1485 948.5H1544.5"/>
+    <g fill="#000" stroke="none" font-family="Arial, sans-serif" font-size="27" font-weight="400">
+      <text x="578.5" y="345.5" textLength="56" lengthAdjust="spacingAndGlyphs">R22.5</text>
+      <text x="526" y="438.5" textLength="67" lengthAdjust="spacingAndGlyphs">R13.95</text>
+      <text x="1311.5" y="632" transform="rotate(-90 1311.5 632)" textLength="35" lengthAdjust="spacingAndGlyphs">1.5</text>
+      <text x="1517.7" y="248.5" text-anchor="middle" textLength="27" lengthAdjust="spacingAndGlyphs">10</text>
+      <text x="1486" y="944.8" textLength="58" lengthAdjust="spacingAndGlyphs">2-C0.5</text>
+    </g>
+  </g>
+
+  <g id="annotations" font-family="'SimSun','Noto Serif CJK SC',serif" fill="#00f">
+    <text x="1829" y="258" font-size="35" textLength="55" lengthAdjust="spacingAndGlyphs">其余</text>
+  </g>
+
+  <g id="title-block-and-notes">
+    <g fill="#000" font-family="'SimSun','Noto Serif CJK SC',serif" font-size="23" text-anchor="middle">
+      <text x="1046" y="60" font-size="29" textLength="85" lengthAdjust="spacingAndGlyphs">未注公差</text>
+      <text x="1369" y="61" textLength="46" lengthAdjust="spacingAndGlyphs">符号</text>
+      <text x="1425" y="61" textLength="46" lengthAdjust="spacingAndGlyphs">处数</text>
+      <text x="1497" y="61" textLength="69" lengthAdjust="spacingAndGlyphs">修改者</text>
+      <text x="1663" y="61" textLength="162" lengthAdjust="spacingAndGlyphs">修改内容及理由</text>
+      <text x="1858" y="61" textLength="46" lengthAdjust="spacingAndGlyphs">日期</text>
+      <text x="1928" y="61" textLength="46" lengthAdjust="spacingAndGlyphs">审核</text>
+      <g font-size="22">
+        <text x="826" y="92" textLength="112" lengthAdjust="spacingAndGlyphs">基准尺寸的分类</text>
+        <text x="929" y="92" textLength="63" lengthAdjust="spacingAndGlyphs">定形公差</text>
+        <text x="1008" y="92" textLength="63" lengthAdjust="spacingAndGlyphs">定位公差</text>
+        <text x="1120" y="92" textLength="112" lengthAdjust="spacingAndGlyphs">基准尺寸的分类</text>
+        <text x="1222" y="92" textLength="63" lengthAdjust="spacingAndGlyphs">定形公差</text>
+        <text x="1300" y="92" textLength="63" lengthAdjust="spacingAndGlyphs">定位公差</text>
+        <text x="811" y="121" textLength="71" lengthAdjust="spacingAndGlyphs">大于--至6</text>
+        <text x="927" y="121" textLength="39" lengthAdjust="spacingAndGlyphs">±0.1</text>
+        <text x="1006" y="121" textLength="39" lengthAdjust="spacingAndGlyphs">±0.1</text>
+        <text x="1106" y="121" textLength="92" lengthAdjust="spacingAndGlyphs">大于120至400</text>
+        <text x="1217" y="121" textLength="39" lengthAdjust="spacingAndGlyphs">±0.5</text>
+        <text x="1296" y="121" textLength="39" lengthAdjust="spacingAndGlyphs">±0.3</text>
+        <text x="811" y="151" textLength="72" lengthAdjust="spacingAndGlyphs">大于6至30</text>
+        <text x="927" y="151" textLength="39" lengthAdjust="spacingAndGlyphs">±0.2</text>
+        <text x="1006" y="151" textLength="39" lengthAdjust="spacingAndGlyphs">±0.1</text>
+        <text x="1110" y="151" textLength="100" lengthAdjust="spacingAndGlyphs">大于400至1000</text>
+        <text x="1217" y="151" textLength="39" lengthAdjust="spacingAndGlyphs">±0.8</text>
+        <text x="1296" y="151" textLength="39" lengthAdjust="spacingAndGlyphs">±0.5</text>
+        <text x="818" y="181" textLength="85" lengthAdjust="spacingAndGlyphs">大于30至120</text>
+        <text x="927" y="181" textLength="39" lengthAdjust="spacingAndGlyphs">±0.3</text>
+        <text x="1006" y="181" textLength="39" lengthAdjust="spacingAndGlyphs">±0.2</text>
+        <text x="1112" y="181" textLength="108" lengthAdjust="spacingAndGlyphs">大于1000至2000</text>
+        <text x="1217" y="181" textLength="39" lengthAdjust="spacingAndGlyphs">±1.2</text>
+        <text x="1296" y="181" textLength="39" lengthAdjust="spacingAndGlyphs">±0.8</text>
+      </g>
+    </g>
+
+    <g fill="#00f" font-family="'SimSun','Noto Serif CJK SC',serif">
+      <text x="1661" y="1077" font-size="34" textLength="105" lengthAdjust="spacingAndGlyphs">技术要求</text>
+      <text x="1564" y="1112" font-size="30" textLength="302" lengthAdjust="spacingAndGlyphs">1、去除全件毛刺，尖角倒钝；</text>
+      <text x="1564" y="1146" font-size="30" textLength="347" lengthAdjust="spacingAndGlyphs">2、未注尺寸公差按GB/T1804-m级；</text>
+      <text x="1564" y="1179" font-size="30" textLength="347" lengthAdjust="spacingAndGlyphs">3、未注形位公差按GB/T1184-k级；</text>
+    </g>
+
+    <g fill="none" stroke="#000" stroke-width="1.2">
+      <path d="M720.5 1247.5H1966 M720.5 1291.5H1966 M720.5 1335H1966
+        M809 1204V1380 M931 1204V1380 M1045 1204V1380 M1123.5 1204V1248
+        M1087.5 1248V1335 M1249 1204V1335 M1323 1204V1335 M1397.5 1204V1335
+        M1492 1204V1380 M1600 1335V1380 M991.5 1248V1291"/>
+      <path d="M931 1204V1380 M1045 1204V1380 M1045 1335H1492 M1492 1335V1380" stroke="#400000" stroke-width="3.2"/>
+    </g>
+
+    <g fill="#000" font-family="'SimSun','Noto Serif CJK SC',serif" font-size="28">
+      <text x="733" y="1236" textLength="65" lengthAdjust="spacingAndGlyphs">设　计</text>
+      <text x="733" y="1280" textLength="65" lengthAdjust="spacingAndGlyphs">审　核</text>
+      <text x="733" y="1324" textLength="65" lengthAdjust="spacingAndGlyphs">批　准</text>
+      <text x="733" y="1367" textLength="65" lengthAdjust="spacingAndGlyphs">日　期</text>
+      <text x="945" y="1236" textLength="83" lengthAdjust="spacingAndGlyphs">图样标记</text>
+      <text x="1048" y="1236" textLength="74" lengthAdjust="spacingAndGlyphs">表面处理</text>
+      <text x="1260" y="1237" textLength="52" lengthAdjust="spacingAndGlyphs">比 例</text>
+      <text x="1404" y="1237" textLength="83" lengthAdjust="spacingAndGlyphs">产品型号</text>
+      <text x="1260" y="1280" textLength="52" lengthAdjust="spacingAndGlyphs">材 料</text>
+      <text x="1404" y="1280" textLength="83" lengthAdjust="spacingAndGlyphs">图　号</text>
+      <text x="1260" y="1324" textLength="52" lengthAdjust="spacingAndGlyphs">数 量</text>
+      <text x="1404" y="1324" textLength="83" lengthAdjust="spacingAndGlyphs">产品名称</text>
+      <text x="1506" y="1367" textLength="84" lengthAdjust="spacingAndGlyphs">零件名称</text>
+      <text x="944" y="1324" textLength="82" lengthAdjust="spacingAndGlyphs">视图关系</text>
+      <text x="1060" y="1276" font-size="17" textLength="13" lengthAdjust="spacingAndGlyphs">热</text>
+      <text x="1060" y="1298" font-size="17" textLength="13" lengthAdjust="spacingAndGlyphs">处</text>
+      <text x="1060" y="1320" font-size="17" textLength="13" lengthAdjust="spacingAndGlyphs">理</text>
+      <text x="870" y="1368" text-anchor="middle" font-family="'Times New Roman',serif" font-size="22" textLength="114" lengthAdjust="spacingAndGlyphs">2026/11/23</text>
+      <text x="1287" y="1370" text-anchor="middle" font-family="'Times New Roman',serif" font-size="36" textLength="79" lengthAdjust="spacingAndGlyphs">HAITOP</text>
+    </g>
+
+    <g fill="#000" font-family="Arial, sans-serif" font-size="29" text-anchor="middle">
+      <text x="960" y="1280" textLength="11" lengthAdjust="spacingAndGlyphs">S</text>
+      <text x="1021" y="1280" textLength="18" lengthAdjust="spacingAndGlyphs">X₁</text>
+      <text x="1358" y="1239" font-size="31">2:1</text>
+      <text x="1355" y="1282" font-size="23" textLength="82" lengthAdjust="spacingAndGlyphs">POM（黑色）</text>
+      <text x="1360" y="1327" textLength="23" lengthAdjust="spacingAndGlyphs">10</text>
+      <text x="1728" y="1236" textLength="143" lengthAdjust="spacingAndGlyphs">DCBBJ/A.02.04</text>
+      <text x="1728" y="1280" textLength="167" lengthAdjust="spacingAndGlyphs">DCBBJ/A.02.04-04</text>
+      <text x="1736" y="1326" textLength="94" lengthAdjust="spacingAndGlyphs">QZDBBJ</text>
+      <text x="1782" y="1371" font-size="32" textLength="188" lengthAdjust="spacingAndGlyphs">JYTBJ-标签限位套</text>
+    </g>
+
+    <g id="projection-symbol" fill="none" stroke="#400000" stroke-width="3">
+      <path d="M951 1350L985 1343V1373L951 1367Z"/>
+      <circle cx="1012.5" cy="1358.5" r="17.5"/>
+      <circle cx="1012.5" cy="1358.5" r="11.5"/>
+      <path d="M943 1358.5H991 M1012.5 1348V1369 M1002 1358.5H1023" stroke="#008000" stroke-width="1" stroke-dasharray="7 4"/>
+    </g>
+  </g>
+</svg>

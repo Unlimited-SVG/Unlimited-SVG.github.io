@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="702" height="440" viewBox="0 0 702 440">
+  <defs>
+    <linearGradient id="node-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f3f3"/>
+      <stop offset="1" stop-color="#cecece"/>
+    </linearGradient>
+    <linearGradient id="arrow-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eeeeee"/>
+      <stop offset="1" stop-color="#d0d0d0"/>
+    </linearGradient>
+  </defs>
+
+  <g id="background">
+    <path fill="#fff" d="M0 0H702V440H0Z"/>
+  </g>
+
+  <g id="shadows" fill="#aaa">
+    <ellipse cx="165" cy="49" rx="50" ry="38"/>
+    <ellipse cx="415" cy="55" rx="50" ry="38"/>
+    <ellipse cx="623" cy="56" rx="50" ry="38"/>
+    <ellipse cx="163" cy="228" rx="50" ry="50"/>
+    <ellipse cx="417" cy="224" rx="50" ry="50"/>
+    <ellipse cx="632" cy="223" rx="51" ry="50"/>
+    <ellipse cx="72" cy="387" rx="50" ry="38"/>
+    <ellipse cx="249" cy="385" rx="50" ry="38"/>
+    <ellipse cx="418" cy="382" rx="50" ry="38"/>
+    <ellipse cx="636" cy="381" rx="50" ry="38"/>
+    <path d="M158 168V109H149L164 93 179 109H170V168Z"/>
+    <path d="M407 169V115H398L413 100 428 115H419V169Z"/>
+    <path d="M620 167V116H611L626 100 642 116H633V167Z"/>
+    <path d="M77 336 110 280 102 276 120 271 126 290 118 285 87 343Z"/>
+    <path d="M234 341 212 288 205 292 214 274 233 282 223 286 245 337Z"/>
+    <path d="M411 337V293H403L416 280 430 293H422V337Z"/>
+    <path d="M630 337V294H622L635 280 649 294H641V337Z"/>
+  </g>
+
+  <g id="feeding-arrows" fill="url(#arrow-shading)" stroke="#383838" stroke-width="2" stroke-linejoin="miter">
+    <path d="M155 164V105H147L161 90 175 105H166V164Z"/>
+    <path d="M404 165V111H396L409 97 424 111H415V165Z"/>
+    <path d="M617 163V112H609L623 97 638 112H629V163Z"/>
+    <path d="M74 333 107 277 99 273 117 269 123 287 115 282 84 339Z"/>
+    <path d="M231 338 209 285 203 289 211 271 230 279 220 283 242 334Z"/>
+    <path d="M408 333V289H400L413 277 426 289H419V333Z"/>
+    <path d="M627 333V290H620L632 277 645 290H637V333Z"/>
+  </g>
+
+  <g id="organism-nodes" fill="url(#node-shading)" stroke="#373737" stroke-width="2">
+    <ellipse cx="161" cy="45" rx="50" ry="37.5"/>
+    <ellipse cx="411" cy="51" rx="50" ry="37.5"/>
+    <ellipse cx="619" cy="52" rx="50" ry="37.5"/>
+    <ellipse cx="159" cy="223.5" rx="50" ry="50"/>
+    <ellipse cx="413" cy="220" rx="50" ry="50"/>
+    <ellipse cx="627.5" cy="219.5" rx="50.5" ry="50"/>
+    <ellipse cx="68" cy="382.5" rx="50" ry="37.5"/>
+    <ellipse cx="245" cy="381" rx="50" ry="37.5"/>
+    <ellipse cx="414" cy="378" rx="50" ry="37.5"/>
+    <ellipse cx="632" cy="377" rx="50" ry="37.5"/>
+  </g>
+
+  <g id="labels" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle">
+    <text x="161" y="48">fox</text>
+    <text x="411" y="54">hawk</text>
+    <text x="619" y="56">bear</text>
+    <text x="159" y="227">rabbit</text>
+    <text x="413" y="224">field mice</text>
+    <text x="627" y="223">deer</text>
+    <text x="68" y="386">flowers</text>
+    <text x="245" y="385">grass</text>
+    <text x="414" y="382">wheat</text>
+    <text x="632" y="381">fruit trees</text>
+  </g>
+</svg>

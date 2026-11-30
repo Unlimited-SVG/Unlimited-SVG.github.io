@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1415" viewBox="0 0 2000 1415">
+  <defs>
+    <path id="arrow" d="M0 0L28 -4L28 4Z" fill="#000"/>
+    <g id="radial-hole" fill="none" stroke="#000">
+      <circle r="20.3" stroke-width="1.3"/>
+      <circle r="16.5" stroke-width="1" stroke-dasharray="12 4"/>
+    </g>
+    <g id="axial-hole" fill="none" stroke="#000">
+      <ellipse rx="20.3" ry="10.2" stroke-width="1.2"/>
+      <ellipse rx="17.2" ry="7.8" stroke-width="1" stroke-dasharray="11 4"/>
+      <path d="M-16.8 9V59M16.8 9V59" stroke-width="1" stroke-dasharray="9 4"/>
+      <ellipse cy="59" rx="16.8" ry="8" stroke-width="1.6"/>
+    </g>
+    <linearGradient id="bronze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8c4900"/>
+      <stop offset=".42" stop-color="#783900"/>
+      <stop offset=".57" stop-color="#572700"/>
+      <stop offset=".66" stop-color="#91675e"/>
+      <stop offset=".75" stop-color="#765044"/>
+      <stop offset=".84" stop-color="#542700"/>
+      <stop offset="1" stop-color="#462205"/>
+    </linearGradient>
+    <linearGradient id="bore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#311b08"/>
+      <stop offset=".24" stop-color="#714b3d"/>
+      <stop offset=".4" stop-color="#976a60"/>
+      <stop offset=".57" stop-color="#6e3604"/>
+      <stop offset="1" stop-color="#8b4600"/>
+    </linearGradient>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#000" stroke-width=".6"/>
+    </pattern>
+  </defs>
+
+  <g id="sheet-border-and-frame" fill="none" stroke="#000" stroke-width="1.3">
+    <rect x=".5" y=".5" width="1999" height="1414"/>
+    <rect x="168" y="33.7" width="1798.5" height="1347"/>
+    <path d="M168 128H572V33.7M393.8 0V33.7M730.5 0V33.7M1067 0V68M1403.8 0V33.7M1740.5 0V33.7
+             M393.8 1380.7V1415M730.5 1380.7V1415M1067 1380.7V1415M1403.8 1380.7V1415M1740.5 1380.7V1415
+             M0 370.6H168M1966.5 370.6H2000M0 707.4H202M1932 707.4H2000M1966.5 1044.2H2000"/>
+  </g>
+
+  <g id="front-view" fill="none" stroke="#000">
+    <circle cx="559.2" cy="506.9" r="165.2" stroke-width="1.8"/>
+    <circle cx="559.2" cy="506.9" r="97.7" stroke-width="1.8"/>
+    <circle cx="559.2" cy="506.9" r="145" stroke-width="1.1" stroke-dasharray="8.5 4.5"/>
+    <path d="M655.1 486.6H723M655.1 489.9H723M655.1 523.7H723M655.1 527H723
+             M491.9 577.7L452.5 645.9M495.6 580L456.1 648.3
+             M524.8 598.3L485.6 666.3M528.8 599.6L489.6 668.2"
+          stroke-width="1.1" stroke-dasharray="8 4"/>
+    <path d="M377.3 506.9H741M559.2 325V689" stroke-width="1.25" stroke-dasharray="62 8 9 8"/>
+  </g>
+
+  <g id="side-view" fill="none" stroke="#000">
+    <path d="M1022.8 341.9H1090.2V671.7H1022.8Z
+             M1259 341.9H1326.5V671.7H1259Z
+             M1090.2 362.1H1259M1090.2 651.5H1259" stroke-width="1.7"/>
+    <path d="M1022.8 409.3H1326.5M1022.8 604.3H1326.5" stroke-width="1.1" stroke-dasharray="8 5"/>
+    <use href="#radial-hole" x="1056.6" y="506.9"/>
+    <use href="#radial-hole" x="1292.8" y="506.9"/>
+    <use href="#axial-hole" x="1056.6" y="590.4"/>
+    <use href="#axial-hole" x="1292.8" y="590.4"/>
+  </g>
+
+  <g id="isometric-view" stroke="#000" stroke-linejoin="round">
+    <g transform="matrix(.8660254 -.5 .5 .8660254 1570 791)">
+      <path d="M214 -163L247 -163A100 163 0 0 1 247 163L214 163A100 163 0 0 0 214 -163Z" fill="url(#bronze)" stroke-width="2.5"/>
+      <ellipse cx="214" cy="0" rx="100" ry="163" fill="#704b28" stroke-width="2.5"/>
+      <path d="M55 -143L214 -143A88 143 0 0 1 214 143L55 143A88 143 0 0 0 55 -143Z" fill="url(#bronze)" stroke-width="2.5"/>
+      <path d="M0 -163L55 -163A100 163 0 0 1 55 163L0 163A100 163 0 0 0 0 -163Z" fill="url(#bronze)" stroke-width="2.5"/>
+      <ellipse cx="0" cy="0" rx="100" ry="163" fill="#704c2a" stroke-width="2.7"/>
+      <ellipse cx="0" cy="0" rx="59" ry="97" fill="url(#bore)" stroke-width="2.5"/>
+      <path d="M-11 -95C28 -67 51 -10 49 45" fill="none" stroke="#291909" stroke-width="1"/>
+      <ellipse cx="-28" cy="28" rx="16.5" ry="16.8" fill="#643001" stroke-width="1.8"/>
+      <ellipse cx="-29" cy="28" rx="13" ry="14" fill="url(#bore)" stroke-width="1.3"/>
+      <ellipse cx="83" cy="79" rx="13" ry="20" fill="#76512b" stroke-width="1.1"/>
+      <ellipse cx="109" cy="126" rx="12" ry="16" fill="#21170d" stroke-width="1.6"/>
+      <ellipse cx="110" cy="126" rx="8.5" ry="12" fill="url(#bore)" stroke-width="1"/>
+      <ellipse cx="181" cy="36" rx="20" ry="16" fill="#713b0b" stroke-width="1.1"/>
+      <ellipse cx="283" cy="85" rx="13" ry="20" fill="#76512b" stroke-width="1.1"/>
+      <ellipse cx="306" cy="126" rx="12" ry="16" fill="#21170d" stroke-width="1.6"/>
+      <ellipse cx="307" cy="126" rx="8.5" ry="12" fill="url(#bore)" stroke-width="1"/>
+    </g>
+  </g>
+
+  <g id="dimensions" fill="none" stroke="#000" stroke-width="1.1">
+    <path d="M1022.8 341.9V180.5M1326.5 341.9V180.5M1022.8 193.8H1326.5"/>
+    <use href="#arrow" transform="translate(1022.8 193.8)" stroke="none"/>
+    <use href="#arrow" transform="translate(1326.5 193.8) rotate(180)" stroke="none"/>
+    <path d="M1090.2 341.9V241.3M1259 341.9V241.3M980.1 254.7H1259"/>
+    <use href="#arrow" transform="translate(1022.8 254.7) rotate(180)" stroke="none"/>
+    <use href="#arrow" transform="translate(1090.2 254.7)" stroke="none"/>
+    <use href="#arrow" transform="translate(1259 254.7) rotate(180)" stroke="none"/>
+    <path d="M1090.2 341.9H916.3M1022.8 671.7H916.3M929.8 341.9V671.7"/>
+    <use href="#arrow" transform="translate(929.8 341.9) rotate(90)" stroke="none"/>
+    <use href="#arrow" transform="translate(929.8 671.7) rotate(-90)" stroke="none"/>
+    <path d="M1022.8 409.3H956.6M1022.8 604.3H956.6M970 366.5V647.2"/>
+    <use href="#arrow" transform="translate(970 409.3) rotate(-90)" stroke="none"/>
+    <use href="#arrow" transform="translate(970 604.3) rotate(90)" stroke="none"/>
+    <path d="M1167.9 362.1V651.5"/>
+    <use href="#arrow" transform="translate(1167.9 362.1) rotate(90)" stroke="none"/>
+    <use href="#arrow" transform="translate(1167.9 651.5) rotate(-90)" stroke="none"/>
+    <path d="M1326.5 341.9H1418.4M1326.5 671.7H1418.4M1405 341.9V671.7"/>
+    <use href="#arrow" transform="translate(1405 341.9) rotate(90)" stroke="none"/>
+    <use href="#arrow" transform="translate(1405 671.7) rotate(-90)" stroke="none"/>
+    <path d="M741 506.9H825.1M518.1 578.2L426.2 737.3M811.8 506.9A252.6 252.6 0 0 1 432.9 725.7"/>
+    <use href="#arrow" transform="translate(811.8 506.9) rotate(92)" stroke="none"/>
+    <use href="#arrow" transform="translate(432.9 725.7) rotate(25)" stroke="none"/>
+    <path d="M464.2 632.5L378.6 779.4M498 652L412.5 799M348.1 746L457.5 809.2"/>
+    <use href="#arrow" transform="translate(384.6 767) rotate(210)" stroke="none"/>
+    <use href="#arrow" transform="translate(438.8 798.4) rotate(30)" stroke="none"/>
+  </g>
+
+  <g id="annotations" fill="#000" font-family="FangSong, 'Noto Serif CJK SC', SimSun, serif" font-size="25" font-weight="400">
+    <text x="1174.6" y="186.3" text-anchor="middle" textLength="51" lengthAdjust="spacingAndGlyphs">45.10</text>
+    <text x="1054.4" y="246.9" text-anchor="middle" textLength="20" lengthAdjust="spacingAndGlyphs">10</text>
+    <text x="1180.8" y="246.9" text-anchor="middle" textLength="51" lengthAdjust="spacingAndGlyphs">25.10</text>
+    <text x="922.3" y="505.5" text-anchor="middle" textLength="137" lengthAdjust="spacingAndGlyphs" transform="rotate(-90 922.3 505.5)">&lt;MOD-DIAM&gt;49</text>
+    <text x="962.6" y="505.5" text-anchor="middle" textLength="137" lengthAdjust="spacingAndGlyphs" transform="rotate(-90 962.6 505.5)">&lt;MOD-DIAM&gt;29</text>
+    <text x="1160.2" y="510" text-anchor="middle" textLength="137" lengthAdjust="spacingAndGlyphs" transform="rotate(-90 1160.2 510)">&lt;MOD-DIAM&gt;43</text>
+    <text x="1397.4" y="498" text-anchor="middle" textLength="137" lengthAdjust="spacingAndGlyphs" transform="rotate(-90 1397.4 498)">&lt;MOD-DIAM&gt;49</text>
+    <text x="647" y="733" text-anchor="middle" textLength="36" lengthAdjust="spacingAndGlyphs" transform="rotate(-30 647 733)">120°</text>
+    <text x="407" y="771" text-anchor="middle" textLength="95" lengthAdjust="spacingAndGlyphs" transform="rotate(30 407 771)">M6 螺纹孔</text>
+  </g>
+
+  <g id="title-block-and-notes">
+    <g fill="none" stroke="#000" stroke-width="1.35">
+      <path d="M0 847.3H168M0 881H168M0 934.7H168M0 968.4H168M0 1020.7H168M0 1054.4H168
+               M0 1108.4H168M0 1142.1H168M0 1195.8H168M0 1229.5H168M0 1283.5H168M0 1317.2H168"/>
+      <rect x="754" y="1003.4" width="1212.5" height="377.3"/>
+      <path d="M1292.7 1003.4V1380.7M1620.6 1003.4V1380.7
+               M754 1050.6H1292.7M754 1097.8H1292.7M754 1145H1292.7M754 1192.1H1620.6
+               M754 1239.3H1292.7M754 1286.5H1292.7M754 1333.7H1966.5
+               M1292.7 1124.4H1966.5M1292.7 1252.6H1966.5
+               M821.4 1003.4V1192.1M888.7 1003.4V1192.1M996.6 1003.4V1192.1
+               M1104.1 1003.4V1380.7M1184.9 1003.4V1380.7
+               M834.8 1192.1V1380.7M915.7 1192.1V1380.7M1023.4 1192.1V1380.7
+               M1467.7 1124.4V1252.6M1548.5 1124.4V1252.6
+               M1336.4 1192.1V1252.6M1380.2 1192.1V1252.6M1424 1192.1V1252.6
+               M1467.7 1333.7V1380.7"/>
+    </g>
+    <g fill="#000" font-family="FangSong, 'Noto Serif CJK SC', SimSun, serif" font-size="26">
+      <text x="370" y="91" text-anchor="middle" font-family="SimSun, serif" font-size="28" transform="rotate(180 370 81)">“图样代号”</text>
+
+      <g font-size="24">
+        <text x="197" y="26" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">1</text>
+        <text x="562" y="26" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">2</text>
+        <text x="899" y="26" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">3</text>
+        <text x="1236" y="26" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">4</text>
+        <text x="1572" y="26" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">5</text>
+        <text x="1870" y="26" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">6</text>
+        <text x="197" y="1407" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">1</text>
+        <text x="562" y="1407" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">2</text>
+        <text x="899" y="1407" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">3</text>
+        <text x="1236" y="1407" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">4</text>
+        <text x="1572" y="1407" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">5</text>
+        <text x="1870" y="1407" text-anchor="middle" textLength="9" lengthAdjust="spacingAndGlyphs">6</text>
+        <text x="84" y="194" text-anchor="middle" textLength="10" lengthAdjust="spacingAndGlyphs">A</text>
+        <text x="84" y="548" text-anchor="middle" textLength="10" lengthAdjust="spacingAndGlyphs">B</text>
+        <text x="1983" y="194" text-anchor="middle" textLength="10" lengthAdjust="spacingAndGlyphs">A</text>
+        <text x="1983" y="548" text-anchor="middle" textLength="10" lengthAdjust="spacingAndGlyphs">B</text>
+        <text x="1983" y="885" text-anchor="middle" textLength="10" lengthAdjust="spacingAndGlyphs">C</text>
+        <text x="1983" y="1238" text-anchor="middle" textLength="10" lengthAdjust="spacingAndGlyphs">D</text>
+      </g>
+
+      <text x="88" y="875" text-anchor="middle" textLength="84" lengthAdjust="spacingAndGlyphs">零件代号</text>
+      <text x="84" y="963" text-anchor="middle" textLength="135" lengthAdjust="spacingAndGlyphs">借(通)用件登记</text>
+      <text x="92" y="1050" text-anchor="middle" textLength="101" lengthAdjust="spacingAndGlyphs">旧底图总号</text>
+      <text x="89" y="1138" text-anchor="middle" textLength="112" lengthAdjust="spacingAndGlyphs">底 图 总 号</text>
+      <text x="87" y="1226" text-anchor="middle" textLength="81" lengthAdjust="spacingAndGlyphs">签　字</text>
+      <text x="87" y="1313" text-anchor="middle" textLength="81" lengthAdjust="spacingAndGlyphs">日　期</text>
+
+      <text x="787.7" y="1181" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">标记</text>
+      <text x="855.1" y="1181" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">处数</text>
+      <text x="942.7" y="1181" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">分区</text>
+      <text x="1050.4" y="1181" text-anchor="middle" textLength="96" lengthAdjust="spacingAndGlyphs">更改文件号</text>
+      <text x="1144.5" y="1181" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">签名</text>
+      <text x="1238.8" y="1181" text-anchor="middle" textLength="83" lengthAdjust="spacingAndGlyphs">年 月 日</text>
+
+      <text x="794.4" y="1228" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">设计</text>
+      <text x="794.4" y="1275" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">校核</text>
+      <text x="794.4" y="1322" text-anchor="middle" textLength="77" lengthAdjust="spacingAndGlyphs">主管设计</text>
+      <text x="1063.8" y="1228" text-anchor="middle" textLength="60" lengthAdjust="spacingAndGlyphs">标准化</text>
+      <text x="1063.8" y="1275" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">工艺</text>
+      <text x="1063.8" y="1322" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">审核</text>
+      <text x="1063.8" y="1369" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">批准</text>
+
+      <text x="1380.2" y="1173" text-anchor="middle" textLength="114" lengthAdjust="spacingAndGlyphs">阶 段 标 记</text>
+      <text x="1508.1" y="1173" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">质量</text>
+      <text x="1584.5" y="1173" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">比例</text>
+      <text x="1505.8" y="1224" text-anchor="middle" textLength="51" lengthAdjust="spacingAndGlyphs">0.057</text>
+      <text x="1580.4" y="1224" text-anchor="middle" textLength="28" lengthAdjust="spacingAndGlyphs">1:1</text>
+      <text x="1384.5" y="1369" text-anchor="middle" textLength="150" lengthAdjust="spacingAndGlyphs">共1张　第1张</text>
+      <text x="1498" y="1369" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">版本</text>
+      <text x="1660.5" y="1369" text-anchor="middle" textLength="41" lengthAdjust="spacingAndGlyphs">替代</text>
+    </g>
+    <g fill="#000" font-family="Arial, 'Noto Sans CJK SC', SimHei, sans-serif" font-size="29">
+      <text x="1463.5" y="1070" text-anchor="middle">PEEK</text>
+      <text x="1788" y="1068" text-anchor="middle">共16件</text>
+      <text x="1794" y="1197" text-anchor="middle">轴承</text>
+      <text x="1795" y="1300" text-anchor="middle">KRJ20200810C20</text>
+    </g>
+  </g>
+</svg>

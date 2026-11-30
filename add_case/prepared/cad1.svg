@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="627" height="841" viewBox="0 0 627 841" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="627" height="841"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(-106.7583497053 0) scale(0.82121807465619 0.8212890625)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>机械传动装置的半剖主视图、俯视图及零件序号和配合尺寸</title>
+  <defs>
+    <pattern id="section-hatching" width="7" height="7" patternUnits="userSpaceOnUse" x="130" y="0">
+      <path d="M-1 1 1-1M0 7 7 0M6 8 8 6" fill="none" stroke="#222" stroke-width="1"/>
+    </pattern>
+    <pattern id="opposite-hatching" width="7" height="7" patternUnits="userSpaceOnUse" x="130" y="0">
+      <path d="M-1 6 1 8M0 0 7 7M6-1 8 1" fill="none" stroke="#222" stroke-width="1"/>
+    </pattern>
+    <marker id="dimension-arrow" markerWidth="10" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 10 3 0 6Z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <g id="half-section-housing" stroke="#111" fill="none" stroke-linejoin="round" stroke-width="2">
+    <path d="M302 210C310 148 354 103 420 85 469 70 529 63 572 70 650 80 695 132 709 210"/>
+    <path d="M304 292V382H683V339L708 312V382H713V409H303V385"/>
+    <path d="M304 382H383V300H349C326 300 316 310 316 325V367C316 377 310 382 304 382Z" fill="url(#section-hatching)"/>
+    <path d="M304 385H383V409H304Z" fill="url(#section-hatching)"/>
+    <path d="M671 381H683V339L708 312V381H713V409H671Z" fill="url(#section-hatching)"/>
+    <path d="M303 409H401L406 403H603L608 409H713"/>
+    <path d="M309 210C317 176 345 151 379 142L385 124H402L406 142H502L538 129 543 98H560L564 129C614 136 649 169 655 210"/>
+    <path d="M309 244C310 279 335 305 380 310V369Q380 382 368 382"/>
+    <path d="M402 310H502L539 321Q545 323 545 334V382"/>
+    <path d="M558 382V334Q558 325 568 321C613 311 643 281 650 244"/>
+    <path d="M353 118C398 93 449 83 502 75 544 66 579 67 609 81L590 90C557 81 523 81 493 88L366 127Z" fill="url(#opposite-hatching)"/>
+    <path d="M383 124V146H397V124M388 124V146M544 98V132H558V98M549 98V132"/>
+    <path d="M380 310Q388 311 388 323V382M396 310V382M402 310V382M543 325V382M552 325V382"/>
+    <path d="M305 310C326 312 337 325 337 342 337 362 325 373 306 373"/>
+    <path d="M704 264V356L695 368V381H683"/>
+    <path d="M698 355V376H710"/>
+  </g>
+
+  <g id="section-main-wheel" fill="none" stroke="#111" stroke-width="2">
+    <circle cx="392" cy="227" r="72"/>
+    <circle cx="392" cy="227" r="54"/>
+    <circle cx="551" cy="227" r="72"/>
+    <circle cx="551" cy="227" r="61"/>
+    <circle cx="551" cy="227" r="58"/>
+    <circle cx="551" cy="227" r="34"/>
+    <circle cx="551" cy="227" r="29"/>
+    <circle cx="551" cy="227" r="25"/>
+    <path d="M313 194C308 209 306 222 308 242 309 265 317 282 330 294"/>
+    <path d="M639 193C650 212 655 234 649 257 645 275 636 289 623 297"/>
+  </g>
+
+  <g id="section-side-cover" stroke="#111" fill="none" stroke-linejoin="round" stroke-width="2">
+    <path d="M304 210H252Q244 210 244 219V254Q244 263 252 261L261 251H272L278 261V282Q278 289 287 289H305"/>
+    <path d="M244 227H310M244 244H310M257 210V197H273V210M264 197V191H277V210"/>
+    <path d="M281 210V174Q281 167 287 167H318"/>
+    <path d="M679 211H752Q767 209 767 219V252Q767 262 759 261L751 252H739L730 262H712"/>
+    <path d="M682 227H766M683 244H766M734 210V257M750 210V257"/>
+    <path d="M683 211H726V227H683ZM683 244H726V261H683Z" fill="url(#section-hatching)"/>
+    <path d="M727 211H735V227H727ZM727 244H735V260H727Z" fill="url(#opposite-hatching)"/>
+    <path d="M737 205H745V261H737Z" fill="url(#section-hatching)"/>
+    <path d="M742 205V261"/>
+    <path d="M651 166H679V288H651Z" fill="url(#section-hatching)"/>
+    <path d="M643 166H651V288H643ZM679 167H687V288H679Z" fill="url(#opposite-hatching)"/>
+    <path d="M646 158H682V172H646ZM646 283H682V297H646Z" fill="#fff"/>
+    <path d="M655 158V297M673 158V297"/>
+    <path d="M651 297H677V305H651ZM657 305H671V310H657Z"/>
+    <path d="M660 158V310M667 158V310"/>
+  </g>
+
+  <g id="upper-fitting" stroke="#111" fill="none" stroke-linejoin="round" stroke-width="2">
+    <path d="M420 29 462 19 468 24 471 40 427 50 418 46 416 34Z"/>
+    <path d="M418 34 468 24M418 43 470 33M424 30 428 47M430 29 434 45M438 26 442 43"/>
+    <path d="M428 49 433 73 462 67 458 43"/>
+    <path d="M432 54 441 52 445 68 437 70ZM452 50 459 49 463 66 455 67Z" fill="url(#section-hatching)"/>
+    <circle cx="447" cy="57" r="4"/>
+    <path d="M399 77 499 57 503 70 403 90Z" fill="url(#section-hatching)"/>
+    <path d="M405 75 409 89M412 73 416 88M418 72 422 86M426 71 430 85M434 70 438 83M467 62 471 76M475 61 479 75M483 60 487 73M491 59 495 72"/>
+    <path d="M440 65 449 63 453 78 443 80ZM442 80 458 76 463 98 447 102Z" fill="#fff"/>
+    <path d="M446 80 450 100M455 77 459 98M443 91 462 87"/>
+    <path d="M447 102 460 99 462 105 449 107Z"/>
+  </g>
+
+  <g id="section-side-fasteners" stroke="#111" fill="none" stroke-width="1">
+    <path d="M273 309H301V322H273ZM271 322H306V333H271Z" fill="url(#section-hatching)"/>
+    <path d="M272 333H297V388H272Z" fill="url(#section-hatching)"/>
+    <path d="M277 333H291V388H277Z" fill="#fff"/>
+    <path d="M276 336H294M276 341H294M276 346H294M276 351H294M276 356H294M276 361H294M276 366H294M276 371H294M276 376H294M276 381H294"/>
+    <path d="M297 332H308V341H297ZM297 368H308V377H297Z"/>
+    <path d="M287 309V388M298 309V322"/>
+    <path d="M713 365H731L735 371V394L730 400H713Z"/>
+    <path d="M716 365V400M724 365V400M713 373H735M713 390H735"/>
+    <path d="M704 368H713V396H704Z" fill="url(#section-hatching)"/>
+  </g>
+
+  <g id="section-centerlines" stroke="#555" fill="none" stroke-dasharray="24 6 5 6" stroke-width="1">
+    <line x1="235" y1="227" x2="772" y2="227"/>
+    <line x1="392" y1="114" x2="392" y2="427"/>
+    <line x1="551" y1="62" x2="551" y2="428"/>
+    <line x1="662" y1="150" x2="662" y2="321"/>
+    <line x1="263" y1="369" x2="741" y2="369"/>
+    <line x1="307" y1="391" x2="683" y2="391"/>
+    <line x1="287" y1="298" x2="287" y2="403"/>
+    <line x1="741" y1="200" x2="741" y2="267"/>
+  </g>
+
+  <g id="plan-housing" fill="none" stroke="#111" stroke-linejoin="round" stroke-width="2">
+    <path d="M303 642H331V638H348V625H445V638H459V642H680V639H709V643H717C747 643 768 666 768 695V817C768 849 747 871 716 871H677V874H459V870H443V874H348V870H331V874H303C270 874 244 851 244 818V695C244 663 268 642 303 642Z"/>
+    <path d="M327 710H346V803H327Q315 803 315 790V724Q315 710 327 710Z"/>
+    <path d="M677 710H686Q698 710 698 724V788Q698 803 685 803H677"/>
+    <path d="M364 716H418L429 725H510V711H593V725H670L680 735V781L670 791H593V804H510V791H429L417 800H364L353 790V726Z"/>
+    <path d="M353 726H417V790H353Z"/>
+    <path d="M357 721H412M357 795H412"/>
+    <path d="M422 720V795M429 725V790M670 726V790M676 731V785"/>
+    <path d="M347 625H369V641H347ZM416 625H445V641H416Z" fill="url(#section-hatching)"/>
+    <path d="M337 641H370V653H337ZM416 641H451V653H416Z" fill="url(#section-hatching)"/>
+    <path d="M342 653H369V698H342ZM416 653H443V698H416Z" fill="url(#section-hatching)"/>
+    <path d="M337 698H370V716H337ZM416 698H445V716H416Z" fill="url(#opposite-hatching)"/>
+    <path d="M341 803H369V814H341ZM416 803H443V814H416Z" fill="url(#section-hatching)"/>
+    <path d="M342 814H369V858H342ZM416 814H443V858H416Z" fill="url(#section-hatching)"/>
+    <path d="M335 858H370V874H335ZM416 858H451V874H416Z" fill="url(#opposite-hatching)"/>
+    <path d="M476 640H628V653H476Z" fill="url(#opposite-hatching)"/>
+    <path d="M486 653H617V659H486Z" fill="url(#section-hatching)"/>
+    <path d="M482 659H512V700H482ZM590 659H620V700H590Z"/>
+    <path d="M482 700H512V726H482ZM590 700H620V726H590Z" fill="url(#section-hatching)"/>
+    <path d="M476 804H512V814H476ZM590 804H625V814H590Z" fill="url(#section-hatching)"/>
+    <path d="M482 814H512V854H482ZM590 814H620V854H590Z"/>
+    <path d="M482 854H512V867H482ZM590 854H620V867H590Z" fill="url(#section-hatching)"/>
+    <path d="M476 867H512V890H476ZM590 867H625V890H590Z" fill="url(#opposite-hatching)"/>
+    <path d="M486 890H512V896H486ZM590 890H615V896H590Z"/>
+  </g>
+
+  <g id="plan-shafts" fill="none" stroke="#111" stroke-linejoin="round" stroke-width="2">
+    <path d="M377 501H406L408 504V523H375V504Z"/>
+    <path d="M379 503V522M403 503V522M374 523H409V531H374Z"/>
+    <path d="M378 531H405L411 621H372Z"/>
+    <path d="M388 541Q392 538 396 541L398 611Q398 617 392 617 387 617 387 611V546Q387 542 388 541Z"/>
+    <path d="M369 621H416V652H369ZM369 654H416V695H369ZM368 695H417V714H368Z"/>
+    <path d="M365 714H420V724H365Z"/>
+    <path d="M364 724H410V790H364Z"/>
+    <path d="M364 790H420V801H364Z"/>
+    <path d="M370 801H415V814H370ZM369 814H416V854H369Z"/>
+    <path d="M368 854H417V862H368Z"/>
+    <path d="M377 862H406V874H377Z"/>
+    <path d="M511 659H590V726H511Z"/>
+    <path d="M512 726H590V804H512Z"/>
+    <path d="M512 804H590V854H512Z"/>
+    <path d="M512 854H590V903H512Z"/>
+    <path d="M523 903H578V976L573 981H528L523 976Z"/>
+    <path d="M525 976H577M547 912Q552 907 557 912V962Q557 968 552 968 547 968 547 962Z"/>
+    <path d="M519 656H595M519 696H595M519 806H595M519 855H595"/>
+    <path d="M577 732H591V784H577Q566 783 566 768V750Q566 735 577 732Z"/>
+  </g>
+
+  <g id="plan-transverse-gear" stroke="#111" fill="none" stroke-linejoin="round" stroke-width="2">
+    <path d="M429 726H510V740H443V748H498V767H443V783H510V791H429Z" fill="url(#opposite-hatching)"/>
+    <path d="M593 726H670V791H593V783H658V767H605V748H658V740H593Z" fill="url(#opposite-hatching)"/>
+    <path d="M443 740H498V748H443ZM443 767H498V783H443ZM605 740H658V748H605ZM605 767H658V783H605Z" fill="url(#section-hatching)"/>
+    <path d="M429 732 437 740V783L429 790M670 732 664 740V783L670 790"/>
+    <path d="M422 730V789M679 734V786"/>
+  </g>
+
+  <g id="plan-shaft-bearings" stroke="#111" fill="none" stroke-width="1">
+    <rect x="342" y="653" width="25" height="45"/>
+    <rect x="416" y="653" width="25" height="45"/>
+    <rect x="342" y="816" width="25" height="42"/>
+    <rect x="416" y="816" width="25" height="42"/>
+    <circle cx="354" cy="675" r="7"/>
+    <circle cx="429" cy="675" r="7"/>
+    <circle cx="354" cy="834" r="7"/>
+    <circle cx="429" cy="834" r="7"/>
+    <path d="M342 663H367M342 688H367M416 663H441M416 688H441M342 823H367M342 848H367M416 823H441M416 848H441"/>
+    <path d="M347 653V698M362 653V698M421 653V698M436 653V698M347 816V858M362 816V858M421 816V858M436 816V858"/>
+    <path d="M342 667H367M342 683H367M416 667H441M416 683H441M342 826H367M342 842H367M416 826H441M416 842H441"/>
+  </g>
+
+  <g id="plan-section-seals" stroke="#111" fill="url(#opposite-hatching)" stroke-width="1">
+    <path d="M482 659H491V700H482ZM611 659H620V700H611Z"/>
+    <path d="M482 814H491V854H482ZM611 814H620V854H611Z"/>
+    <path d="M491 863H512V887H491ZM590 863H611V887H590Z"/>
+    <path d="M491 874H512V887H491ZM590 874H611V887H590Z" fill="#fff"/>
+  </g>
+
+  <g id="plan-corner-bolts" stroke="#111" fill="none" stroke-width="1">
+    <circle cx="306" cy="671" r="13"/>
+    <circle cx="306" cy="671" r="10"/>
+    <circle cx="306" cy="671" r="8"/>
+    <circle cx="270" cy="756" r="13"/>
+    <circle cx="270" cy="756" r="10"/>
+    <circle cx="270" cy="756" r="8"/>
+    <circle cx="306" cy="840" r="13"/>
+    <circle cx="306" cy="840" r="10"/>
+    <circle cx="306" cy="840" r="8"/>
+    <circle cx="664" cy="671" r="13"/>
+    <circle cx="664" cy="671" r="10"/>
+    <circle cx="664" cy="671" r="8"/>
+    <circle cx="741" cy="756" r="13"/>
+    <circle cx="741" cy="756" r="10"/>
+    <circle cx="741" cy="756" r="8"/>
+    <circle cx="664" cy="840" r="13"/>
+    <circle cx="664" cy="840" r="10"/>
+    <circle cx="664" cy="840" r="8"/>
+    <circle cx="275" cy="808" r="4"/>
+    <circle cx="742" cy="703" r="4"/>
+    <path d="M301 666 310 676M301 676 310 666M265 751 275 761M265 761 275 751M301 835 310 845M301 845 310 835M658 666 669 676M658 676 669 666M736 751 746 761M736 761 746 751M658 835 669 845M658 845 669 835"/>
+  </g>
+
+  <g id="plan-centerlines" stroke="#555" fill="none" stroke-dasharray="24 6 5 6" stroke-width="1">
+    <line x1="392" y1="488" x2="392" y2="891"/>
+    <line x1="551" y1="617" x2="551" y2="993"/>
+    <line x1="332" y1="675" x2="452" y2="675"/>
+    <line x1="332" y1="834" x2="452" y2="834"/>
+    <line x1="474" y1="675" x2="631" y2="675"/>
+    <line x1="474" y1="834" x2="631" y2="834"/>
+    <line x1="308" y1="851" x2="685" y2="851"/>
+    <line x1="254" y1="756" x2="761" y2="756"/>
+    <path d="M252 808H283M270 796V820M732 703H751M742 693V712"/>
+  </g>
+
+  <g id="part-leaders" stroke="#333" fill="none" stroke-width="1">
+    <polyline points="174 52 224 52 421 38"/>
+    <polyline points="174 113 222 113 412 71"/>
+    <polyline points="174 155 220 155 426 82"/>
+    <polyline points="174 192 222 192 439 77"/>
+    <polyline points="174 293 222 293 283 315"/>
+    <polyline points="174 321 222 321 287 325"/>
+    <polyline points="174 357 222 357 281 367"/>
+    <polyline points="174 398 222 398 278 379"/>
+    <polyline points="174 429 222 429 304 381"/>
+    <polyline points="174 463 222 463 310 401"/>
+    <polyline points="843 126 795 126 547 98"/>
+    <polyline points="840 152 795 152 664 126"/>
+    <polyline points="848 292 802 292 707 267"/>
+    <polyline points="848 312 802 312 802 334 848 334"/>
+    <polyline points="848 384 803 384 730 377"/>
+    <polyline points="848 468 803 468 718 394"/>
+    <polyline points="476 559 441 559 423 633"/>
+    <polyline points="505 559 477 559 435 651"/>
+    <polyline points="542 559 516 559 488 650"/>
+    <polyline points="575 559 548 559 495 651"/>
+    <polyline points="621 559 595 559 502 653"/>
+    <polyline points="683 559 651 559 581 651"/>
+    <polyline points="724 559 694 559 610 666"/>
+    <polyline points="802 559 772 559 579 735"/>
+    <polyline points="190 957 144 957 262 761"/>
+    <polyline points="243 957 206 957 278 809"/>
+    <polyline points="296 957 258 957 341 825"/>
+    <polyline points="337 957 301 957 361 851"/>
+    <polyline points="379 957 348 957 386 864"/>
+    <polyline points="438 957 405 957 406 855"/>
+    <polyline points="506 957 468 957 431 854"/>
+    <polyline points="661 957 624 957 577 888"/>
+    <polyline points="711 957 677 957 610 890"/>
+    <polyline points="757 957 718 957 613 870"/>
+  </g>
+
+  <g id="part-numbers" fill="#333" font-family="Times New Roman, serif" font-size="18" font-style="italic">
+    <text x="186" y="49">10</text>
+    <text x="196" y="110">9</text>
+    <text x="191" y="152">8</text>
+    <text x="190" y="188">7</text>
+    <text x="190" y="291">6</text>
+    <text x="191" y="318">5</text>
+    <text x="191" y="355">4</text>
+    <text x="193" y="396">3</text>
+    <text x="191" y="426">2</text>
+    <text x="191" y="461">1</text>
+    <text x="815" y="122">11</text>
+    <text x="815" y="148">12</text>
+    <text x="817" y="285">13</text>
+    <text x="817" y="309">14</text>
+    <text x="817" y="330">15</text>
+    <text x="820" y="380">16</text>
+    <text x="820" y="464">17</text>
+    <text x="451" y="555">28</text>
+    <text x="485" y="555">29</text>
+    <text x="523" y="555">30</text>
+    <text x="558" y="555">31</text>
+    <text x="603" y="555">32</text>
+    <text x="663" y="555">33</text>
+    <text x="705" y="555">34</text>
+    <text x="783" y="555">35</text>
+    <text x="157" y="952">27</text>
+    <text x="219" y="952">26</text>
+    <text x="272" y="952">25</text>
+    <text x="312" y="952">24</text>
+    <text x="357" y="952">23</text>
+    <text x="416" y="952">22</text>
+    <text x="473" y="952">21</text>
+    <text x="632" y="952">20</text>
+    <text x="677" y="952">19</text>
+    <text x="728" y="952">18</text>
+  </g>
+
+  <g id="dimension-extension-lines" stroke="#222" fill="none" stroke-width="1">
+    <path d="M392 402V428M551 402V428M354 408V446M661 408V446M301 404V465M710 404V465"/>
+    <path d="M244 836V1018M768 837V1018M244 1002H768"/>
+    <path d="M511 900V910M590 900V910M513 902H589"/>
+    <path d="M514 668H589M514 687H589M513 747H590M513 793H590M511 821H590M511 842H590"/>
+  </g>
+
+  <g id="dimension-arrows" stroke="#222" fill="none" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)" stroke-width="1">
+    <line x1="393" y1="421" x2="550" y2="421"/>
+    <line x1="354" y1="439" x2="660" y2="439"/>
+    <line x1="302" y1="457" x2="709" y2="457"/>
+    <line x1="245" y1="1002" x2="767" y2="1002"/>
+    <line x1="361" y1="641" x2="416" y2="641"/>
+    <line x1="341" y1="663" x2="441" y2="663"/>
+    <line x1="341" y1="685" x2="441" y2="685"/>
+    <line x1="514" y1="688" x2="589" y2="688"/>
+    <line x1="514" y1="754" x2="590" y2="754"/>
+    <line x1="513" y1="794" x2="590" y2="794"/>
+    <line x1="513" y1="840" x2="590" y2="840"/>
+    <line x1="513" y1="899" x2="589" y2="899"/>
+  </g>
+
+  <g id="dimension-labels" fill="#333" font-family="Times New Roman, serif" font-style="italic" text-anchor="middle" font-size="19">
+    <text x="472" y="419" font-size="14">70</text>
+    <text x="496" y="436" font-size="14">135</text>
+    <text x="514" y="454" font-size="14">180</text>
+    <text x="506" y="997" font-size="19">230</text>
+    <text x="506" y="987" font-size="14">3</text>
+    <text x="382" y="639" font-size="13">φ47<tspan baseline-shift="sub" font-size="10">H7</tspan></text>
+    <text x="392" y="670" font-size="14">φ20<tspan baseline-shift="sub" font-size="10">H7</tspan></text>
+    <text x="391" y="683" font-size="14">φ41<tspan baseline-shift="sub" font-size="10">H7</tspan></text>
+    <text x="542" y="674" font-size="14">φ52<tspan baseline-shift="sub" font-size="10">h7</tspan></text>
+    <text x="542" y="689" font-size="14">φ80<tspan baseline-shift="sub" font-size="10">h6</tspan></text>
+    <text x="539" y="745" font-size="14">φ32<tspan baseline-shift="super" font-size="10">H7</tspan></text>
+    <text x="542" y="756" font-size="10">k6</text>
+    <text x="386" y="804" font-size="13">φ41<tspan baseline-shift="sub" font-size="10">H7</tspan></text>
+    <text x="544" y="797" font-size="14">φ62<tspan baseline-shift="super" font-size="10">H7</tspan></text>
+    <text x="551" y="835" font-size="14">φ30<tspan baseline-shift="super" font-size="10">h6</tspan></text>
+    <text x="544" y="885" font-size="14">φ62<tspan baseline-shift="super" font-size="10">H7</tspan></text>
+    <text x="560" y="894" font-size="10">k6</text>
+  </g>
+</svg>
+</g></g>
+</svg>

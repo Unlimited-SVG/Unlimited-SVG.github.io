@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="306" viewBox="0 0 848 306">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 12 4 0 8Z" fill="#000"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <path fill="#fff" d="M0 0H848V306H0Z"/>
+  </g>
+  <g id="construction-lines" fill="none" stroke="#999" stroke-width="1">
+    <path d="M41 105V40H558M41 233H623M623 170V267M41 233V268"/>
+    <path d="M651 105H687M651 233H687M687 233V268M752 233V268"/>
+  </g>
+  <g id="main-strip" stroke="#080808" stroke-width="2" stroke-linejoin="miter">
+    <path fill="#808080" d="M41 105 105 40H170L235 105Z"/>
+    <path fill="#ccc" d="M41 105H106V233H41Z"/>
+    <path fill="#ccc" d="M170 105H235V170H170Z"/>
+    <path fill="#808080" d="M170 170H364L299 233H234Z"/>
+    <path fill="#ccc" d="M299 105H364V170H299Z"/>
+    <path fill="#808080" d="M299 105 364 40H429L494 105Z"/>
+    <path fill="#ccc" d="M429 105H494V170H429Z"/>
+    <path fill="#808080" d="M429 170H623L558 233H494Z"/>
+    <path fill="#ccc" d="M558 40H623V170H558Z"/>
+  </g>
+  <g id="right-hand-detail">
+    <path d="M687 105 752 40H792C793 49 791 60 787 65C788 70 785 73 782 75C782 79 788 81 789 87C791 93 789 100 787 105Z" fill="#808080"/>
+    <path d="M687 105 752 40H792M687 105H787" fill="none" stroke="#080808" stroke-width="2" stroke-linejoin="miter"/>
+    <path d="M687 105H752V233H687Z" fill="#ccc" stroke="#080808" stroke-width="2"/>
+    <path d="M752 40V104" fill="none" stroke="#151515" stroke-width="1" stroke-dasharray="4 3"/>
+    <g fill="#080808">
+      <circle cx="796" cy="73" r="1.8"/>
+      <circle cx="804" cy="73" r="1.8"/>
+      <circle cx="812" cy="73" r="1.8"/>
+    </g>
+  </g>
+  <g id="dimension-lines" fill="none" stroke="#000" stroke-width="1">
+    <path d="M43 262.5H621" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M670 107V231" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M689 262H750" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  </g>
+  <g id="dimension-labels" fill="#080808" font-family="Arial, Helvetica, sans-serif" font-size="24">
+    <text x="300" y="260" textLength="61" lengthAdjust="spacingAndGlyphs">27 cm</text>
+    <text x="697" y="257" textLength="47" lengthAdjust="spacingAndGlyphs">3 cm</text>
+    <text transform="translate(665 201) rotate(-90)" textLength="47" lengthAdjust="spacingAndGlyphs">6 cm</text>
+  </g>
+</svg>

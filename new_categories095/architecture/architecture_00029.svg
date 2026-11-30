@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="544" viewBox="0 0 1030 544">
+  <g id="background">
+    <path d="M0 0H1030V544H0Z" fill="#fff"/>
+  </g>
+  <g id="network-containers" fill="#cde5fc" stroke="#555" stroke-width="1.6">
+    <path d="M25 11H956Q971 11 971 26V443Q971 458 956 458H25Q11 458 11 444V26Q11 11 25 11Z"/>
+    <path d="M50 48H980Q995 48 995 63V480Q995 495 980 495H50Q35 495 35 480V63Q35 48 50 48Z"/>
+    <path d="M75 85H1004Q1019 85 1019 100V518Q1019 533 1004 533H75Q60 533 60 518V100Q60 85 75 85Z"/>
+  </g>
+  <g id="container-labels" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#111" text-anchor="middle">
+    <text x="491" y="36" data-ocr="NULL">NULL</text>
+    <text x="515" y="73" data-ocr="GRAND">GRAND</text>
+    <text x="540" y="110" data-ocr="SUIT">SUIT</text>
+  </g>
+  <g id="network-connections" fill="#000">
+    <path d="M254 258H258V356H254Z"/>
+    <path d="M255 304H402V308H255Z"/>
+    <path d="M114 430H140V434H114Z"/>
+    <path d="M818 298H868V302H818Z"/>
+  </g>
+  <g id="input-panels" fill="#fccfcd" stroke="#555" stroke-width="1.7">
+    <path d="M235 113H278Q281 113 281 116V257Q281 260 278 260H235Q232 260 232 257V116Q232 113 235 113Z"/>
+    <path d="M77 357H113Q115 357 115 359V518Q115 520 113 520H77Q75 520 75 518V359Q75 357 77 357Z"/>
+  </g>
+  <g id="input-labels" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">
+    <text transform="translate(253 186) rotate(-90)" data-ocr="STATE FEATURES"><tspan x="0" y="0">STATE</tspan><tspan x="0" y="15">FEATURES</tspan></text>
+    <text transform="translate(93 439) rotate(-90)" data-ocr="MOVE HISTORY"><tspan x="0" y="0">MOVE</tspan><tspan x="0" y="15">HISTORY</tspan></text>
+  </g>
+  <g id="history-network-panel">
+    <path d="M144 355H275Q280 355 280 360V513Q280 518 275 518H144Q139 518 139 513V360Q139 355 144 355Z" fill="#d0ed8c" stroke="#555" stroke-width="1.7"/>
+  </g>
+  <g id="history-dropout-connections" fill="none" stroke="#52622e" stroke-width="1">
+    <path d="M191 486V501Q191 504 195 504H199M194 486V500Q194 501 198 501H200"/>
+    <path d="M229 477V499Q229 502 232 502H249M232 477V498Q232 499 235 499H249"/>
+  </g>
+  <g id="history-dense-layers" fill="#fff" stroke="#555" stroke-width=".9">
+    <path d="M152 372H169Q173 372 173 376V497Q173 501 169 501H152Q148 501 148 497V376Q148 372 152 372Z"/>
+    <path d="M184 382H201Q205 382 205 386V483Q205 487 201 487H184Q180 487 180 483V386Q180 382 184 382Z"/>
+    <path d="M216 398H233Q237 398 237 402V475Q237 479 233 479H216Q212 479 212 475V402Q212 398 216 398Z"/>
+    <path d="M248 402H264Q268 402 268 406V472Q268 476 264 476H248Q244 476 244 472V406Q244 402 248 402Z"/>
+  </g>
+  <g id="history-layer-labels" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#222">
+    <text transform="translate(166 436) rotate(-90)" data-ocr="FC-ELU 1024">FC-ELU 1024</text>
+    <text transform="translate(198 435) rotate(-90)" data-ocr="FC-ELU 256">FC-ELU 256</text>
+    <text transform="translate(230 438) rotate(-90)" data-ocr="FC-ELU 128">FC-ELU 128</text>
+    <text transform="translate(262 439) rotate(-90)" data-ocr="FC-ELU 32">FC-ELU 32</text>
+  </g>
+  <g id="history-dropout-nodes" fill="#e2d2e9" stroke="#aa92b5" stroke-width=".8">
+    <ellipse cx="210" cy="503" rx="12.5" ry="7.5"/>
+    <ellipse cx="260" cy="500" rx="12.5" ry="7.5"/>
+  </g>
+  <g id="concatenation">
+    <path d="M329 266Q330 265 331 266L369 305Q370 306 369 307L331 346Q329 347 328 345L290 307Q289 306 290 305Z" fill="#ffff87" stroke="#111" stroke-width="2"/>
+    <text x="328" y="311" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#111" data-ocr="concat">concat</text>
+  </g>
+  <g id="main-network-panel">
+    <path d="M414 137H807Q819 137 819 149V466Q819 478 807 478H414Q402 478 402 466V149Q402 137 414 137Z" fill="#d0ed8c" stroke="#555" stroke-width="1.8"/>
+  </g>
+  <g id="main-dropout-connections" fill="none" stroke="#50602d" stroke-width="1">
+    <path d="M578 430V450Q578 454 582 454H612M581 430V449Q581 451 585 451H612"/>
+    <path d="M661 399V426Q661 430 665 430H680M664 399V424Q664 427 668 427H680"/>
+    <path d="M723 398V426Q723 430 727 430H748M726 398V424Q726 427 730 427H748"/>
+  </g>
+  <g id="main-dense-layers" fill="#fff" stroke="#555" stroke-width="1">
+    <path d="M438 186H454Q458 186 458 190V426Q458 430 454 430H438Q434 430 434 426V190Q434 186 438 186Z"/>
+    <path d="M503 186H519Q523 186 523 190V426Q523 430 519 430H503Q499 430 499 426V190Q499 186 503 186Z"/>
+    <path d="M571 186H587Q592 186 592 190V426Q592 430 587 430H571Q567 430 567 426V190Q567 186 571 186Z"/>
+    <path d="M649 228H664Q668 228 668 232V395Q668 399 664 399H649Q645 399 645 395V232Q645 228 649 228Z"/>
+    <path d="M712 226H727Q731 226 731 230V394Q731 398 727 398H712Q708 398 708 394V230Q708 226 712 226Z"/>
+    <path d="M773 227H788Q792 227 792 231V394Q792 398 788 398H773Q769 398 769 394V231Q769 227 773 227Z"/>
+  </g>
+  <g id="main-layer-labels" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#222" text-anchor="middle">
+    <text transform="translate(451 312) rotate(-90)" data-ocr="FC-ELU 1024">FC-ELU 1024</text>
+    <text transform="translate(516 312) rotate(-90)" data-ocr="FC-ELU 1024">FC-ELU 1024</text>
+    <text transform="translate(585 313) rotate(-90)" data-ocr="FC-ELU 1024">FC-ELU 1024</text>
+    <text transform="translate(662 313) rotate(-90)" data-ocr="FC-ELU 256">FC-ELU 256</text>
+    <text transform="translate(724 314) rotate(-90)" data-ocr="FC-ELU 256">FC-ELU 256</text>
+    <text transform="translate(785 314) rotate(-90)" data-ocr="FC-ELU 256">FC-ELU 256</text>
+  </g>
+  <g id="main-dropout-nodes" fill="#e2d2e9" stroke="#aa92b5" stroke-width=".9">
+    <ellipse cx="631" cy="451.5" rx="20.5" ry="15.5"/>
+    <ellipse cx="699.5" cy="428" rx="20.5" ry="15.5"/>
+    <ellipse cx="767" cy="428" rx="20.5" ry="15.5"/>
+  </g>
+  <g id="dropout-labels" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#333" text-anchor="middle">
+    <text x="631" y="455" data-ocr="dropout">dropout</text>
+    <text x="699.5" y="431.5" data-ocr="dropout">dropout</text>
+    <text x="767" y="431.5" data-ocr="dropout">dropout</text>
+  </g>
+  <g id="output-panel">
+    <path d="M871 219H984Q989 219 989 224V377Q989 382 984 382H871Q866 382 866 377V224Q866 219 871 219Z" fill="#ffcf98" stroke="#666" stroke-width="1.7"/>
+    <text x="927" y="234" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#222" data-ocr="OUTPUT">OUTPUT</text>
+  </g>
+  <g id="output-softmax-boxes" fill="#fff" stroke="#555" stroke-width="1.2">
+    <path d="M873 241H978V265H873Z"/>
+    <path d="M873 255H978V279H873Z"/>
+    <path d="M873 267H978V291H873Z"/>
+    <path d="M875 322H980V347H875Z"/>
+    <path d="M875 335H980V360H875Z"/>
+    <path d="M875 349H980V372H875Z"/>
+  </g>
+  <g id="output-labels" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333" text-anchor="middle">
+    <text x="926" y="257" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="926" y="271" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="926" y="284" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="928" y="339" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="928" y="352" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="928" y="365" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="902" y="312" data-ocr="32">32</text>
+  </g>
+  <g id="softmax-stack-overlap" fill="#fff" stroke="#555" stroke-width="1.2">
+    <path d="M873 255H978V267H873Z"/>
+    <path d="M875 335H980V349H875Z"/>
+  </g>
+  <g id="stack-visible-labels" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333" text-anchor="middle">
+    <text x="926" y="271" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="928" y="352" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+  </g>
+  <g id="stack-front-faces" fill="#fff" stroke="#555" stroke-width="1.2">
+    <path d="M873 267H978V291H873Z"/>
+    <path d="M875 349H980V372H875Z"/>
+  </g>
+  <g id="stack-front-labels" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333" text-anchor="middle">
+    <text x="926" y="284" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+    <text x="928" y="365" data-ocr="SOFTMAX 4">SOFTMAX 4</text>
+  </g>
+  <g id="output-ellipsis" fill="#111">
+    <path d="M923 295H927V299H923ZM923 305H927V309H923ZM923 315H927V319H923Z"/>
+  </g>
+</svg>

@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1029" height="366" viewBox="0 0 1029 366">
+  <defs>
+    <linearGradient id="pointcloud-shade" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#f4f4f4"/>
+      <stop offset="0.55" stop-color="#e5e5e5"/>
+      <stop offset="1" stop-color="#c9c9c9"/>
+    </linearGradient>
+    <linearGradient id="background-swatch" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#c8c8c8"/>
+    </linearGradient>
+    <linearGradient id="propagation-fill" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff6d5"/>
+      <stop offset="1" stop-color="#fff2ca"/>
+    </linearGradient>
+    <linearGradient id="softmax-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffcf21"/>
+      <stop offset="1" stop-color="#ffb700"/>
+    </linearGradient>
+    <pattern id="cloud-grain" width="7" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="0.7" cy="1" r="0.45" fill="#a3a3a3"/>
+      <circle cx="3.5" cy="0.5" r="0.35" fill="#b4b4b4"/>
+      <circle cx="5.5" cy="2.4" r="0.45" fill="#a6a6a6"/>
+      <circle cx="2.3" cy="3.7" r="0.45" fill="#b1b1b1"/>
+      <circle cx="6.4" cy="5.6" r="0.35" fill="#929292"/>
+      <circle cx="0.3" cy="5.2" r="0.4" fill="#bcbcbc"/>
+      <circle cx="4.2" cy="5.1" r="0.3" fill="#969696"/>
+    </pattern>
+    <pattern id="grasp-grain" width="6" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="0.7" cy="1" r="0.5" fill="#f00089"/>
+      <circle cx="3.8" cy="0.7" r="0.45" fill="#ff7cc2"/>
+      <circle cx="2.7" cy="3.4" r="0.5" fill="#ec0088"/>
+      <circle cx="5.4" cy="4.1" r="0.45" fill="#ff3ca6"/>
+    </pattern>
+    <pattern id="handle-grain" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.45" fill="#74b86a"/>
+      <circle cx="3" cy="3" r="0.4" fill="#8cc381"/>
+      <circle cx="4.5" cy="0.5" r="0.35" fill="#5ca453"/>
+    </pattern>
+    <marker id="flow-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L7 3.5 L0 7 L2 3.5 Z" fill="#242424"/>
+    </marker>
+    <marker id="film-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L7 3.5 L0 7 L2 3.5 Z" fill="#58a512"/>
+    </marker>
+    <marker id="skip-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L7 3.5 L0 7 L2 3.5 Z" fill="#bf7f20"/>
+    </marker>
+    <g id="vector-node">
+      <circle r="8" fill="#fff" stroke="#737373" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0 H1029 V366 H0 Z" fill="#fff"/>
+  </g>
+
+  <g id="skip-connections" fill="none" stroke="#c29044" stroke-width="0.8" stroke-dasharray="5 3 1 3">
+    <path d="M61 85 V15 H771 V226 H749" marker-end="url(#skip-arrow)"/>
+    <path d="M190 93 V30 H759 V169 H749" marker-end="url(#skip-arrow)"/>
+    <path d="M357 93 V58 H717 V85" marker-end="url(#skip-arrow)"/>
+  </g>
+
+  <g id="data-flow" fill="none" stroke="#454545" stroke-width="0.9" marker-end="url(#flow-arrow)">
+    <path d="M112 114 H147"/>
+    <path d="M184 232 H214"/>
+    <path d="M783 170 H803"/>
+    <path d="M883 170 H914"/>
+  </g>
+
+  <g id="input-point-cloud">
+    <path d="M80 99 C98 95 107 104 104 117 C102 129 94 137 82 135 L84 129 C93 130 99 123 99 115 C101 106 95 102 83 105 Z" fill="#eee"/>
+    <path d="M80 99 C98 95 107 104 104 117 C102 129 94 137 82 135 L84 129 C93 130 99 123 99 115 C101 106 95 102 83 105 Z" fill="url(#cloud-grain)" opacity="0.65"/>
+    <path d="M31 90 C43 85 75 84 88 89 L82 128 C81 140 71 145 59 144 C47 144 37 137 36 126 Z" fill="url(#pointcloud-shade)" opacity="0.72"/>
+    <path d="M31 90 C43 85 75 84 88 89 L82 128 C81 140 71 145 59 144 C47 144 37 137 36 126 Z" fill="url(#cloud-grain)" opacity="0.8"/>
+    <path d="M27 89 C28 81 91 80 92 88 C89 95 32 97 27 89 Z" fill="#e8e8e8" opacity="0.7"/>
+    <path d="M27 89 C28 81 91 80 92 88 C89 95 32 97 27 89 Z" fill="url(#cloud-grain)" opacity="0.8"/>
+    <path d="M36 124 C43 115 71 114 82 124 C73 118 45 119 36 124 Z" fill="#aaa" opacity="0.3"/>
+    <text x="60" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#161616" data-ocr="Input Point Cloud">
+      <tspan x="60">Input</tspan><tspan x="60" dy="12">Point Cloud</tspan>
+    </text>
+  </g>
+
+  <g id="embodiment-vector">
+    <path d="M30 218 H184 V246 H30 Z" fill="#e7d7e9" stroke="#b78cad" stroke-width="1"/>
+    <g>
+      <use href="#vector-node" x="43.5" y="230"/>
+      <use href="#vector-node" x="65" y="230"/>
+      <use href="#vector-node" x="86.5" y="230"/>
+      <use href="#vector-node" x="151" y="230"/>
+      <use href="#vector-node" x="172.5" y="230"/>
+      <path d="M101 232 H132" fill="none" stroke="#6b626b" stroke-width="0.8" stroke-dasharray="2 2"/>
+    </g>
+    <text x="107" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111" data-ocr="Embodiment Vector">Embodiment Vector</text>
+  </g>
+
+  <g id="pointnet-encoder">
+    <path d="M159 79 H641 C648 79 653 84 653 91 V137 C653 144 648 149 641 149 H159 C152 149 147 145 147 138 V91 C147 84 152 79 159 79 Z" fill="#1b9fda" stroke="#088fc7" stroke-width="1"/>
+    <g id="encoder-blocks" fill="#b0deec" stroke="#b5bec1" stroke-width="0.7">
+      <path d="M165 94 H214 Q221 94 221 101 V127 Q221 134 214 134 H165 Q159 134 159 127 V101 Q159 94 165 94 Z"/>
+      <path d="M249 94 H297 Q304 94 304 101 V127 Q304 134 297 134 H249 Q243 134 243 127 V101 Q243 94 249 94 Z"/>
+      <path d="M333 94 H381 Q387 94 387 101 V127 Q387 134 381 134 H333 Q326 134 326 127 V101 Q326 94 333 94 Z"/>
+      <path d="M416 94 H465 Q471 94 471 101 V127 Q471 134 465 134 H416 Q410 134 410 127 V101 Q410 94 416 94 Z"/>
+      <path d="M502 94 H550 Q557 94 557 101 V127 Q557 134 550 134 H502 Q495 134 495 127 V101 Q495 94 502 94 Z"/>
+      <path d="M583 94 H632 Q638 94 638 101 V127 Q638 134 632 134 H583 Q576 134 576 127 V101 Q576 94 583 94 Z"/>
+    </g>
+    <g id="encoder-labels" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#111">
+      <text x="190" y="110" data-ocr="SA Level 1"><tspan x="190">SA</tspan><tspan x="190" dy="17">Level 1</tspan></text>
+      <text x="273" y="119" data-ocr="FiLM">FiLM</text>
+      <text x="357" y="110" data-ocr="SA Level 2"><tspan x="357">SA</tspan><tspan x="357" dy="17">Level 2</tspan></text>
+      <text x="440" y="119" data-ocr="FiLM">FiLM</text>
+      <text x="526" y="110" data-ocr="SA Level 3"><tspan x="526">SA</tspan><tspan x="526" dy="17">Level 3</tspan></text>
+      <text x="607" y="114" data-ocr="FiLM">FiLM</text>
+    </g>
+  </g>
+
+  <g id="film-conditioning">
+    <path d="M231 170 H548 C558 170 566 178 566 187 V257 C566 267 559 274 549 274 H231 C221 274 214 267 214 257 V187 C214 177 221 170 231 170 Z" fill="#d0ed8e" stroke="#899b70" stroke-width="1.1"/>
+    <g id="film-connections" fill="none" stroke="#5a993b" stroke-width="0.8" stroke-dasharray="2 2" marker-end="url(#film-arrow)">
+      <path d="M495 201 V159 H273 V135"/>
+      <path d="M526 201 V135"/>
+      <path d="M542 222 H611 V135"/>
+    </g>
+    <g id="conditioning-flow" fill="none" stroke="#292929" stroke-width="0.8" marker-end="url(#flow-arrow)">
+      <path d="M284 222 H309"/>
+      <path d="M372 222 H393"/>
+      <path d="M457 222 H479"/>
+    </g>
+    <g id="conditioning-blocks" fill="#008b00">
+      <path d="M228 201 H278 Q284 201 284 208 V236 Q284 243 278 243 H228 Q221 243 221 236 V208 Q221 201 228 201 Z"/>
+      <path d="M315 201 H366 Q372 201 372 208 V236 Q372 243 366 243 H315 Q309 243 309 236 V208 Q309 201 315 201 Z"/>
+      <path d="M400 201 H450 Q457 201 457 208 V236 Q457 243 450 243 H400 Q393 243 393 236 V208 Q393 201 400 201 Z"/>
+      <path d="M485 201 H535 Q542 201 542 208 V236 Q542 243 535 243 H485 Q479 243 479 236 V208 Q479 201 485 201 Z"/>
+    </g>
+    <g id="conditioning-labels" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+      <text x="253" y="227" data-ocr="Linear">Linear</text>
+      <text x="341" y="227" data-ocr="ReLU">ReLU</text>
+      <text x="425" y="227" data-ocr="Linear">Linear</text>
+      <text x="510" y="227" data-ocr="γ, β">γ, β</text>
+    </g>
+  </g>
+
+  <g id="feature-propagation">
+    <path d="M678 51 H762 C774 51 783 60 783 72 V267 C783 279 775 288 762 288 H678 C666 288 658 280 658 267 V72 C658 60 666 51 678 51 Z" fill="url(#propagation-fill)" fill-opacity="0.88" stroke="#ead27b"/>
+    <g id="propagation-blocks" fill="#ffdaaa" stroke="#d49a48">
+      <path d="M693 86 H741 Q748 86 748 93 V120 Q748 128 741 128 H693 Q685 128 685 120 V93 Q685 86 693 86 Z"/>
+      <path d="M693 149 H741 Q748 149 748 156 V182 Q748 190 741 190 H693 Q685 190 685 182 V156 Q685 149 693 149 Z"/>
+      <path d="M693 205 H741 Q748 205 748 212 V238 Q748 246 741 246 H693 Q685 246 685 238 V212 Q685 205 693 205 Z"/>
+    </g>
+    <g id="propagation-labels" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#111">
+      <text x="717" y="112" data-ocr="FP 3">FP 3</text>
+      <text x="717" y="175" data-ocr="FP 2">FP 2</text>
+      <text x="717" y="230" data-ocr="FP 1">FP 1</text>
+    </g>
+  </g>
+
+  <g id="softmax">
+    <path d="M810 149 H876 Q883 149 883 156 V184 Q883 190 876 190 H810 Q803 190 803 184 V156 Q803 149 810 149 Z" fill="url(#softmax-fill)" stroke="#e9b639"/>
+    <text x="843" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="Softmax">Softmax</text>
+  </g>
+
+  <g id="predicted-affordance-key">
+    <path d="M831 12 H978 C988 12 996 20 996 30 V104 C996 114 988 121 978 121 H831 C820 121 813 114 813 103 V30 C813 20 820 12 831 12 Z" fill="#fff" stroke="#666"/>
+    <text x="904" y="32" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="Predicted Affordance">Predicted Affordance</text>
+    <g id="affordance-swatches">
+      <circle cx="840" cy="58" r="18" fill="#ed007e" stroke="#d80073" stroke-width="0.7"/>
+      <circle cx="902" cy="58" r="18" fill="#5ca813" stroke="#528f0c" stroke-width="0.8"/>
+      <circle cx="964" cy="58" r="18" fill="url(#background-swatch)" stroke="#929292"/>
+    </g>
+    <g id="affordance-labels" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#111">
+      <text x="840" y="103" data-ocr="Grasp">Grasp</text>
+      <text x="902" y="97" data-ocr="Wrap-Grasp"><tspan x="902">Wrap-</tspan><tspan x="902" dy="15">Grasp</tspan></text>
+      <text x="964" y="99" data-ocr="Back-ground"><tspan x="964">Back-</tspan><tspan x="964" dy="15">ground</tspan></text>
+    </g>
+  </g>
+
+  <g id="predicted-point-cloud">
+    <path d="M985 153 C1001 149 1012 156 1010 170 C1008 185 1001 193 989 191 L990 185 C998 186 1004 180 1005 169 C1006 160 1000 156 987 159 Z" fill="#eef6eb"/>
+    <path d="M985 153 C1001 149 1012 156 1010 170 C1008 185 1001 193 989 191 L990 185 C998 186 1004 180 1005 169 C1006 160 1000 156 987 159 Z" fill="url(#handle-grain)" opacity="0.7"/>
+    <path d="M930 143 C946 138 976 138 991 143 L985 181 C984 195 974 203 961 203 C947 203 938 196 936 182 Z" fill="url(#pointcloud-shade)" opacity="0.75"/>
+    <path d="M930 143 C946 138 976 138 991 143 L985 181 C984 195 974 203 961 203 C947 203 938 196 936 182 Z" fill="url(#cloud-grain)" opacity="0.85"/>
+    <path d="M933 147 C946 142 975 143 989 147 L985 176 C975 179 965 172 956 177 C948 182 942 176 937 178 Z" fill="#ff99d1" opacity="0.22"/>
+    <path d="M933 147 C946 142 975 143 989 147 L985 176 C975 179 965 172 956 177 C948 182 942 176 937 178 Z" fill="url(#grasp-grain)" opacity="0.65"/>
+    <path d="M925 142 C926 133 992 132 995 141 C991 150 930 151 925 142 Z" fill="#e5e5e5" opacity="0.75"/>
+    <path d="M925 142 C926 133 992 132 995 141 C991 150 930 151 925 142 Z" fill="url(#cloud-grain)" opacity="0.85"/>
+  </g>
+
+  <g id="legend">
+    <g id="block-legend">
+      <path d="M128 304 H169 Q171 304 171 307 V317 Q171 320 169 320 H128 Q125 320 125 317 V307 Q125 304 128 304 Z" fill="#1b9fda" stroke="#088fc7"/>
+      <text x="192" y="317" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="Pointnet++ SA Block">Pointnet++ SA Block</text>
+      <path d="M415 309 H456 Q458 309 458 311 V322 Q458 324 456 324 H415 Q412 324 412 322 V311 Q412 309 415 309 Z" fill="#5ca813" stroke="#528f0c"/>
+      <text x="470" y="321" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="FiLM Conditioning Block">FiLM Conditioning Block</text>
+      <path d="M708 304 H749 Q751 304 751 307 V318 Q751 320 749 320 H708 Q705 320 705 318 V307 Q705 304 708 304 Z" fill="url(#propagation-fill)" stroke="#ead27b"/>
+      <text x="771" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="Feature Propagation">Feature Propagation</text>
+    </g>
+    <g id="connection-legend">
+      <path d="M160 345 H208" fill="none" stroke="#444" stroke-width="0.9" marker-end="url(#flow-arrow)"/>
+      <text x="238" y="350" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="Data Flow">Data Flow</text>
+      <path d="M418 346 H467" fill="none" stroke="#5a993b" stroke-width="0.8" stroke-dasharray="2 2" marker-end="url(#film-arrow)"/>
+      <text x="501" y="350" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="FiLM Connection">FiLM Connection</text>
+      <path d="M714 346 H763" fill="none" stroke="#c29044" stroke-width="0.8" stroke-dasharray="5 3 1 3" marker-end="url(#skip-arrow)"/>
+      <text x="793" y="350" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111" data-ocr="Skip Connection">Skip Connection</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1302" height="858" viewBox="0 0 1302 858">
+  <g id="background">
+    <path fill="#fff" d="M0 0H1302V858H0Z"/>
+  </g>
+  <g id="molecular-bonds" fill="none" stroke="#000" stroke-width="3.3" stroke-linecap="butt" stroke-linejoin="miter">
+    <g id="fused-heterocycle">
+      <path d="M132.7 278.3 163.7 373.4 258.7 404.2 345.2 354.3 405.8 389.2"/>
+      <path d="M170.1 393.1 241.8 416.4"/>
+      <path d="M163.7 373.4 123.6 428.6"/>
+      <path d="M123.5 479.9 163.7 535.3 233.4 512.6"/>
+      <path d="M137.1 470 170.1 515.7"/>
+      <path d="M258.7 404.2V478.2"/>
+      <path d="M284.7 519.4 319.3 539.4"/>
+      <path d="M371.2 539.4 431.8 504.3V430.3"/>
+      <path d="M362.8 524.9 415 494.8"/>
+      <path d="M336.8 359.1V281.4M353.6 359.1V281.4"/>
+      <path d="M163.7 535.3 132.8 630.3 34.6 651.2 3.7 746.2"/>
+    </g>
+    <g id="central-phenyl-and-ethoxy">
+      <path d="M431.8 504.3 518.5 554.3 605.1 504.3 691.7 554.3V654.3L605.1 704.3 518.5 654.3V554.3"/>
+      <path d="M535.3 564 605.1 523.7M675 564V644.6M535.3 644.6 605.1 684.9"/>
+      <path d="M518.5 654.3 460.4 687.9M431.8 731.5V804.3L345.2 854.3"/>
+      <path d="M691.7 554.3 752.2 519.4"/>
+    </g>
+    <g id="sulfonamide">
+      <path d="M738 450.9 755.3 480.8M752.6 442.5 769.9 472.4"/>
+      <path d="M787.1 535.8 804.5 565.9M801.7 527.4 819.1 557.5"/>
+      <path d="M804.6 489.2 838.8 469.4"/>
+      <path d="M891 469.4 951.5 504.3 1038.1 454.3 1124.7 504.3"/>
+    </g>
+    <g id="right-phenyl">
+      <path d="M1124.7 504.3 1211.3 454.3 1297.9 504.3V604.3L1211.3 654.3 1124.7 604.3Z"/>
+      <path d="M1141.5 514 1211.3 473.7M1281.1 514V594.6M1141.5 594.6 1211.3 634.9"/>
+    </g>
+    <g id="morpholine-and-linker">
+      <path d="M864.9 428.3V354.3L951.5 304.3V204.3L1012 169.4"/>
+      <path d="M1038.1 128.3V54.3L1124.7 4.3 1183.2 38.1"/>
+      <path d="M1211.3 81.4V154.3L1124.7 204.3 1064.2 169.4"/>
+    </g>
+  </g>
+  <g id="atom-labels" fill="#000" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="400" text-anchor="middle">
+    <text x="104.8" y="469">N</text>
+    <text x="258.7" y="519">N</text>
+    <text x="345.2" y="569">N</text>
+    <text x="344.5" y="269">O</text>
+    <text x="445.2" y="419">NH</text>
+    <text x="431.8" y="719">O</text>
+    <text x="778.3" y="519">S</text>
+    <text x="727.7" y="433">O</text>
+    <text x="827.8" y="606">O</text>
+    <text x="864.9" y="469">N</text>
+    <text x="1038.1" y="169">N</text>
+    <text x="1211.3" y="69">O</text>
+  </g>
+</svg>

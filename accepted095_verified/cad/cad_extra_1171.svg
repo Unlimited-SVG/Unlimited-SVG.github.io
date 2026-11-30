@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1415" viewBox="0 0 2000 1415">
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="7" refX="10" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0L11 3.5L0 7Z" fill="#20212c"/>
+    </marker>
+    <pattern id="rollers" x="346" y="781" width="23.2" height="135" patternUnits="userSpaceOnUse">
+      <rect width="23.2" height="135" fill="#090909"/>
+      <rect x="1.5" y="1" width="9.8" height="133" fill="#773c81" stroke="#111" stroke-width="1.5"/>
+      <rect x="12.8" y="1" width="10.4" height="133" fill="#316f55" stroke="#111" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M-2 2L2-2M0 8L8 0M6 10L10 6" stroke="#20212c" stroke-width=".6"/>
+    </pattern>
+    <g id="bolt">
+      <circle r="2.1" fill="#070a09"/>
+      <path d="M-1.4 0H1.4" stroke="#48564e" stroke-width=".5"/>
+    </g>
+    <g id="slot">
+      <rect x="-10" y="-3" width="20" height="6" rx="2" fill="#080b09" stroke="#101411" stroke-width="1"/>
+      <path d="M-7 0H7" stroke="#6c786f" stroke-width="1"/>
+    </g>
+    <g id="leg">
+      <rect x="-4" y="0" width="8" height="126" fill="#080909" stroke="#030303" stroke-width="2"/>
+      <path d="M-1 1V124" stroke="#757a76" stroke-width="1.4"/>
+    </g>
+  </defs>
+
+  <g id="sheet-border-and-frame" fill="none" stroke="#252632" stroke-width="1.1">
+    <rect x=".5" y=".5" width="1999" height="1414" fill="#fff" stroke="#666872"/>
+    <rect x="38" y="56.5" width="1915.5" height="1325"/>
+    <path d="M162 46V56.5M286 31V56.5M410 46V56.5M534 31V56.5M658.5 46V56.5M782.5 31V56.5M906.5 46V56.5M1030.5 31V56.5M1154.5 46V56.5M1278.5 31V56.5M1402.5 46V56.5M1526.5 31V56.5M1650.5 46V56.5M1774.5 31V56.5"/>
+    <path d="M162 1381.5V1392M286 1381.5V1406M410 1381.5V1392M534 1381.5V1406M658.5 1381.5V1392M782.5 1381.5V1406M906.5 1381.5V1392M1030.5 1381.5V1406M1154.5 1381.5V1392M1278.5 1381.5V1406M1402.5 1381.5V1392M1526.5 1381.5V1406M1650.5 1381.5V1392M1774.5 1381.5V1406"/>
+    <path d="M28 181H38M13 305H38M28 429H38M13 552.5H38M28 677H38M13 801H38M28 925H38M13 1049H38M28 1173H38M13 1297H38"/>
+    <path d="M1953.5 181H1964M1953.5 305H1978M1953.5 429H1964M1953.5 552.5H1978M1953.5 677H1964M1953.5 801H1978M1953.5 925H1964M1953.5 1049H1978M1953.5 1173H1964M1953.5 1297H1978"/>
+    <path d="M1612.5 56.5V98.5H1953.5M1728 56.5V98.5"/>
+    <g fill="#20212c" stroke="none" font-family="Arial, sans-serif" font-size="18">
+      <text x="162" y="44">1</text><text x="410" y="44">2</text><text x="658" y="44">3</text><text x="906" y="44">4</text><text x="1154" y="44">5</text><text x="1402" y="44">6</text><text x="1650" y="44">7</text>
+      <text x="162" y="1413">1</text><text x="410" y="1413">2</text><text x="658" y="1413">3</text><text x="906" y="1413">4</text><text x="1154" y="1413">5</text><text x="1402" y="1413">6</text><text x="1650" y="1413">7</text>
+      <text x="19" y="207">A</text><text x="19" y="455">B</text><text x="19" y="703">C</text><text x="19" y="952">D</text><text x="19" y="1200">E</text>
+      <text x="1963" y="207">A</text><text x="1963" y="455">B</text><text x="1963" y="703">C</text><text x="1963" y="952">D</text><text x="1963" y="1200">E</text>
+      <text x="1616" y="89" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="23">需求日期：</text>
+    </g>
+  </g>
+
+  <g id="side-view" stroke-linejoin="round">
+    <g id="side-support-frame" stroke="#030504" stroke-width="2.5">
+      <rect x="347" y="544" width="1067" height="8" fill="#050505"/>
+      <use href="#leg" x="346" y="434"/>
+      <use href="#leg" x="702" y="434"/>
+      <use href="#leg" x="1057" y="434"/>
+      <use href="#leg" x="1413" y="434"/>
+      <path d="M342 347L350 347V426H342Z" fill="#262c28"/>
+      <path d="M698 364L706 364V426H698Z" fill="#262c28"/>
+      <path d="M1053 382L1061 382V426H1053Z" fill="#262c28"/>
+      <path d="M1409 400L1417 400V426H1409Z" fill="#262c28"/>
+      <path d="M346 348V425M702 365V425M1057 383V425M1413 401V425" stroke="#86918b" stroke-width="1.1"/>
+      <path d="M326 426H1433V440H326Z" fill="#080907"/>
+      <path d="M329 431H1429" stroke="#6a5734" stroke-width="3"/>
+      <path d="M329 428H1429M329 438H1429" stroke="#71716b" stroke-width="1"/>
+    </g>
+    <g id="side-inclined-bed">
+      <path d="M328 329L1433 384L1433 402L327 346Z" fill="#0b0c0d" stroke="#000" stroke-width="2.8"/>
+      <path d="M329 338L1431 393" stroke="#757575" stroke-width="3"/>
+      <path d="M329 343L1431 398" stroke="#989a95" stroke-width="1"/>
+      <path d="M332 330L1430 385" stroke="#000" stroke-width="4" stroke-dasharray="17 6"/>
+      <path d="M332 337L1430 392" stroke="#5e6267" stroke-width="2" stroke-dasharray="15 7"/>
+      <path d="M333 344L1430 399" stroke="#070908" stroke-width="3" stroke-dasharray="16 7"/>
+      <path d="M1330 374L1387 376V390L1330 387Z" fill="#77797a" stroke="#090909" stroke-width="2.4"/>
+      <path d="M1335 381L1381 383" stroke="#080808" stroke-width="2"/>
+      <path d="M1358 370V376M1362 371V377" stroke="#000" stroke-width="2.5"/>
+      <use href="#bolt" x="1349" y="378"/>
+      <use href="#bolt" x="1368" y="379"/>
+      <path d="M1421 383L1431 384V391H1421Z" fill="#090909" stroke="#000" stroke-width="1.5"/>
+    </g>
+    <g id="side-drive-unit" stroke="#050805" stroke-width="2.6">
+      <rect x="411.5" y="425.5" width="82" height="67" rx="1" fill="#596b61"/>
+      <path d="M412 462H493V487H412Z" fill="#326c50"/>
+      <path d="M413 489H492" stroke="#060706" stroke-width="4"/>
+      <path d="M414 459H491" stroke="#080a08" stroke-width="3"/>
+      <use href="#bolt" x="429.5" y="429.5"/>
+      <use href="#bolt" x="429.5" y="436.5"/>
+      <use href="#bolt" x="457.5" y="429.5"/>
+      <use href="#bolt" x="457.5" y="436.5"/>
+      <use href="#bolt" x="486" y="429.5"/>
+      <use href="#bolt" x="486" y="436.5"/>
+      <use href="#slot" x="435" y="451"/>
+      <use href="#slot" x="480" y="451"/>
+      <circle cx="429.5" cy="478" r="8.2" fill="none" stroke-width=".8" stroke-dasharray="3 3"/>
+      <circle cx="429.5" cy="478" r="5.5" fill="none" stroke-width=".8"/>
+      <path d="M415 471L419 475M414 482L419 481M451 469L456 473M455 480L459 477" stroke-width=".7"/>
+    </g>
+    <g id="side-small-end-symbol" stroke="#000" stroke-width="2.7" fill="none">
+      <path d="M1596 425H1601V422H1607V425H1613"/>
+    </g>
+  </g>
+
+  <g id="front-view" stroke-linejoin="round">
+    <g id="front-conveyor-bed">
+      <rect x="325.5" y="773" width="1108" height="149" fill="#0b0b0b" stroke="#000" stroke-width="3"/>
+      <rect x="330" y="780" width="1098" height="136" fill="url(#rollers)" stroke="#151515" stroke-width="2"/>
+      <rect x="326" y="783" width="8" height="131" fill="#756134" stroke="#0d0d0d" stroke-width="1.5"/>
+      <rect x="1426" y="784" width="6" height="130" fill="#756134" stroke="#080808" stroke-width="1.5"/>
+      <path d="M328 777H1431M328 920H1431" fill="none" stroke="#848984" stroke-width="1.5"/>
+      <path d="M346 781V916M702 781V916M1057 781V916M1413 781V916" stroke="#040504" stroke-width="8"/>
+      <path d="M345 782V914M701 782V914M1057 782V914M1414 782V914" stroke="#596860" stroke-width="1.4"/>
+      <path d="M436 782H446V914H436ZM676 782H686V914H676ZM919 782H937V914H919ZM1173 782H1183V914H1173Z" fill="#eee9f1" stroke="#111" stroke-width="2"/>
+      <path d="M441 783V913M681 783V913M928 782V914M1178 783V913" stroke="#fff" stroke-width="3"/>
+      <path d="M436 845H446V852H436ZM676 845H686V852H676ZM919 845H937V852H919ZM1173 845H1183V852H1173Z" fill="#131513" stroke="#000" stroke-width="1"/>
+      <path d="M350 848H1407" stroke="#aab2ad" stroke-width="1.3"/>
+      <path d="M425 773V769H431V773M471 773V768H473V773M486 773V769H489V773" stroke="#080908" stroke-width="2" fill="none"/>
+    </g>
+    <g id="front-drive-unit" stroke="#070a08" stroke-width="2.5">
+      <path d="M412 924H493V933H412Z" fill="#68796d"/>
+      <path d="M422 925L432 929M455 925V931M470 925L475 929" stroke-width="1"/>
+      <path d="M413 882L418 882L421 891L418 899L423 908L418 914" stroke-width=".7" fill="none"/>
+    </g>
+    <g id="front-end-bracket" stroke="#080909" stroke-width="2.7">
+      <path d="M1349 772V750Q1349 749 1351 749H1367V772Z" fill="#787b7c"/>
+      <path d="M1356 750V758L1353 760V768H1360V772M1362 750V771" fill="none"/>
+      <path d="M1367 751H1371V754H1367M1368 758H1372" fill="none"/>
+      <path d="M1596 773H1612V778H1596Z" fill="#4b504d"/>
+      <path d="M1599 773L1603 777L1608 773" fill="none" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <g id="dimensions" fill="none" stroke="#20212c" stroke-width="1.15">
+    <path d="M326 328V195M1432.5 382V195"/>
+    <path d="M327 202H1432" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M327 329L333 227M1432 383L1439 284"/>
+    <path d="M334 233L1437 291" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M327 346H148M327 425H148M156 326V445"/>
+    <path d="M156 347V425" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M976 84V426"/>
+    <path d="M976 384V425" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M616.5 244V426"/>
+    <path d="M616.5 365V425" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M1433 402H1549M1433 425H1549M1542.5 237V426"/>
+    <path d="M1542.5 403V425" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M1423 440H1508M1423 560H1508"/>
+    <path d="M1501 441V559" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M349.5 566V651M697.5 566V651M705.5 566V651M1053.5 566V651M1061.5 566V651M1409.5 566V651"/>
+    <path d="M350 644.5H697" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M706 644.5H1053" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M1062 644.5H1409" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M414.5 349L412 425" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M298 548L335 440"/>
+    <path d="M1580 570L1427 435"/>
+    <g fill="#20212c" stroke="none" font-family="Arial, sans-serif" font-size="29" font-weight="400">
+      <text x="879.5" y="198" text-anchor="middle">5750</text>
+      <text x="885" y="258" text-anchor="middle" transform="rotate(3 885 258)">5750</text>
+      <text x="153" y="434" transform="rotate(-90 153 434)">410.86</text>
+      <text x="613" y="351" transform="rotate(-90 613 351)">313.91</text>
+      <text x="972" y="190" transform="rotate(-90 972 190)">216.95</text>
+      <text x="1539" y="295" transform="rotate(-90 1539 295)">120</text>
+      <text x="1497" y="526" transform="rotate(-90 1497 526)">620</text>
+      <text x="409" y="403" transform="rotate(-90 409 403)">3°</text>
+      <text x="523.5" y="640" text-anchor="middle">1810</text>
+      <text x="879.5" y="640" text-anchor="middle">1810</text>
+      <text x="1235.5" y="640" text-anchor="middle">1810</text>
+      <text x="63" y="561" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="29">内侧拉20长条孔</text>
+      <text x="1584" y="585" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="29">内侧拉20长条孔</text>
+    </g>
+  </g>
+
+  <g id="annotations">
+    <ellipse cx="224" cy="136" rx="153" ry="31.5" fill="none" stroke="#20212c" stroke-width="1.2"/>
+    <text x="224" y="145" text-anchor="middle" fill="#7c3686" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="27">输送带</text>
+  </g>
+
+  <g id="title-block-and-notes">
+    <text x="90" y="1275" fill="#20212c" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="23">注:除特殊指定外，所有未注周边倒角C1</text>
+    <g stroke="#252632" stroke-width="1.1" fill="none">
+      <rect x="1035.5" y="1141.5" width="918" height="240"/>
+      <path d="M1155.3 1141.5V1287.5M1275 1141.5V1381.5M1405 1141.5V1381.5"/>
+      <path d="M1035.5 1178.3H1405M1035.5 1214.6H1275M1035.5 1251.3H1405M1035.5 1287.5H1275M1275 1313.7H1405"/>
+      <path d="M1405 1214.6H1953.5M1405 1277H1953.5M1405 1313.7H1644.5M1405 1349.8H1644.5"/>
+      <path d="M1644.5 1214.6V1381.5M1644.5 1329.5H1953.5M1769.5 1329.5V1381.5M1832 1329.5V1381.5M1894.5 1329.5V1381.5M1769.5 1350H1953.5"/>
+    </g>
+    <g fill="#20212c" font-family="'Times New Roman', serif" font-size="12">
+      <text x="1041" y="1169" textLength="58" lengthAdjust="spacingAndGlyphs">X. ± 0.3</text>
+      <text x="1041" y="1203" textLength="59" lengthAdjust="spacingAndGlyphs">.X ± 0.1</text>
+      <text x="1041" y="1240" textLength="67" lengthAdjust="spacingAndGlyphs">.XX ± 0.02</text>
+      <text x="1041" y="1279" textLength="68" lengthAdjust="spacingAndGlyphs">.XXX ±0.005</text>
+      <text x="1163" y="1169" textLength="55" lengthAdjust="spacingAndGlyphs">X. ± 1°</text>
+      <text x="1163" y="1203" textLength="62" lengthAdjust="spacingAndGlyphs">.X ± 0.3°</text>
+      <text x="1163" y="1240" textLength="71" lengthAdjust="spacingAndGlyphs">.XX ± 0.1°</text>
+      <text x="1163" y="1279" textLength="83" lengthAdjust="spacingAndGlyphs">.XXX ± 0.05°</text>
+      <text x="1280" y="1158" textLength="31" lengthAdjust="spacingAndGlyphs">UNITS</text>
+      <text x="1339" y="1172" font-size="20" textLength="20" lengthAdjust="spacingAndGlyphs">MM</text>
+      <text x="1280" y="1196" textLength="33" lengthAdjust="spacingAndGlyphs">MAT’L</text>
+      <text x="1280" y="1267" textLength="38" lengthAdjust="spacingAndGlyphs">FINISH</text>
+      <text x="1280" y="1332" textLength="24" lengthAdjust="spacingAndGlyphs">Q’TY</text>
+      <text x="1414" y="1158" textLength="43" lengthAdjust="spacingAndGlyphs">COMPANY</text>
+      <text x="1414" y="1232" textLength="132" lengthAdjust="spacingAndGlyphs">PART NO. (INTENDED USE)</text>
+      <text x="1652" y="1230" textLength="36" lengthAdjust="spacingAndGlyphs">TITLE:</text>
+      <text x="1414" y="1292" textLength="30" lengthAdjust="spacingAndGlyphs">APPD:</text>
+      <text x="1414" y="1330" textLength="30" lengthAdjust="spacingAndGlyphs">CHKD:</text>
+      <text x="1414" y="1368" textLength="16" lengthAdjust="spacingAndGlyphs">DR:</text>
+      <text x="1652" y="1294" textLength="47" lengthAdjust="spacingAndGlyphs">DWG NO.:</text>
+      <text x="1776" y="1346" textLength="31" lengthAdjust="spacingAndGlyphs">SCALE</text>
+      <text x="1837" y="1346" textLength="31" lengthAdjust="spacingAndGlyphs">SHEET</text>
+      <text x="1909" y="1346" textLength="20" lengthAdjust="spacingAndGlyphs">REV.</text>
+    </g>
+    <g fill="#20212c" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+      <text x="1667" y="1195" text-anchor="middle" font-size="28">苏州都昌自动化有限公司</text>
+      <text x="1319" y="1368" fill="#7c3686" font-size="24">1 pcs</text>
+      <text x="1664" y="1318" fill="#7c3686" font-size="25">输送带</text>
+      <text x="1464" y="1376" font-size="23">李孟龙</text>
+      <text x="1551" y="1376" font-size="16">2026/11/23</text>
+      <text x="1785" y="1383" font-size="28">1:35</text>
+      <text x="1846" y="1383" font-size="28">1/1</text>
+    </g>
+    <g id="projection-symbol" fill="none" stroke="#20212c" stroke-width="1.2">
+      <path d="M1658 1350L1699 1342.5V1374L1658 1366Z"/>
+      <path d="M1653 1357.5H1693M1702 1357.5H1711M1719 1357.5H1759M1735 1338V1378"/>
+      <circle cx="1735" cy="1357.5" r="15.5"/>
+      <circle cx="1735" cy="1357.5" r="7.5"/>
+    </g>
+  </g>
+</svg>

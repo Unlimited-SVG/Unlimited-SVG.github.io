@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unlimited SVG Works · Trace On</title>
+<link rel="preload" as="image" type="image/webp" href="media/hero_poster.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="media/archivo-hero.woff2" crossorigin>
+<script>document.documentElement.classList.add('js');</script>
+<script defer src="playback.js?v=hero-4"></script>
+<style>
+  @font-face {
+    font-family: "Archivo"; src: url("media/archivo-hero.woff2") format("woff2");
+    font-style: normal; font-weight: 400; font-stretch: 62% 100%; font-display: swap;
+  }
+  :root {
+    --fg: #16212b;
+    --muted: #5a6b79;
+    --accent: #3f67e6;
+    --accent-2: #59b8d7;
+    --brand-grad: linear-gradient(100deg, var(--accent) 0%, #5268d8 52%, var(--accent-2) 100%);
+    --brand-grad-light: linear-gradient(100deg, #c2bdff 0%, #92abff 50%, #7be2f6 100%);
+    --bg-soft: #f5f7fb;
+    --border: #e3e8ef;
+    --card-border: #dce6f2;
+    --card-border-hover: #b9cee4;
+    --page-pad: clamp(20px, 5vw, 88px);
+    --content-max: 1200px;
+    --header-height: 64px;
+    --nav-font-size: 14px;
+    --anchor-gap: calc(var(--header-height) + 22px);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Inter", "Helvetica Neue", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+    color: var(--fg);
+    background: #fff;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: rgba(63, 103, 230, .16); }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size .25s ease, color .2s ease;
+  }
+  a:hover { background-size: 100% 1px; }
+  sup a { background: none; font-weight: 600; }
+  :where([id]) { scroll-margin-top: var(--anchor-gap); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  [hidden] { display: none !important; }
+
+  /* Reading progress bar */
+  .progress {
+    position: fixed; inset: 0 0 auto; height: 3px; z-index: 30; pointer-events: none;
+    background: var(--brand-grad); transform-origin: 0 50%; transform: scaleX(0);
+  }
+
+  /* Header / Navigation */
+  .glass {
+    background: rgba(12, 18, 32, 0.30);
+    -webkit-backdrop-filter: blur(18px) saturate(175%);
+    backdrop-filter: blur(18px) saturate(175%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10);
+  }
+  header.nav {
+    --nav-edge: clamp(16px, 3vw, 48px);
+    position: fixed; inset: 0 0 auto; z-index: 20; height: var(--header-height);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding-left: max(var(--nav-edge), env(safe-area-inset-left));
+    padding-right: max(var(--nav-edge), env(safe-area-inset-right));
+    color: var(--fg);
+    transition: background-color .28s ease, border-color .28s ease, color .28s ease, box-shadow .28s ease;
+  }
+  header.nav.on-hero { color: rgba(255, 255, 255, .96); }
+  header.nav:not(.on-hero) {
+    background: rgba(255, 255, 255, .84);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    backdrop-filter: saturate(180%) blur(16px);
+    border-bottom: 1px solid rgba(227, 232, 239, .85);
+    box-shadow: 0 1px 12px rgba(16, 24, 40, .05);
+  }
+  header.nav a { background-image: none; }
+  header.nav .logo {
+    display: inline-flex; align-items: center; gap: 10px; white-space: nowrap;
+    color: inherit;
+  }
+  .logo svg { display: block; width: 34px; height: auto; flex: none; }
+  .brand-copy { display: grid; gap: 1px; }
+  .brand-name { font-size: 16px; font-weight: 700; line-height: 1.15; letter-spacing: -.015em; }
+  .brand-credit { font-size: 11.5px; font-weight: 400; line-height: 1.2; color: rgba(255, 255, 255, .72); }
+  header.nav:not(.on-hero) .brand-credit { color: var(--muted); }
+
+  .nav-right { display: flex; align-items: center; gap: clamp(8px, 1.5vw, 20px); }
+  .section-links { display: flex; align-items: center; gap: 4px; }
+  .section-links a {
+    padding: 6px 13px; border-radius: 999px; font-size: var(--nav-font-size); font-weight: 500;
+    color: rgba(255, 255, 255, .80); transition: background .2s ease, color .2s ease;
+  }
+  .section-links a:hover, .section-links a.active {
+    color: #fff; background: rgba(255, 255, 255, .15);
+  }
+  header.nav:not(.on-hero) .section-links a { color: var(--muted); }
+  header.nav:not(.on-hero) .section-links a:hover,
+  header.nav:not(.on-hero) .section-links a.active {
+    color: var(--fg); background: var(--bg-soft);
+  }
+
+  .nav-divider { width: 1px; height: 18px; background: rgba(255, 255, 255, .22); }
+  header.nav:not(.on-hero) .nav-divider { background: var(--border); }
+
+  #site-links { display: flex; align-items: center; gap: clamp(8px, 1.2vw, 14px); white-space: nowrap; }
+  #site-links a, #site-links button {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 32px;
+    padding: 0 10px; border-radius: 999px;
+    background: none; color: inherit; border: 0; font: inherit;
+    font-size: var(--nav-font-size); font-weight: 500; letter-spacing: .005em; line-height: 1.2;
+    transition: background .2s ease, color .2s ease, opacity .2s ease, transform .2s ease;
+  }
+  #site-links a.nav-demo {
+    padding: 5px 15px;
+    background: rgba(255, 255, 255, .95);
+    color: #121a28;
+    font-weight: 600;
+    box-shadow: 0 4px 14px -4px rgba(0, 0, 0, .28);
+  }
+  #site-links a.nav-demo:hover { background: #fff; transform: translateY(-1px); }
+  header.nav:not(.on-hero) #site-links a.nav-demo {
+    background: var(--brand-grad);
+    color: #fff;
+    box-shadow: 0 6px 16px -6px rgba(63, 103, 230, .48);
+  }
+  header.nav:not(.on-hero) #site-links a.nav-demo:hover { opacity: .94; }
+  #site-links .paper-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+  #site-links button:disabled { opacity: .55; cursor: not-allowed; -webkit-text-fill-color: currentColor; }
+  #site-links .github-link { width: 32px; padding: 0; }
+  #site-links .github-link:hover { background: rgba(255, 255, 255, .15); }
+  header.nav:not(.on-hero) #site-links .github-link:hover { background: var(--bg-soft); }
+  .github-link svg { display: block; width: 19px; height: 19px; fill: currentColor; opacity: .9; transition: opacity .18s; }
+  .github-link:is(:hover, :focus-visible) svg { opacity: 1; }
+
+  /* Full-bleed Hero */
+  .hero {
+    --copy-clearance: 18px;
+    position: relative; isolation: isolate; display: grid;
+    /* Equal rows center the copy at 38.2vh, with clearance below the fixed navigation. */
+    grid-template-rows: minmax(calc(var(--header-height) + var(--copy-clearance)), 1fr) auto minmax(0, 1fr);
+    height: 100vh; min-height: 100svh; padding: 0 9vw 23.6vh;
+    color: #fff; background: #192442;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(9, 14, 30, .72) 0%, rgba(9, 14, 30, .42) 48%, rgba(9, 14, 30, .08) 100%),
+      linear-gradient(180deg, rgba(9, 14, 30, .30) 0%, transparent 26%, transparent 78%, rgba(9, 14, 30, .45) 100%);
+  }
+  .hero-media {
+    position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; transform: scaleX(-1);
+  }
+  .hero-film {
+    --frame-position: center;
+    position: relative; width: 100%; height: 100%;
+  }
+  .hero-video, .hero-poster {
+    display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--frame-position);
+  }
+  .hero-poster { position: absolute; inset: 0; pointer-events: none; transition: opacity .55s ease; }
+  .hero-video.has-frame + .hero-poster { opacity: 0; }
+  .hero-content {
+    position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start;
+    grid-row: 2; justify-self: start; text-align: left;
+    width: min(100%, clamp(29rem, 52vw, 42rem)); font-size: 16px;
+  }
+  .hero-kicker, .hero-lead, .primary-link { font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; }
+  .hero-kicker, .hero-lead { font-stretch: var(--hero-copy-stretch, normal); }
+  .hero-kicker {
+    margin: 0 0 12px; line-height: 1.45;
+    color: rgba(255, 255, 255, .82); text-wrap: pretty;
+    text-shadow: 0 1px 8px rgba(9, 15, 30, .26);
+  }
+  .hero h1 {
+    margin: 0; font-size: 24px; font-weight: 800; line-height: 1.04; letter-spacing: -.035em;
+    color: #fff; text-shadow: 0 4px 28px rgba(8, 14, 30, .40); text-wrap: balance;
+  }
+  .hero h1 span { white-space: nowrap; }
+  .hero h1 .grad {
+    background: var(--brand-grad-light);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    text-shadow: none;
+  }
+  .hero-lead {
+    margin: 20px 0 0; width: min(100%, 32em); line-height: 1.65;
+    color: rgba(255, 255, 255, .88); text-wrap: balance;
+    text-shadow: 0 1px 10px rgba(8, 14, 30, .35);
+  }
+  .primary-link {
+    display: inline-flex; align-items: center; gap: 9px; margin-top: 26px;
+    background: none; color: rgba(255, 255, 255, .92);
+    font-weight: 400; line-height: 24px;
+  }
+  .primary-link svg { display: block; width: 24px; height: 24px; flex: none; }
+  .primary-link circle { stroke-opacity: .72; transition: stroke-opacity .18s ease; }
+  .primary-link:is(:hover, :focus-visible) { color: #fff; }
+  .primary-link:is(:hover, :focus-visible) circle { stroke-opacity: 1; }
+  @media (pointer: coarse) {
+    .primary-link { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .primary-link path { transition: transform .18s ease-out; }
+    .primary-link:is(:hover, :focus-visible) path { transform: translateX(1.2px); }
+  }
+
+  /* Scroll cue at bottom of Hero */
+  .scroll-cue {
+    position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 2;
+    display: inline-flex; flex-direction: column; align-items: center; gap: 6px;
+    color: rgba(255, 255, 255, .72); font-size: 11px; font-weight: 500; letter-spacing: .16em;
+    text-transform: uppercase; background-image: none; transition: color .2s ease;
+  }
+  .scroll-cue:hover { color: #fff; }
+  .scroll-cue svg {
+    width: 18px; height: 18px;
+    animation: cue-bounce 2.2s ease-in-out infinite;
+  }
+  @keyframes cue-bounce {
+    0%, 100% { transform: translateY(0); opacity: .75; }
+    50% { transform: translateY(5px); opacity: 1; }
+  }
+
+  /* Main subtle ambient backdrop */
+  .article-shell {
+    position: relative;
+    overflow-x: clip;
+  }
+  .article-shell::before {
+    content: ""; position: absolute; inset: 0 0 auto; height: 520px; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(38% 58% at 18% 8%, rgba(63, 103, 230, .06), transparent 72%),
+      radial-gradient(34% 52% at 82% 12%, rgba(89, 184, 215, .07), transparent 72%);
+  }
+
+  /* Animated SVG Tagline Band (signature element from reference) */
+  .tagline-band {
+    max-width: calc(var(--content-max) + 2 * var(--page-pad));
+    margin: 0 auto;
+    padding: clamp(32px, 4vw, 48px) var(--page-pad) 0;
+    text-align: center;
+  }
+  .tagline-anim {
+    display: block; width: 100%; height: 38px; overflow: visible;
+    font-size: 21px; font-weight: 650; letter-spacing: .04em;
+  }
+  .tl-text {
+    fill-opacity: 0; stroke-width: .7; stroke-linejoin: round; stroke-dasharray: 90; stroke-dashoffset: 90;
+    animation: tl-draw 1.6s cubic-bezier(.45, 0, .25, 1) .25s forwards, tl-fill .7s ease 1.45s forwards;
+  }
+  .tl-mark {
+    transform-box: fill-box; transform-origin: center; transform: scale(0) rotate(-180deg);
+    animation: tl-mark .6s cubic-bezier(.34, 1.56, .64, 1) forwards, tl-twinkle 2.6s ease-in-out 2.2s infinite;
+  }
+  @keyframes tl-draw { to { stroke-dashoffset: 0; } }
+  @keyframes tl-fill { to { fill-opacity: 1; stroke-opacity: 0; } }
+  @keyframes tl-mark { to { transform: scale(1) rotate(0); } }
+  @keyframes tl-twinkle {
+    0%, 100% { transform: scale(1) rotate(0); filter: none; }
+    50% { transform: scale(1.5) rotate(180deg); fill: #59b8d7; filter: drop-shadow(0 0 6px rgba(89, 184, 215, .85)); }
+  }
+
+  /* Article Layout */
+  article {
+    max-width: calc(var(--content-max) + 2 * var(--page-pad));
+    margin-inline: auto;
+    padding: clamp(28px, 3.2vw, 44px) var(--page-pad) 0;
+    counter-reset: sec;
+  }
+  .chapter + .chapter {
+    margin-top: clamp(68px, 6.8vw, 96px);
+  }
+  article h2.sec {
+    position: relative; counter-increment: sec;
+    margin: 0 0 24px; padding-top: 40px;
+    border-top: 1px solid var(--border);
+    font-size: clamp(28px, 3vw, 38px); font-weight: 750; letter-spacing: -.025em; line-height: 1.2;
+    color: var(--fg);
+  }
+  article h2.sec::before {
+    content: counter(sec, decimal-leading-zero); display: block; margin-bottom: 10px;
+    font: 600 13px/1 "JetBrains Mono", "SF Mono", Menlo, monospace; letter-spacing: .14em;
+    background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  article h2.sec::after {
+    content: ""; position: absolute; top: -1px; left: 0; width: 76px; height: 2px;
+    background: var(--brand-grad);
+  }
+  article p {
+    margin: 0 0 18px; color: #2b3845; font-size: 17.5px; font-weight: 400; line-height: 1.8;
+    text-wrap: pretty;
+  }
+  article p:last-child { margin-bottom: 0; }
+  article p.lead {
+    font-size: clamp(18px, 1.45vw, 20px); line-height: 1.78; color: #1f2c38;
+  }
+  article strong { font-weight: 650; color: var(--fg); }
+  article mark {
+    background: rgba(63, 103, 230, .10); color: #2443a8; font-weight: 600;
+    padding: 1px 6px; border-radius: 5px;
+    -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  }
+  article a { color: var(--accent); }
+  article sup a { font-weight: 600; }
+
+  /* Takeaways Highlight Card */
+  .takeaways {
+    position: relative; overflow: hidden;
+    padding: clamp(28px, 3.2vw, 40px) clamp(24px, 3.4vw, 42px);
+    border-radius: 22px;
+    background: linear-gradient(135deg, #f4f7fc 0%, #f1f6fe 55%, #edf9fc 100%);
+    border: 1px solid var(--card-border);
+    box-shadow: 0 16px 40px -28px rgba(63, 103, 230, .28);
+  }
+  .takeaways::before {
+    content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 4px;
+    background: var(--brand-grad);
+  }
+  .takeaways-kicker {
+    margin: 0 0 12px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .14em;
+    background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .takeaways > .lead {
+    margin: 0 0 26px; font-size: clamp(18px, 1.55vw, 20.5px); font-weight: 500; color: var(--fg);
+  }
+  .takeaways-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .takeaways-grid > li {
+    position: relative; padding: 22px 22px 20px; border-radius: 16px;
+    background: rgba(255, 255, 255, .84); border: 1px solid var(--card-border);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 16px -12px rgba(29, 51, 76, .22);
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+  }
+  .takeaways-grid > li:hover {
+    transform: translateY(-2px);
+    border-color: var(--card-border-hover);
+    box-shadow: 0 16px 32px -22px rgba(44, 94, 151, .30);
+  }
+  .takeaways-grid h3 {
+    position: relative; margin: 0 0 9px; padding-left: 18px;
+    font-size: 17px; font-weight: 700; line-height: 1.4; letter-spacing: -.01em; color: var(--fg);
+  }
+  .takeaways-grid h3::before {
+    content: ""; position: absolute; left: 0; top: .48em; width: 8px; height: 8px; border-radius: 50%;
+    background: var(--brand-grad); box-shadow: 0 0 0 3px rgba(63, 103, 230, .12);
+  }
+  .takeaways-grid p { margin: 0; font-size: 15.5px; line-height: 1.7; color: #364554; }
+
+  /* Why SVG Copy (single column) */
+  .why-copy p { margin: 0 0 16px; font-size: clamp(18px, 1.42vw, 19px); line-height: 1.75; color: #1f2c38; }
+  .why-copy p:last-child { margin-bottom: 0; }
+
+  /* Unlimited SVG & Stats Cards */
+  .model-copy p { max-width: none; }
+  .stats {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
+    margin: 36px 0 4px;
+  }
+  .stat {
+    position: relative; overflow: hidden; padding: 26px 26px 24px; border-radius: 18px;
+    background: linear-gradient(180deg, #fff 0%, #f5f8fc 100%);
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(16, 24, 40, .03);
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+  }
+  .stat:hover {
+    transform: translateY(-3px); border-color: var(--card-border-hover);
+    box-shadow: 0 18px 38px -22px rgba(44, 94, 151, .30);
+  }
+  .stat::before {
+    content: ""; position: absolute; inset: 0 0 auto; height: 3px;
+    background: var(--brand-grad); opacity: .92;
+  }
+  .stat dt {
+    margin: 0 0 8px; font-size: clamp(34px, 3.4vw, 46px); font-weight: 800;
+    letter-spacing: -.035em; line-height: 1.06; font-variant-numeric: tabular-nums;
+    background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .stat dd { margin: 0; font-size: 14.5px; line-height: 1.58; color: var(--muted); }
+
+  /* Looking Ahead Cards */
+  .future-list {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
+    margin: 14px 0 24px; padding: 0; list-style: none; counter-reset: fut;
+  }
+  .future-list > li {
+    position: relative; counter-increment: fut; overflow: hidden;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: start; gap: 11px 14px;
+    padding: 28px 26px 26px; border-radius: 20px;
+    background: linear-gradient(135deg, #fff 0%, #f8fbfe 65%, #f3fafc 100%);
+    border: 1px solid var(--card-border);
+    box-shadow: 0 2px 6px rgba(16, 24, 40, .04);
+    transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+  }
+  .future-list > li::before {
+    content: counter(fut, decimal-leading-zero); grid-area: 1 / 2; align-self: baseline;
+    font-size: 12px; font-weight: 500; line-height: 1.35; letter-spacing: .04em;
+    font-variant-numeric: tabular-nums; color: var(--muted);
+  }
+  .future-list > li::after {
+    content: ""; position: absolute; inset: auto 0 0; height: 3px;
+    background: var(--brand-grad); opacity: 0; transition: opacity .25s ease;
+  }
+  .future-list > li:hover {
+    border-color: var(--card-border-hover);
+    box-shadow: 0 22px 44px -24px rgba(44, 94, 151, .30);
+    transform: translateY(-3px);
+  }
+  .future-list > li:hover::after { opacity: .9; }
+  .future-list h3 {
+    grid-area: 1 / 1; align-self: baseline; margin: 0; font-size: 18.5px; font-weight: 700;
+    line-height: 1.38; letter-spacing: -.012em; color: var(--fg);
+  }
+  .future-list p { grid-column: 1 / -1; margin: 0; font-size: 15.8px; line-height: 1.74; color: #364554; }
+
+  /* Closing Quote Card */
+  .closing-wrap {
+    margin: 56px auto 0; padding: clamp(20px, 2.4vw, 32px) clamp(12px, 1.8vw, 32px);
+    max-width: 100%; border-radius: 20px; text-align: center;
+    background: linear-gradient(135deg, #f4f7fc 0%, #f1f6fe 55%, #eef9fc 100%);
+    border: 1px solid var(--card-border);
+  }
+  .closing {
+    margin: 0; font-size: clamp(15px, 1.6vw, 19px); font-weight: 500;
+    line-height: 1.55; letter-spacing: -.012em; color: var(--fg); text-wrap: balance;
+  }
+  .closing::before, .closing::after {
+    display: inline; font-size: 1.08em; line-height: 1;
+    background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .closing::before { content: "\201C"; margin-right: .08em; }
+  .closing::after { content: "\201D"; margin-left: .08em; }
+  @media (max-width: 759px) {
+    .closing-break { display: none; }
+  }
+
+  /* Appendix: References & Citation */
+  .appendix {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(28px, 4vw, 52px);
+    align-items: start;
+    margin-top: 72px; padding-top: 40px; border-top: 1px solid var(--border);
+  }
+  .appendix > section { min-width: 0; }
+  .appendix h2 {
+    margin: 0 0 16px; font-size: 13.5px; font-weight: 700; letter-spacing: .13em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .appendix p { font-size: 15px; color: var(--muted); margin: 0 0 14px; }
+  .references { margin: 0; padding-left: 22px; }
+  .references li {
+    font-size: 15px; line-height: 1.7; margin-bottom: 10px; color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  .references li::marker { color: var(--accent); font-weight: 600; }
+  .references li:target {
+    color: var(--fg); background: #eff5fc; border-radius: 6px;
+    box-shadow: -10px 0 0 #eff5fc, 10px 0 0 #eff5fc;
+  }
+  .citation-head {
+    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+    gap: 4px 16px; margin-bottom: 16px;
+  }
+  .citation-head h2 { margin: 0; }
+  pre.bibtex {
+    margin: 0; padding: 12px 16px; background: transparent; color: #344454;
+    border: 1px solid var(--card-border); border-radius: 6px;
+    font: 400 13px/1.7 ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere;
+  }
+  pre.bibtex code { font: inherit; }
+  pre.bibtex .tbd { color: #2443a8; }
+  .copy-btn {
+    min-height: 32px; padding: 0; border: 0; background: transparent; cursor: pointer;
+    color: var(--accent); font-family: inherit; font-size: 13px; font-weight: 500; line-height: 1.4;
+  }
+  .copy-btn:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Footer */
+  footer {
+    margin-top: clamp(80px, 8vw, 112px);
+    padding: 36px var(--page-pad) 32px;
+    border-top: 1px solid var(--border);
+    background: linear-gradient(180deg, #fff, var(--bg-soft));
+    color: var(--muted); font-size: 13.5px;
+  }
+  .footer-container { max-width: var(--content-max); margin-inline: auto; }
+  .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+  .footer-brand {
+    font-size: 16px; font-weight: 700; letter-spacing: -.01em; background-image: none;
+    background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .footer-links a { background-image: none; color: var(--muted); font-size: 14px; font-weight: 500; }
+  .footer-links a:hover { color: var(--fg); }
+  .footer-copy { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 13px; }
+
+  /* Scroll Reveal with stagger */
+  .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .68s ease, transform .68s cubic-bezier(.22, 1, .36, 1); }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .js .future-list > li.reveal:nth-child(2) { transition-delay: 80ms; }
+  .js .future-list > li.reveal:nth-child(3) { transition-delay: 160ms; }
+
+  /* Responsive */
+  @media (min-width: 768px) {
+    .hero h1 { font-size: 48px; }
+  }
+  @media (max-width: 1020px) {
+    .section-links, .nav-divider { display: none; }
+    .takeaways-grid, .future-list { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 860px) {
+    .appendix { grid-template-columns: minmax(0, 1fr); }
+    .appendix { gap: 36px; }
+    .stats { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 760px) {
+    :root { --header-height: 58px; }
+    header.nav { --nav-edge: 14px; gap: 10px; }
+    .logo svg { width: 28px; }
+    .brand-name { font-size: 15px; }
+    .brand-credit { font-size: 11px; }
+    .hero-content { width: 100%; }
+    .scroll-cue { display: none; }
+    article p { font-size: 16.5px; }
+    article h2.sec { padding-top: 30px; }
+    .future-list > li { padding: 22px 20px 20px; }
+  }
+  @media (max-width: 560px) {
+    :root { --header-height: 88px; --nav-font-size: 13px; }
+    header.nav { display: grid; align-content: center; justify-content: stretch; gap: 4px; }
+    header.nav .logo { justify-self: start; }
+    .nav-right { justify-self: end; }
+    #site-links { gap: 6px; }
+    #site-links a, #site-links button { min-height: 28px; padding: 0 8px; }
+    #site-links a.nav-demo { padding: 4px 12px; }
+    .hero-kicker { text-wrap: balance; }
+    .tagline-anim { font-size: 14px; height: 28px; }
+  }
+  @media (max-width: 540px) {
+    .hero {
+      --hero-copy-stretch: semi-condensed;
+      padding-inline: max(var(--page-pad), env(safe-area-inset-left)) max(12px, env(safe-area-inset-right));
+    }
+  }
+  @media (max-width: 416px) {
+    .hero { --hero-copy-stretch: condensed; }
+  }
+  @media (max-width: 372px) {
+    .hero { --hero-copy-stretch: extra-condensed; }
+  }
+  @media (max-width: 760px) and (orientation: portrait) {
+    .hero-film { --frame-position: 53% center; }
+  }
+  @media (max-width: 760px) and (orientation: portrait) and (max-height: 640px) {
+    .hero-film { height: 115%; }
+  }
+  @media (max-height: 530px) and (min-width: 561px) {
+    :root { --header-height: 50px; }
+    .hero { --copy-clearance: 12px; }
+    .scroll-cue { display: none; }
+  }
+  @media (max-height: 600px) and (max-width: 900px) {
+    .hero { --copy-clearance: 10px; }
+    .hero-kicker { margin-bottom: 8px; }
+    .hero-lead { margin-top: 12px; line-height: 1.45; }
+    .primary-link { margin-top: 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: .01ms !important; }
+    .js .reveal { opacity: 1; transform: none; }
+    .tl-text { animation: none; fill-opacity: 1; stroke-opacity: 0; }
+    .tl-mark { animation: none; transform: none; }
+    .scroll-cue svg { animation: none; }
+  }
+</style>
+<link rel="stylesheet" href="case-gallery/gallery.css?v=7">
+<script type="module" src="case-gallery/gallery.js?v=6"></script>
+<noscript><style>.hero-poster { display: none; }</style></noscript>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="nav glass on-hero">
+  <a class="logo" href="#top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 100 66" aria-hidden="true">
+    <defs>
+      <linearGradient id="uh-ring" x1="0" y1="18" x2="83" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#7872ea"/><stop offset=".52" stop-color="#5268d8"/><stop offset="1" stop-color="#59b8d7"/></linearGradient>
+      <linearGradient id="uh-black" x1="0" y1="-10" x2="0" y2="8" gradientUnits="userSpaceOnUse"><stop stop-color="#19212f"/><stop offset=".55" stop-color="#252f40"/><stop offset="1" stop-color="#455369"/></linearGradient>
+      <linearGradient id="uh-white" x1="0" y1="-10" x2="0" y2="8" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".5" stop-color="#e6eff6"/><stop offset="1" stop-color="#a6bfd4"/></linearGradient>
+      <linearGradient id="uh-gold" x1="-3" y1="-9" x2="2" y2="9" gradientUnits="userSpaceOnUse"><stop stop-color="#a17145"/><stop offset=".48" stop-color="#e3c795"/><stop offset="1" stop-color="#9b6b43"/></linearGradient>
+      <pattern id="uh-hex" width="7" height="6.06" patternUnits="userSpaceOnUse"><path d="M1.75 0H5.25L7 3.03L5.25 6.06H1.75L0 3.03Z" fill="none" stroke="#c76559" stroke-width=".45" opacity=".8"/></pattern>
+    </defs>
+    <path d="M42 33C32 18 20 14 11 19C-2 27 0 45 12 48C24 52 34 42 42 33C50 24 60 14 72 18C85 22 86 40 74 47C64 54 52 48 42 33Z" fill="none" stroke="url(#uh-ring)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/>
+    <path d="M5 11C-10 24-9 42 5 54C-4 39-3 25 5 11Z" fill="#7a77e3" opacity=".7"/>
+    <path d="M79 11C94 24 93 42 79 54C88 39 87 25 79 11Z" fill="#58aeca" opacity=".7"/>
+    <g transform="translate(23 47) rotate(-45)">
+      <path d="M0-6L6-10C16-4 34-3 52-12C46 4 28 9 0 6Z" fill="url(#uh-black)" stroke="#8b9bab" stroke-width=".7" stroke-linejoin="round"/>
+      <path d="M0-6L6-10C16-4 34-3 52-12C46 4 28 9 0 6Z" fill="url(#uh-hex)"/>
+      <path d="M1 5C25 8 43 3 51-10C40 5 22 5 1 3Z" fill="#a3afbb" opacity=".75"/>
+      <path d="M0-2L16 0L1 2Z" fill="#d5dee7"/>
+      <path d="M-2-10L2-9L1 8L-3 10Q-5 1-2-10Z" fill="url(#uh-gold)" stroke="#8d6446" stroke-width=".6"/>
+      <path d="M-14-2.2L-4-2L-4 2L-14 2.2Z" fill="#222b38" stroke="#718096" stroke-width=".5"/>
+      <path d="M-12-2L-10 2M-9-2L-7 2M-6-2L-4 2" stroke="#78889a" stroke-width=".55"/>
+      <path d="M-15-3L-13-3L-13 3L-15 3Q-17 0-15-3Z" fill="url(#uh-gold)"/>
+      <circle cx=".1" cy="0" r="3" fill="#f2f2e8" stroke="#b8a68e" stroke-width=".6"/>
+      <path d="M.1-3A3 3 0 0 1 .1 3A1.5 1.5 0 0 1 .1 0A1.5 1.5 0 0 0 .1-3Z" fill="#222a35"/>
+    </g>
+    <g transform="translate(61 47) rotate(-135) scale(1 -1)">
+      <path d="M0-6L6-10C16-4 34-3 52-12C46 4 28 9 0 6Z" fill="url(#uh-white)" stroke="#61778e" stroke-width=".8" stroke-linejoin="round"/>
+      <path d="M1 5C25 8 43 3 51-10C40 5 22 5 1 3Z" fill="#ffffff"/>
+      <path d="M0-2L17 0L1 2Z" fill="#293749"/>
+      <path d="M5-7Q22-2 43-8" fill="none" stroke="#ffffff" stroke-width=".65" opacity=".9"/>
+      <path d="M-2-10L2-9L1 8L-3 10Q-5 1-2-10Z" fill="url(#uh-gold)" stroke="#8d6446" stroke-width=".6"/>
+      <path d="M-14-2.2L-4-2L-4 2L-14 2.2Z" fill="#222b38" stroke="#718096" stroke-width=".5"/>
+      <path d="M-12-2L-10 2M-9-2L-7 2M-6-2L-4 2" stroke="#78889a" stroke-width=".55"/>
+      <path d="M-15-3L-13-3L-13 3L-15 3Q-17 0-15-3Z" fill="url(#uh-gold)"/>
+      <circle cx=".1" cy="0" r="3" fill="#222a35" stroke="#b8a68e" stroke-width=".6"/>
+      <path d="M.1-3A3 3 0 0 1 .1 3A1.5 1.5 0 0 1 .1 0A1.5 1.5 0 0 0 .1-3Z" fill="#f2f2e8"/>
+    </g>
+    </svg>
+    <span class="brand-copy">
+      <span class="brand-name">Unlimited SVG Works</span>
+      <span class="brand-credit">Baidu ERNIE, Multimodal Team</span>
+    </span>
+  </a>
+  <div class="nav-right">
+    <nav class="section-links" aria-label="Article sections">
+      <a href="#why-svg">Why SVG</a>
+      <a href="#unlimited-svg">Unlimited SVG</a>
+      <a href="#future">Looking Ahead</a>
+    </nav>
+    <span class="nav-divider" aria-hidden="true"></span>
+    <nav id="site-links" aria-label="Project resources">
+      <a class="nav-demo" href="/1128/demo/" target="_blank" rel="noopener">Demo</a>
+      <a class="paper-link" href="#paper">Paper</a>
+      <button type="button" disabled title="Code coming soon" aria-label="Code (coming soon)">Code</button>
+      <a class="github-link" href="https://github.com/baidu" target="_blank" rel="noopener" aria-label="Baidu on GitHub (opens in a new tab)" title="Baidu on GitHub">
+        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <!-- GitHub mark from Primer Octicons, https://github.com/primer/octicons -->
+          <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/>
+        </svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-media" aria-hidden="true">
+    <div class="hero-film">
+      <video id="hero-video" class="hero-video" autoplay loop muted playsinline preload="auto" poster="media/hero_poster.webp">
+        <source src="media/hero_mobile.mp4" type="video/mp4" media="(max-width: 900px), (pointer: coarse)">
+        <source src="media/hero_bg.webm" type="video/webm">
+        <source src="media/hero_bg.mp4" type="video/mp4">
+      </video>
+      <img class="hero-poster" src="media/hero_poster.webp" width="2560" height="1440" alt="" fetchpriority="high">
+    </div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-kicker">Trace On — Projection of Visual Worlds into SVG-Anything</p>
+    <h1 id="hero-title">Unlimited <span class="grad">SVG</span> <span>Works</span></h1>
+    <p class="hero-lead">A multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters.</p>
+    <a class="primary-link" href="/1128/demo/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true" focusable="false">
+        <circle cx="10" cy="10" r="9.2"/>
+        <path d="M6.5 10h6.6m-2.8-2.8 2.8 2.8-2.8 2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Try the demo
+    </a>
+  </div>
+  <a class="scroll-cue" href="#takeaways" aria-label="Scroll to article">
+    <span>Scroll</span>
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <path d="M5 7.5 10 12.5 15 7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</section>
+
+<div class="article-shell">
+  <div class="tagline-band">
+    <svg class="tagline-anim" role="img" aria-label="See. Reason. Draw. Every Pixel Verified">
+      <defs>
+        <linearGradient id="tl-grad-l" x1="0" y1="0" x2="1" y2="0"><stop stop-color="var(--accent)"/><stop offset="1" stop-color="#5268d8"/></linearGradient>
+        <linearGradient id="tl-grad-r" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5268d8"/><stop offset="1" stop-color="#59b8d7"/></linearGradient>
+      </defs>
+      <text class="tl-text" x="50%" y="70%" dx="-20" text-anchor="end" fill="url(#tl-grad-l)" stroke="url(#tl-grad-l)">See. Reason. Draw.</text>
+      <svg x="50%" y="50%" overflow="visible"><path class="tl-mark" d="M0-9Q.9-.9 9 0Q.9 .9 0 9Q-.9 .9-9 0Q-.9-.9 0-9Z" fill="#5268d8"/></svg>
+      <text class="tl-text" x="50%" y="70%" dx="20" text-anchor="start" fill="url(#tl-grad-r)" stroke="url(#tl-grad-r)">Every Pixel Verified</text>
+    </svg>
+  </div>
+
+  <article>
+    <section class="chapter takeaways" id="takeaways" aria-labelledby="takeaways-title">
+      <h2 class="takeaways-kicker" id="takeaways-title">Takeaways</h2>
+      <p class="lead">We introduce <strong>Unlimited SVG</strong>, a framework that logically projects all information across complex visual worlds into structured SVG.</p>
+      <ul class="takeaways-grid" role="list">
+        <li>
+          <h3>Fine-grained visual perception</h3>
+          <p>Unlimited SVG tracks the exact position of every element in crowded scenes and captures every shape, color, word, and thin line across the canvas.</p>
+        </li>
+        <li>
+          <h3>Explicit visual logic</h3>
+          <p>Instead of copying flat pixels, it works like a human artist—separating foreground from background, reasoning about hidden parts behind overlapping shapes, and rebuilding the whole scene layer by layer in a clean, logical order.</p>
+        </li>
+        <li>
+          <h3>Frontier ability, small model</h3>
+          <p>Projecting complex images into structured SVG has so far been within reach only of frontier models (e.g. GPT-6.2 Astra, Fable 5.2). Unlimited SVG brings it to a model with just 0.5B activated parameters.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="chapter" aria-labelledby="why-svg">
+      <h2 id="why-svg" class="sec">Why SVG?</h2>
+      <div class="why-copy">
+        <p>From alt-text to dense captions, researchers have long tried to capture rich visuals using natural language—yet words hit a hard ceiling. Language is great for naming objects, not for pinning down exact shapes, layouts, fonts, or colors, so text descriptions always lose details and cannot be checked against the original image.</p>
+        <p>SVG solves this by turning visual scenes into code that renders directly into an image. Every shape, word, and fine line has exact coordinates and colors, while layers organize what sits in front, what lies behind, and how objects group together. In this way, <mark>SVG acts as a structured mental space</mark> for multimodal models—making their <mark>understanding of the visual world explicit</mark>, visible, and easy to verify.</p>
+      </div>
+      <section id="case-gallery" class="case-gallery" aria-labelledby="case-heading">
+        <div class="case-nav">
+          <h3 id="case-heading">Case studies</h3>
+          <div id="case-scenes" class="case-scenes" role="tablist" aria-label="Case categories"></div>
+        </div>
+        <div id="case-panel" role="tabpanel" aria-labelledby="case-heading">
+          <div id="case-surface" class="case-triptych">
+            <figure class="case-pane">
+              <figcaption>Original</figcaption>
+              <div class="case-surface">
+                <div class="case-paper">
+                  <img id="case-image" alt="Rainbow over the valley, original image" width="1536" height="1024" decoding="async" hidden>
+                  <span class="case-pen" aria-hidden="true" hidden></span>
+                  <noscript><img src="case-gallery/originals/dense_00364.webp" alt="Rainbow over the valley, original image" loading="lazy"></noscript>
+                </div>
+                <a id="case-original-file" class="case-enlarge" href="new_categories095/dense/dense_00364.jpg" target="_blank" rel="noopener" aria-label="Enlarge original image">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m0-5 6 6m5 10h5v-5m0 5-6-6"/></svg>
+                </a>
+              </div>
+            </figure>
+            <figure class="case-pane case-drawing-pane">
+              <figcaption>SVG rendering</figcaption>
+              <div class="case-surface">
+                <div class="case-paper">
+                  <iframe id="case-drawing" title="SVG stroke replay" tabindex="-1" sandbox="allow-same-origin"></iframe>
+                  <span class="case-pen" aria-hidden="true" hidden></span>
+                  <noscript><style>#case-drawing{display:none}</style><img src="new_categories095/dense/dense_00364.svg" alt="Rainbow over the valley, rendered in SVG" loading="lazy"></noscript>
+                </div>
+                <a id="case-svg-file" class="case-enlarge" href="new_categories095/dense/dense_00364.svg" target="_blank" rel="noopener" aria-label="Enlarge finished SVG">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m0-5 6 6m5 10h5v-5m0 5-6-6"/></svg>
+                </a>
+              </div>
+              <div class="case-toolbar" hidden>
+                <input type="range" id="case-seek" min="0" max="1000" step="1" value="0" aria-label="Drawing and source progress">
+                <button type="button" id="case-play" aria-label="Pause drawing and source playback">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="play-symbol" d="m5 3.5 7 4.5-7 4.5Z"/><path class="pause-symbol" d="M5.5 3.5v9m5-9v9"/></svg>
+                  <span>Pause</span>
+                </button>
+                <span id="case-time" class="case-time"></span>
+              </div>
+            </figure>
+            <figure class="case-pane case-source-pane">
+              <figcaption><span>SVG source</span><span id="case-line" class="case-line"></span></figcaption>
+              <pre id="case-code" tabindex="0" aria-label="SVG source at the current drawing position" aria-live="off"><code><span class="case-written"></span><span class="case-writing"></span></code></pre>
+            </figure>
+          </div>
+          <div class="case-filmstrip" role="region" aria-roledescription="carousel" aria-label="Case thumbnails" hidden>
+            <div id="case-strip" class="case-strip" role="group" aria-label="Lifestyle cases"></div>
+            <div class="case-film-nav">
+              <span id="case-position" role="status" aria-label="Selected case" aria-atomic="true"></span>
+              <button id="case-film-prev" class="case-film-arrow" type="button" aria-controls="case-strip" aria-label="Scroll thumbnails left" disabled>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12.5 4.5-5.5 5.5 5.5 5.5"/></svg>
+              </button>
+              <button id="case-film-next" class="case-film-arrow" type="button" aria-controls="case-strip" aria-label="Scroll thumbnails right" disabled>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <dialog id="case-zoom" class="case-zoom" aria-labelledby="case-zoom-title">
+          <div class="case-zoom-inner">
+            <div class="case-zoom-header">
+              <span id="case-zoom-title"></span>
+              <button type="button" aria-label="Close enlarged image"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+            </div>
+            <img alt="">
+          </div>
+        </dialog>
+        <div class="case-message" role="status" hidden>
+          <span></span> <button type="button">Retry</button>
+        </div>
+        <div class="case-archive-links">
+          <a id="case-video" target="_blank" rel="noopener" hidden>Case MP4 ↗</a>
+          <a href="accepted095_verified/rendered/index.html">320-case archive ↗</a>
+          <a href="new_categories095/rendered/index.html">100-case archive ↗</a>
+        </div>
+        <p id="case-counts" class="case-counts">87 distinct examples · 87 appearances across 8 collections.</p>
+      </section>
+    </section>
+
+    <section class="chapter" aria-labelledby="unlimited-svg">
+      <h2 id="unlimited-svg" class="sec">Unlimited SVG</h2>
+      <div class="model-copy">
+        <p>Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on <a href="https://github.com/deepseek-ai/DeepSeek-OCR">DeepSeek-OCR</a><sup><a href="#ref-1">[1]</a></sup>, Unlimited SVG breaks this bottleneck from both ends.</p>
+        <p>On the input side, DeepEncoder compresses an entire 2048 × 2048 image into just 1024 vision tokens while preserving fine details such as small text, thin strokes, and exact spatial coordinates—dramatically shrinking the visual prefix before decoding even begins.</p>
+        <p>On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens—<mark>making long-horizon, complex SVG conversion practical on a compact, locally deployable model</mark> rather than relying on heavy frontier APIs like GPT-6.2 Astra<sup><a href="#ref-2">[2]</a></sup>, Claude Fable 5.2<sup><a href="#ref-3">[3]</a></sup>, and Gemini 4 Argon<sup><a href="#ref-4">[4]</a></sup>.</p>
+      </div>
+      <dl class="stats">
+        <div class="stat"><dt>1024</dt><dd>vision tokens for a full 2048 × 2048 image</dd></div>
+        <div class="stat"><dt>~0.5B</dt><dd>activated parameters per decoded token</dd></div>
+        <div class="stat"><dt>10K+</dt><dd>SVG tokens generated at real-time speed</dd></div>
+      </dl>
+    </section>
+
+    <section class="chapter" aria-labelledby="future">
+      <h2 id="future" class="sec">Looking Ahead</h2>
+      <ul class="future-list" role="list">
+        <li>
+          <h3>A pretraining task for general VLMs.</h3>
+          <p>Captions only teach a model to summarize an image; SVG forces it to account for every element and verify its output by rendering. By scaling up SVG synthesis with Unlimited SVG, general VLMs can learn complete scene geometry—down to the exact orientation of fine lines or even where a single strand of hair sits—unlocking <mark>extreme fine-grained visual perception</mark> that text annotations can never provide.</p>
+        </li>
+        <li>
+          <h3>Unifying understanding and generation.</h3>
+          <p>Beyond serving as a stronger visual signal, SVG dissolves the boundary between seeing and creating. Traditional models split understanding and generation into separate objectives, but <mark>renderable code collapses them into one</mark>: recognizing every object and its spatial layout is the exact act of writing the code that renders it—making deep visual understanding and faithful generation two sides of the same coin.</p>
+        </li>
+        <li>
+          <h3>Toward embodied intelligence.</h3>
+          <p>Trained with SVG, VLMs gain ultra-fine-grained visual perception that bridges the gap between passive recognition and precise physical action. Because the model inherently grasps exact positions, occlusion order, and part-whole relations such as a handle on a drawer, it serves as <mark>a reliable perceptual backbone for physical manipulation</mark>. Furthermore, since it can also generate SVG, an agent can quickly sketch the scene in front of it before acting, turning its spatial understanding into a verifiable plan that boosts task trustworthiness. Looking further ahead, this paradigm is ready to scale into depth and video for dynamic environments.</p>
+        </li>
+      </ul>
+      <div class="closing-wrap">
+        <p class="closing" id="conclusion">We believe every image holds a complete, compact description waiting to be written out—<br class="closing-break">and for the 2D visual world, SVG is the language that can capture it all.</p>
+      </div>
+    </section>
+
+    <div class="appendix" id="appendix">
+      <section>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li id="ref-1">Haoran Wei, Yaofeng Sun, Yukun Li. <a href="https://arxiv.org/abs/2510.18234">DeepSeek-OCR: Contexts Optical Compression</a>. arXiv:2510.18234, 2025.</li>
+          <li id="ref-2">OpenAI. <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol">Introducing GPT-6.2 Astra and Sol</a>. November 2026.</li>
+          <li id="ref-3">Anthropic. <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Introducing Claude Fable 5.2 and Claude Mythos 5.2</a>. November 2026.</li>
+          <li id="ref-4">Google. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon">Introducing Gemini 4 Argon</a>. September 2026.</li>
+        </ol>
+      </section>
+
+      <section id="paper" aria-labelledby="citation" tabindex="-1">
+        <div class="citation-head">
+          <h2 id="citation">Paper &amp; citation</h2>
+          <button class="copy-btn" type="button" aria-controls="citation-code" aria-live="polite">Copy BibTeX</button>
+        </div>
+        <p>Technical report coming soon.</p>
+        <p>If you find Unlimited SVG useful in your research, please cite:</p>
+        <pre class="bibtex"><code id="citation-code">@misc{unlimitedsvg2026,
+  title  = {Unlimited SVG Works: Trace On -- Projection of Visual Worlds into SVG-Anything},
+  author = {Baidu ERNIE, Multimodal Team},
+  year   = {2026},
+  url    = {<span class="tbd">[URL]</span>}
+}</code></pre>
+      </section>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#top">Unlimited SVG Works</a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#top">Back to top</a>
+        <a href="#takeaways">Takeaways</a>
+        <a href="#why-svg">Why SVG</a>
+        <a href="#unlimited-svg">Unlimited SVG</a>
+        <a href="#future">Looking Ahead</a>
+        <a href="#references">References</a>
+        <a href="#citation">Citation</a>
+        <a href="/1128/demo/" target="_blank" rel="noopener">Full Playground ↗</a>
+      </nav>
+    </div>
+    <div class="footer-copy">© 2026 Baidu ERNIE, Multimodal Team · Unlimited SVG</div>
+  </div>
+</footer>
+<script>
+(() => {
+  const button = document.querySelector('.copy-btn');
+  const code = document.getElementById('citation-code');
+  let reset;
+
+  async function copyCitation() {
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        return true;
+      } catch { /* Use the selection when clipboard access is restricted. */ }
+    }
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(code);
+    selection.removeAllRanges();
+    selection.addRange(range);
+    try {
+      if (document.execCommand('copy')) {
+        selection.removeAllRanges();
+        return true;
+      }
+    } catch { /* Leave the citation selected for manual copying. */ }
+    return false;
+  }
+
+  button.addEventListener('click', async () => {
+    button.textContent = (await copyCitation()) ? 'Copied' : 'Text selected';
+    clearTimeout(reset);
+    reset = setTimeout(() => { button.textContent = 'Copy BibTeX'; }, 1800);
+  });
+})();
+
+(() => {
+  const header = document.querySelector('header.nav');
+  const hero = document.getElementById('top');
+  const bar = document.getElementById('progress');
+  const navLinks = [...document.querySelectorAll('.section-links a')];
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href')));
+  let heroEnd = 0, scrollLength = 0, scheduled = false;
+
+  function paint() {
+    scheduled = false;
+    const y = Math.max(0, window.scrollY);
+    header.classList.toggle('on-hero', y < heroEnd);
+    bar.style.transform = 'scaleX(' + (scrollLength > 0 ? Math.min(y / scrollLength, 1) : 0) + ')';
+    let active = -1;
+    sections.forEach((s, i) => {
+      if (s && s.getBoundingClientRect().top < window.innerHeight * .35) active = i;
+    });
+    navLinks.forEach((a, i) => a.classList.toggle('active', i === active));
+  }
+  function measure() {
+    heroEnd = hero.offsetTop + hero.offsetHeight - header.offsetHeight;
+    scrollLength = document.documentElement.scrollHeight - innerHeight;
+    paint();
+  }
+  window.addEventListener('scroll', () => {
+    if (!scheduled) { scheduled = true; requestAnimationFrame(paint); }
+  }, { passive: true });
+  window.addEventListener('resize', measure);
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(document.body);
+  measure();
+})();
+
+(() => {
+  const els = document.querySelectorAll('.tagline-band, .takeaways, article h2.sec, .why-copy, .model-copy, .stats, .future-list > li, .closing-wrap, .appendix > section');
+  els.forEach(el => el.classList.add('reveal'));
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(el => el.classList.add('in'));
+    return;
+  }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.01 });
+  els.forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="557" viewBox="0 0 800 557">
+  <defs>
+    <linearGradient id="pageShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#f4f6f9"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#28394b" flood-opacity=".09"/>
+    </filter>
+    <filter id="buttonShadow" x="-60%" y="-50%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#34455a" flood-opacity=".08"/>
+    </filter>
+    <g id="toolbarButton">
+      <rect width="35" height="35" rx="6" fill="#fff" stroke="#eff2f5" stroke-width=".7" filter="url(#buttonShadow)"/>
+    </g>
+    <g id="infoIcon">
+      <circle r="5.1" fill="#008cf0"/>
+      <circle cy="-2.4" r=".65" fill="#fff"/>
+      <path d="M-.7-.5H.6V2.6H1.2V3.2H-1.2V2.6H-.6V.1H-1.1V-.5Z" fill="#fff"/>
+    </g>
+  </defs>
+  <g id="background">
+    <rect width="800" height="557" fill="url(#pageShade)"/>
+    <rect x="7" y="7" width="786" height="543" rx="6" fill="#fff" stroke="#eef0f3" stroke-width=".6" filter="url(#cardShadow)"/>
+  </g>
+  <g id="pie-chart">
+    <path d="M382 264V76A188 188 0 0 1 552.11 183.95Z" fill="#2875df"/>
+    <path d="M382 264 552.11 183.95A188 188 0 0 1 382 452Z" fill="#10293d"/>
+    <path d="M382 264V452A188 188 0 0 1 207.20 333.21Z" fill="#babab9"/>
+    <path d="M382 264 207.20 333.21A188 188 0 0 1 217.25 173.43Z" fill="#aa090b"/>
+    <path d="M382 264 217.25 173.43A188 188 0 0 1 301.95 93.89Z" fill="#83bd1c"/>
+    <path d="M382 264 301.95 93.89A188 188 0 0 1 382 76Z" fill="#eab61d"/>
+  </g>
+  <g id="label-connectors" fill="none" stroke-width=".7">
+    <path d="M482.7 105.2Q490.8 90.6 498.8 88.1" stroke="#2875df"/>
+    <path d="M540.8 365Q553.5 374.1 562.6 375.6" stroke="#10293d"/>
+    <path d="M275.8 419.2Q268.2 433.2 260.3 436.2" stroke="#babab9"/>
+    <path d="M194.4 252.2Q181.9 251.2 169.3 250.9" stroke="#aa090b"/>
+    <path d="M253.5 126.7Q243.6 114.4 234.4 112.2" stroke="#83bd1c"/>
+    <path d="M340.7 80.6Q337.9 63.6 331.5 61" stroke="#eab61d"/>
+  </g>
+  <g id="chart-labels" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#505050">
+    <text x="525" y="96"><tspan fill="#2875df" font-weight="700">·</tspan><tspan dx="6" font-weight="700">18–24</tspan><tspan dx="4" font-size="12">18%</tspan></text>
+    <text x="590" y="383"><tspan fill="#10293d" font-weight="700">·</tspan><tspan dx="6" font-weight="700">25–34</tspan><tspan dx="4" font-size="12">32%</tspan></text>
+    <text x="159" y="444"><tspan fill="#babab9" font-weight="700">·</tspan><tspan dx="6" font-weight="700">35–44</tspan><tspan dx="4" font-size="12">19%</tspan></text>
+    <text x="69" y="259"><tspan fill="#aa090b" font-weight="700">·</tspan><tspan dx="6" font-weight="700">45–54</tspan><tspan dx="4" font-size="12">14%</tspan></text>
+    <text x="135" y="120"><tspan fill="#83bd1c" font-weight="700">·</tspan><tspan dx="6" font-weight="700">55–64</tspan><tspan dx="4" font-size="12">10%</tspan></text>
+    <text x="253" y="69"><tspan fill="#eab61d" font-weight="700">·</tspan><tspan dx="6" font-weight="700">65+</tspan><tspan dx="4" font-size="12">7%</tspan></text>
+  </g>
+  <g id="toolbar" fill="#bdc8d4">
+    <use href="#toolbarButton" x="745.5" y="20"/>
+    <path d="m763 30 2.06 4.12 4.56.67-3.31 3.2.8 4.54-4.11-2.15-4.08 2.15.77-4.54-3.3-3.2 4.55-.67Z"/>
+    <use href="#toolbarButton" x="745.5" y="62"/>
+    <path d="M756.8 82.5c0-.9 1.6-1.9 1.6-3.9 0-2.5 1-4.4 3.5-4.8v-.8a1.1 1.1 0 0 1 2.2 0v.8c2.5.4 3.5 2.3 3.5 4.8 0 2 1.6 3 1.6 3.9v1.2h-12.4ZM761.1 84.5h3.8c-.1 2.5-3.7 2.5-3.8 0Z"/>
+    <use href="#toolbarButton" x="745.5" y="104"/>
+    <path d="m761.8 115.3 2.4.1.3 1.6 1.2.7 1.5-.5 1.2 2.1-1.2 1 .1 1.5 1.1 1-.9 2.1-1.7-.2-1.1.8-.2 1.6h-2.4l-.4-1.6-1.2-.7-1.5.4-1.1-2.1 1.1-1 .1-1.4-1.2-1.1 1.1-2.1 1.6.4 1.1-.7Zm1.2 3.9a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4Z" fill-rule="evenodd"/>
+    <use href="#toolbarButton" x="745.5" y="146"/>
+    <path d="m759.1 163 7.1-3.8M759.1 163l7.1 3.8" fill="none" stroke="#bdc8d4" stroke-width="1.6"/>
+    <circle cx="759.1" cy="163" r="2.4"/>
+    <circle cx="766.2" cy="159.2" r="2.4"/>
+    <circle cx="766.2" cy="166.8" r="2.4"/>
+    <use href="#toolbarButton" x="745.5" y="188"/>
+    <path d="M756.5 199h5.5v5.3c0 3.5-1.9 5.6-4.5 5.9v-2.1c1.6-.5 2.3-1.5 2.3-3h-3.3Zm7.2 0h5.5v5.3c0 3.5-1.9 5.6-4.5 5.9v-2.1c1.6-.5 2.3-1.5 2.3-3h-3.3Z"/>
+    <use href="#toolbarButton" x="745.5" y="230"/>
+    <g fill="none" stroke="#bdc8d4" stroke-width="1">
+      <path d="M759.5 245.6v-3.8h5.4l1.7 1.8v2M764.9 241.8v1.9h1.7"/>
+      <path d="M759.3 250.1h-2.1v-4.3h11.5v4.3h-2.1"/>
+      <path d="M759.4 248.7h7.2v3.7h-7.2Z"/>
+    </g>
+    <circle cx="767.1" cy="247.2" r=".55" fill="#fff"/>
+  </g>
+  <g id="footer" font-family="Arial, Helvetica, sans-serif" font-size="12">
+    <text x="671" y="501" fill="#4a6b92">© Statista 2021</text>
+    <path d="M762.1 491.6v10.1" fill="none" stroke="#555" stroke-width="1"/>
+    <path d="M763.3 492.6c3.1-2.1 5 2.2 8.5-.2v6.1c-3.5 2.4-5.4-1.9-8.5.2Z" fill="#464646"/>
+    <use href="#infoIcon" x="32" y="520.7"/>
+    <text x="40" y="525" fill="#008cf0">Additional Information</text>
+    <text x="688.5" y="525" fill="#008cf0">Show source</text>
+    <use href="#infoIcon" x="768" y="520.7"/>
+  </g>
+</svg>

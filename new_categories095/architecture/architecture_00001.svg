@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1258" height="282" viewBox="0 0 1258 282">
+  <defs>
+    <marker id="flow-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 L2 4 Z" fill="#737373"/>
+    </marker>
+    <marker id="verdict-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4.5 L0 9 L2.5 4.5 Z" fill="#2054a4"/>
+    </marker>
+    <rect id="query-token" width="20" height="20" fill="#a7c2fb" stroke="#5f7fea" stroke-width="1"/>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0 H1258 V282 H0 Z" fill="#fff"/>
+  </g>
+
+  <g id="model-flow" fill="none" stroke="#858585" stroke-width="1.2" marker-end="url(#flow-arrow)">
+    <path d="M282 40 H316"/>
+    <path d="M485 40 H521"/>
+    <path d="M657 40 H694"/>
+    <path d="M787 40 H825"/>
+    <path d="M282 139 H319"/>
+    <path d="M482 139 H519"/>
+    <path d="M664 139 H700"/>
+    <path d="M793 139 H827"/>
+    <path d="M266 154 V241 H651"/>
+    <path d="M829 241 H871"/>
+  </g>
+
+  <g id="query-attention-routing" fill="none" stroke="#858585" stroke-width="1.1">
+    <path d="M844 155 V188"/>
+    <path d="M875 155 V188"/>
+    <path d="M905 155 V188"/>
+    <path d="M935 155 V188 H741 V205" marker-end="url(#flow-arrow)"/>
+  </g>
+
+  <g id="verdict-conditioning" fill="none" stroke="#4779ce" stroke-width="1.2" marker-end="url(#verdict-arrow)">
+    <path d="M889 40 H927"/>
+    <path d="M984.5 67 V204"/>
+    <path d="M1096 241 H1129"/>
+  </g>
+
+  <g id="verdict-input" font-family="Arial, Helvetica, sans-serif">
+    <text x="92" y="49" fill="#214f9e" font-size="22" font-weight="700" font-style="italic" data-ocr="Verdict">Verdict</text>
+    <text x="185" y="47" fill="#555" font-size="19" font-weight="700" font-style="italic" data-ocr="Image">Image</text>
+    <text x="260" y="47" fill="#555" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" data-ocr="x">x</text>
+  </g>
+
+  <g id="verdict-encoder">
+    <rect x="323" y="10" width="156" height="60" rx="10" fill="#666"/>
+    <text x="401" y="37" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-style="italic" data-ocr="X-Encoder DINOv3 ViT-L">
+      <tspan x="401" font-weight="700">X-Encoder</tspan>
+      <tspan x="401" dy="20" fill="#eee">DINOv3 ViT-L</tspan>
+    </text>
+  </g>
+
+  <g id="classifier">
+    <rect x="529" y="19" width="122" height="42" rx="7" fill="#666"/>
+    <text x="590" y="47" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" font-style="italic" data-ocr="Classifier">Classifier</text>
+  </g>
+
+  <g id="classification-head">
+    <rect x="701" y="14" width="80" height="51" rx="8" fill="#efefef"/>
+    <text x="741" y="37" text-anchor="middle" fill="#444" font-family="Arial, Helvetica, sans-serif" font-size="18" font-style="italic" data-ocr="CLS Head">
+      <tspan x="741">CLS</tspan>
+      <tspan x="741" dy="20">Head</tspan>
+    </text>
+  </g>
+
+  <g id="verdict-output" font-family="Arial, Helvetica, sans-serif">
+    <text x="835" y="47" fill="#555" font-size="17" data-ocr="Score">Score</text>
+    <text x="936" y="47" fill="#2050a0" font-size="18" font-style="italic" font-weight="700" data-ocr="Real/Fake">Real/Fake</text>
+    <text x="1030" y="132" text-anchor="middle" fill="#2457a8" font-size="18" font-style="italic" data-ocr="verdict in prompt">
+      <tspan x="1030">verdict in</tspan>
+      <tspan x="1030" dy="21">prompt</tspan>
+    </text>
+  </g>
+
+  <g id="explainability-input" font-family="Arial, Helvetica, sans-serif">
+    <text x="12" y="148" fill="#214f9e" font-size="22" font-weight="700" font-style="italic" data-ocr="Explainability">Explainability</text>
+    <text x="185" y="147" fill="#555" font-size="19" font-weight="700" font-style="italic" data-ocr="Image">Image</text>
+    <text x="260" y="147" fill="#555" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" data-ocr="x">x</text>
+    <text x="273" y="233" fill="#858585" font-size="13" font-style="italic" data-ocr="visual tokens from Qwen">visual tokens from Qwen</text>
+  </g>
+
+  <g id="explainability-encoder">
+    <rect x="326" y="109" width="151" height="61" rx="10" fill="#666"/>
+    <text x="401.5" y="137" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-style="italic" data-ocr="X-Encoder DINOv3 ViT-L">
+      <tspan x="401.5" font-weight="700">X-Encoder</tspan>
+      <tspan x="401.5" dy="20" fill="#eee">DINOv3 ViT-L</tspan>
+    </text>
+  </g>
+
+  <g id="fine-tuned-predictor">
+    <rect x="525" y="118" width="133" height="42" rx="7" fill="#666"/>
+    <text x="591.5" y="144" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" font-style="italic" data-ocr="PredictorFT">Predictor<tspan baseline-shift="sub" font-size="14">FT</tspan></text>
+  </g>
+
+  <g id="query-module">
+    <rect x="707" y="113" width="80" height="51" rx="8" fill="#efefef"/>
+    <text x="747" y="137" text-anchor="middle" fill="#444" font-family="Arial, Helvetica, sans-serif" font-size="18" font-style="italic" data-ocr="Query module">
+      <tspan x="747">Query</tspan>
+      <tspan x="747" dy="20">module</tspan>
+    </text>
+  </g>
+
+  <g id="query-tokens">
+    <use href="#query-token" x="834" y="129"/>
+    <use href="#query-token" x="865" y="129"/>
+    <use href="#query-token" x="895" y="129"/>
+    <use href="#query-token" x="925" y="129"/>
+    <g fill="#555" font-family="Georgia, 'Times New Roman', serif" font-size="20" text-anchor="middle">
+      <text x="844" y="121" data-ocr="q1">q<tspan baseline-shift="sub" font-size="13">1</tspan></text>
+      <text x="875" y="121" data-ocr="q2">q<tspan baseline-shift="sub" font-size="13">2</tspan></text>
+      <text x="905" y="121" data-ocr="q3">q<tspan baseline-shift="sub" font-size="13">3</tspan></text>
+      <text x="935" y="121" data-ocr="q4">q<tspan baseline-shift="sub" font-size="13">4</tspan></text>
+    </g>
+  </g>
+
+  <g id="residual-cross-attention">
+    <rect x="658" y="211" width="165" height="60" rx="10" fill="#efefef"/>
+    <text x="740.5" y="238" text-anchor="middle" fill="#444" font-family="Arial, Helvetica, sans-serif" font-size="18" font-style="italic" data-ocr="Residual X-attention module">
+      <tspan x="740.5">Residual X-</tspan>
+      <tspan x="740.5" dy="20">attention module</tspan>
+    </text>
+  </g>
+
+  <g id="explanation-decoder">
+    <rect x="878" y="211" width="213" height="60" rx="10" fill="#666"/>
+    <text x="984.5" y="238" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-style="italic" data-ocr="Y-Decoder Qwen2.5-VL-3B-Instruct">
+      <tspan x="984.5" font-weight="700">Y-Decoder</tspan>
+      <tspan x="984.5" dy="20" fill="#eee">Qwen2.5-VL-3B-Instruct</tspan>
+    </text>
+  </g>
+
+  <g id="explanation-output">
+    <text x="1138" y="248" fill="#2050a0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-style="italic" font-weight="700" data-ocr="explanation">explanation</text>
+  </g>
+</svg>

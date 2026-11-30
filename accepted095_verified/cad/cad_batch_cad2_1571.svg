@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1415" viewBox="0 0 2000 1415">
+  <defs>
+    <pattern id="section-hatch" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M-15 15L15-15M0 30L30 0M15 45L45 15" fill="none" stroke="#17171b" stroke-width="1.15"/>
+    </pattern>
+    <path id="arrow" d="M0 0L-14-3.5L-14 3.5Z" fill="#ff0000"/>
+    <linearGradient id="cylinder-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6267"/>
+      <stop offset=".18" stop-color="#ff7478"/>
+      <stop offset=".24" stop-color="#e95054"/>
+      <stop offset=".25" stop-color="#bb3436"/>
+      <stop offset=".52" stop-color="#b93234"/>
+      <stop offset=".53" stop-color="#dd4549"/>
+      <stop offset=".60" stop-color="#fb686e"/>
+      <stop offset=".67" stop-color="#ff7e83"/>
+      <stop offset=".92" stop-color="#ff7b80"/>
+      <stop offset="1" stop-color="#d64348"/>
+    </linearGradient>
+    <clipPath id="section-clip">
+      <rect x="430.5" y="262" width="298.5" height="303" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g id="sheet-border-and-frame" fill="none">
+    <rect x=".5" y=".5" width="1999" height="1414" stroke="#ff0000" stroke-width="1"/>
+    <rect x="33.5" y="33.5" width="1933" height="1347" stroke="#202027" stroke-width="2.7"/>
+  </g>
+
+  <g id="section-view" fill="none" stroke="#000000">
+    <g clip-path="url(#section-clip)" stroke="none">
+      <rect x="430.5" y="262" width="298.5" height="71" fill="url(#section-hatch)"/>
+      <rect x="430.5" y="494" width="298.5" height="71" fill="url(#section-hatch)"/>
+    </g>
+    <path d="M440.5 262H719Q729 262 729 272V333H430.5V272Q430.5 262 440.5 262ZM430.5 494H729V555Q729 565 719 565H440.5Q430.5 565 430.5 555ZM430.5 333Q479.5 413.5 430.5 494M729 333Q680 413.5 729 494" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M417.5 413.5H743" stroke="#ff0000" stroke-width="1.1" stroke-dasharray="85 9 8 9"/>
+  </g>
+
+  <g id="front-view" fill="none" stroke="#000000">
+    <rect x="1121.5" y="262" width="298" height="303" rx="10" stroke-width="3.2"/>
+    <path d="M1121.5 272H1419.5M1121.5 555H1419.5" stroke-width="3.2"/>
+    <circle cx="1270.5" cy="413.5" r="81" stroke-width="3.2"/>
+    <path d="M1073 413.5H1455M1270.5 307V520" stroke="#ff0000" stroke-width="1.1" stroke-dasharray="51 25 15 25"/>
+  </g>
+
+  <g id="side-view" fill="none" stroke="#000000">
+    <circle cx="580" cy="1024.5" r="149.5" stroke-width="3.2"/>
+    <circle cx="580" cy="1024.5" r="139" stroke-width="3.2"/>
+    <path d="M405.5 1024.5H754.5M580 850V1199" stroke="#28282e" stroke-width="1.3" stroke-dasharray="124 8 8 8 50 25"/>
+  </g>
+
+  <g id="isometric-view" stroke="#000000" stroke-linejoin="round">
+    <path d="M1659.5 1073V917C1659.5 884.5 1704.5 858.5 1759 858.5C1814 858.5 1859 884.5 1859 917V1073C1859 1105 1814 1131 1759 1131C1704 1131 1659.5 1105 1659.5 1073Z" fill="url(#cylinder-shading)" stroke-width="5"/>
+    <path d="M1660 918C1660 885 1704 861 1759 861C1814 861 1858 885 1858 918" fill="none" stroke-width="2"/>
+    <path d="M1778.5 939C1778.5 921 1795 905.5 1812 906C1837 906.5 1854 933 1855.5 966L1855 995C1854.5 1006 1849 1009 1837 1002C1813 988 1778.5 965 1778.5 939Z" fill="#870000" stroke-width="4"/>
+    <path d="M1816 986L1853 963L1854 994Q1854 1008 1843 1004Z" fill="#ff737b" stroke="none"/>
+    <path d="M1778.5 939C1778.5 921 1795 905.5 1812 906C1837 906.5 1854 933 1855.5 966L1855 995C1854.5 1006 1849 1009 1837 1002C1813 988 1778.5 965 1778.5 939Z" fill="none" stroke-width="3.8"/>
+    <ellipse cx="1759" cy="1073" rx="99.5" ry="59" fill="#b80000" stroke-width="4.3"/>
+    <ellipse cx="1759" cy="1077.5" rx="93" ry="53.5" fill="#870000" stroke-width="4"/>
+    <path d="M1659.5 917V1073M1859 917V1073" fill="none" stroke-width="4"/>
+  </g>
+
+  <g id="dimensions" stroke="#ff0000" stroke-width="1.1" fill="none">
+    <path d="M424.5 333H356.5M424.5 494H356.5M363.5 305.5V521.5"/>
+    <use href="#arrow" transform="translate(363.5 333) rotate(90)" stroke="none"/>
+    <use href="#arrow" transform="translate(363.5 494) rotate(-90)" stroke="none"/>
+    <path d="M430.5 559V680M729 559V680M403.5 672.5H756"/>
+    <use href="#arrow" transform="translate(430.5 672.5)" stroke="none"/>
+    <use href="#arrow" transform="translate(729 672.5) rotate(180)" stroke="none"/>
+    <path d="M1417 262H1615M1417 565H1615M1608 262V565"/>
+    <use href="#arrow" transform="translate(1608 262) rotate(-90)" stroke="none"/>
+    <use href="#arrow" transform="translate(1608 565) rotate(90)" stroke="none"/>
+    <path d="M509 1186L647 874"/>
+    <use href="#arrow" transform="translate(521.2 1158.3) rotate(-66.14)" stroke="none"/>
+    <use href="#arrow" transform="translate(638.9 892.3) rotate(113.86)" stroke="none"/>
+    <g fill="#ff0000" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="29">
+      <text x="360" y="477" transform="rotate(-90 360 477)">M16×1.5</text>
+      <text x="436.5" y="669">&lt;MOD-DIAM&gt;29.5</text>
+      <text x="1603.5" y="442" transform="rotate(-90 1603.5 442)">30</text>
+      <text x="659.5" y="886">&lt;MOD-DIAM&gt;29.5</text>
+    </g>
+  </g>
+
+  <g id="annotations" fill="#ff0000" stroke="#ff0000" stroke-width="1">
+    <path d="M1860 132L1880 165.5L1920 98M1860 132H1900" fill="none"/>
+    <text x="1861" y="115" stroke="none" font-family="SimSun, 'Noto Serif CJK SC', serif" font-size="27">3.2</text>
+  </g>
+
+  <g id="title-block-and-notes">
+    <g id="technical-notes" fill="#ff0000" font-family="SimSun, 'Noto Serif CJK SC', serif" font-size="23">
+      <text x="1086" y="1220" textLength="75" lengthAdjust="spacingAndGlyphs">技术要求</text>
+      <text x="1086" y="1250" textLength="139" lengthAdjust="spacingAndGlyphs">1、未注圆角R0.5</text>
+      <text x="1086" y="1281" textLength="139" lengthAdjust="spacingAndGlyphs">2、未注倒角C0.5</text>
+      <text x="1086" y="1312" textLength="83" lengthAdjust="spacingAndGlyphs">3、去毛刺</text>
+      <text x="1086" y="1342" textLength="65" lengthAdjust="spacingAndGlyphs">4、发黑</text>
+    </g>
+    <g id="title-block-lines" fill="none">
+      <path d="M1315.5 1380.5V1227.5H1966.5M1315.5 1286.5H1966.5M1702 1227.5V1380.5" stroke="#202027" stroke-width="2.4"/>
+      <path d="M1378.5 1286.5V1380.5M1463.5 1286.5V1380.5M1531 1286.5V1380.5M1594 1286.5V1380.5M1315.5 1317.5H1702M1315.5 1349H1702M1702 1333.5H1966.5" stroke="#ff0000" stroke-width="1"/>
+    </g>
+    <g id="title-block-text" font-family="SimSun, 'Noto Serif CJK SC', serif" text-anchor="middle">
+      <text x="1509" y="1269" font-size="32" fill="#ff0000" letter-spacing="3">刮刀调节柱</text>
+      <text x="1834" y="1269" font-size="25" fill="#000000" textLength="260" lengthAdjust="spacingAndGlyphs">温州联方机械有限公司</text>
+      <g fill="#000000" font-size="20">
+        <text x="1348" y="1311">批准</text>
+        <text x="1348" y="1342">设计</text>
+        <text x="1348" y="1374">审核</text>
+        <text x="1563" y="1311">比例</text>
+        <text x="1563" y="1342">材料</text>
+        <text x="1563" y="1374">数量</text>
+      </g>
+      <text x="1421" y="1342" font-size="23" fill="#202027" textLength="52" lengthAdjust="spacingAndGlyphs">张公福</text>
+      <text x="1497" y="1343" font-size="18" fill="#202027" textLength="67" lengthAdjust="spacingAndGlyphs">2026/11/23</text>
+      <text x="1645" y="1312" font-size="22" fill="#202027" textLength="36" lengthAdjust="spacingAndGlyphs">1.5:1</text>
+      <text x="1644" y="1342" font-size="20" fill="#202027" textLength="17" lengthAdjust="spacingAndGlyphs">A3</text>
+      <text x="1832" y="1319" font-size="23" fill="#ff0000">1300网纹涂布机</text>
+      <text x="1832" y="1366" font-size="23" fill="#ff0000">网纹涂布头-40</text>
+    </g>
+  </g>
+</svg>

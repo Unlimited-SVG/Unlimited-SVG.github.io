@@ -1,0 +1,504 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1415" viewBox="0 0 2000 1415">
+  <defs>
+    <marker id="dim-arrow" markerWidth="18" markerHeight="6" refX="0" refY="3" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 3L17 0.8L17 5.2Z" fill="white" stroke="#111" stroke-width="0.7"/>
+    </marker>
+    <g id="screw" stroke="#111" fill="none">
+      <circle r="6.2" stroke-width="1"/>
+      <circle r="4.2" stroke-width="0.7"/>
+      <path d="M-2.8 0H2.8M0-2.8V2.8" stroke-width="0.7"/>
+      <circle r="1.2" stroke-width="0.6"/>
+    </g>
+    <g id="small-screw" fill="none" stroke="#111" stroke-width="0.7">
+      <circle r="3"/>
+      <circle r="1.7"/>
+      <path d="M-2 0H2M0-2V2"/>
+    </g>
+    <g id="hole" fill="none" stroke="#111" stroke-width="0.7">
+      <circle r="1.7"/>
+      <path d="M-2.5 0H2.5M0-2.5V2.5"/>
+    </g>
+    <g id="tab" stroke="#111" fill="none" stroke-width="0.8">
+      <path d="M-3.5 0V5H3.5V0M-1.5 0V4H1.5V0"/>
+    </g>
+    <g id="hidden-fastener" fill="none" stroke="#111" stroke-width="0.75" stroke-dasharray="3 2">
+      <path d="M-3-1V10H3V-1M-5 0H5M-4 5H4"/>
+    </g>
+    <g id="iso-hole" fill="#021d14" stroke="#000" stroke-width="0.65">
+      <ellipse rx="3.2" ry="1.55"/>
+    </g>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V7" stroke="#111" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+
+  <g id="sheet-border-and-frame" fill="none" stroke="#111" stroke-width="1.1">
+    <rect x="51" y="71" width="1905" height="1319"/>
+    <path d="M43 49.5H19.5V73.5M1953 49.5H1976.5V73.5M19.5 1376V1400H43M1953 1400H1976.5V1376"/>
+    <path d="M255.5 71V59M504 71V59M731.5 71V59M969 71V59M1200.5 71V59M1489.5 71V59M1723.5 71V59"/>
+    <path d="M1956 282.5H1968.5M1956 517.5H1968.5M1956 741.5H1968.5M1956 953.5H1968.5M1956 1162.5H1968.5"/>
+    <rect x="51" y="71" width="394.5" height="50.5"/>
+    <rect x="1070" y="71" width="886" height="80"/>
+    <path d="M1070 94.5H1956M1070 122.5H1956M1142 71V151M1185 71V151M1551 71V151M1632 71V151M1713 71V151M1794 71V151M1875 71V151"/>
+    <g fill="#111" stroke="none" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+      <text x="154" y="69">8</text>
+      <text x="382" y="67">7</text>
+      <text x="623" y="68">6</text>
+      <text x="847" y="67">5</text>
+      <text x="1083" y="69">4</text>
+      <text x="1360" y="67">3</text>
+      <text x="1605" y="67">2</text>
+      <text x="1848" y="67">1</text>
+      <text x="1967" y="178" font-size="9">F</text>
+      <text x="1968" y="405" font-size="9">E</text>
+      <text x="1968" y="629" font-size="9">D</text>
+      <text x="1968" y="849" font-size="9">C</text>
+      <text x="1968" y="1064" font-size="9">B</text>
+    </g>
+    <g fill="#aeb0b0" stroke="none" font-family="Arial Narrow, sans-serif" font-weight="200" font-size="10" letter-spacing="1">
+      <text x="77" y="87" textLength="362" lengthAdjust="spacingAndGlyphs">THE INFORMATION CONTAINED IN THIS DRAWING IS THE SOLE PROPERTY OF</text>
+      <text x="77" y="102" textLength="351" lengthAdjust="spacingAndGlyphs">TAKELER CORPORATION ANY REPRODUCTION IN PART OR AS A WHOLE WITHOUT</text>
+      <text x="77" y="117" textLength="331" lengthAdjust="spacingAndGlyphs">THE WRITTEN PERMISSION OF TAKELER CORPORATION IS PROHIBITED.</text>
+    </g>
+    <g fill="#b1b1b1" stroke="none" font-family="Arial Narrow, sans-serif" font-size="13" font-weight="200" text-anchor="middle" letter-spacing="1">
+      <text x="1106" y="91" textLength="49" lengthAdjust="spacingAndGlyphs">ECO No.</text>
+      <text x="1164" y="92" textLength="22" lengthAdjust="spacingAndGlyphs">SYM</text>
+      <text x="1385" y="92" textLength="73" lengthAdjust="spacingAndGlyphs">DESCRIPTION</text>
+      <text x="1593" y="92" textLength="29" lengthAdjust="spacingAndGlyphs">APP.</text>
+      <text x="1673" y="91" textLength="56" lengthAdjust="spacingAndGlyphs">CHECKED</text>
+      <text x="1754" y="91" textLength="54" lengthAdjust="spacingAndGlyphs">DESIGNED</text>
+      <text x="1835" y="91" textLength="29" lengthAdjust="spacingAndGlyphs">DRAW</text>
+      <text x="1916" y="91" textLength="28" lengthAdjust="spacingAndGlyphs">DATE</text>
+    </g>
+  </g>
+
+  <g id="top-view" stroke="#111" fill="none">
+    <g id="top-outlines" stroke-width="1.25">
+      <rect x="737.5" y="127.3" width="286" height="433.5"/>
+      <path d="M756.5 127.3V227.5M1004.5 127.3V227.5M737.5 227.5H1023.5M756.5 146.4H1004.5"/>
+      <rect x="762" y="252.2" width="237" height="285.2"/>
+      <rect x="767" y="256.6" width="227.5" height="276"/>
+      <path d="M767 404.5H994.5M767 423.5H994.5"/>
+      <path d="M994.5 389.8H1000V397.5H994.5M994.5 503H1000V531"/>
+    </g>
+    <g id="top-hidden-lines" stroke="#444" stroke-width="0.8" stroke-dasharray="5 4">
+      <path d="M738 228H1023M738 247H1023M738 541H1023M738 560H1023"/>
+      <path d="M742 228V559M758 228V560M1003 228V560M1019 228V560"/>
+      <rect x="758" y="250" width="245" height="290"/>
+      <path d="M772 551H990V560H772ZM1013 255V442H1023M1012 443H1023V452H1013M746 551H760"/>
+      <path d="M755 280V308M755 481V515M1000 245V261M1000 530V548"/>
+    </g>
+    <g id="top-holes">
+      <use href="#screw" x="766.5" y="155.5"/>
+      <use href="#screw" x="995" y="155.5"/>
+      <use href="#screw" x="766.5" y="532"/>
+      <use href="#screw" x="995" y="532"/>
+      <use href="#hole" x="747.5" y="146.5"/>
+      <use href="#hole" x="781" y="137"/>
+      <use href="#hole" x="980.5" y="137"/>
+      <use href="#hole" x="1014" y="146.5"/>
+      <use href="#hole" x="747.5" y="208"/>
+      <use href="#hole" x="1014" y="208"/>
+      <use href="#hole" x="749.5" y="238.8"/>
+      <use href="#hole" x="876.5" y="238.8"/>
+      <use href="#hole" x="1003.5" y="238.8"/>
+      <use href="#hole" x="749.5" y="393.5"/>
+      <use href="#hole" x="749.5" y="548.5"/>
+      <use href="#hole" x="876.5" y="548.5"/>
+      <use href="#hole" x="1003.5" y="548.5"/>
+      <use href="#small-screw" x="795.8" y="278.2"/>
+      <use href="#small-screw" x="867.3" y="278.2"/>
+      <use href="#small-screw" x="965" y="302.1"/>
+      <use href="#small-screw" x="965" y="378.2"/>
+      <use href="#small-screw" x="795.8" y="402"/>
+      <use href="#small-screw" x="867.3" y="402"/>
+      <use href="#hole" x="898.5" y="414"/>
+      <use href="#small-screw" x="755.5" y="285"/>
+      <use href="#small-screw" x="755.5" y="299"/>
+      <use href="#small-screw" x="755.5" y="489"/>
+      <use href="#small-screw" x="755.5" y="504"/>
+    </g>
+    <g id="top-centerlines" stroke="#777" stroke-width="0.65">
+      <path d="M880.7 394V342M880.7 394H906.5"/>
+      <path d="M879.5 345L880.7 342L882 345M903.5 392.8L906.5 394L903.5 395.2"/>
+      <circle cx="880.7" cy="394" r="1.6"/>
+    </g>
+  </g>
+
+  <g id="left-side-view" fill="none" stroke="#111">
+    <g id="left-side-outlines" stroke-width="1.25">
+      <path d="M323 621H656.5V1120.5H223V829H323Z"/>
+      <path d="M223 848H323M242 829V1120.5M242 1100H323M323 621V1120.5"/>
+      <rect x="371.2" y="801.7" width="237" height="295.8" rx="4.2"/>
+      <rect x="377.5" y="808.5" width="224" height="281.5"/>
+      <path d="M371.2 1097.5H608.2"/>
+    </g>
+    <g id="left-side-hidden-lines" stroke="#444" stroke-width="0.85" stroke-dasharray="5 4">
+      <path d="M324 621H655V1100H324ZM347 629H633V621M347 629V647H353V1015H347"/>
+      <rect x="346.5" y="643" width="192" height="431"/>
+      <rect x="353.5" y="651" width="177" height="415"/>
+      <path d="M335 775H644M324 794H656M324 1100H656M344 794V1120M637 775V1120M656 775H637"/>
+      <rect x="366" y="798" width="249" height="302"/>
+      <path d="M359 1100V801H347M625 1100V801H615M646 802V1073H655M651 819V1054"/>
+      <path d="M242 1119V1114H257V1120M617 1120V1114H636V1120M223 1100H323"/>
+      <path d="M538 646V1073M345 661H354M345 1054H354M350 1082V1119"/>
+    </g>
+    <g id="left-side-fasteners">
+      <use href="#hidden-fastener" x="232" y="829"/>
+      <use href="#hidden-fastener" x="242" y="829"/>
+      <use href="#hidden-fastener" x="304" y="829"/>
+      <use href="#hidden-fastener" x="335" y="775"/>
+      <use href="#hidden-fastener" x="490" y="775"/>
+      <use href="#hidden-fastener" x="510" y="775"/>
+      <use href="#hidden-fastener" x="645" y="775"/>
+      <use href="#hidden-fastener" x="383" y="621"/>
+      <use href="#hidden-fastener" x="398" y="621"/>
+      <use href="#hidden-fastener" x="490" y="625"/>
+      <use href="#hidden-fastener" x="585" y="621"/>
+      <use href="#hidden-fastener" x="600" y="621"/>
+      <use href="#hidden-fastener" x="604" y="638"/>
+      <use href="#small-screw" x="543.5" y="669.5"/>
+      <use href="#small-screw" x="543.5" y="683"/>
+      <use href="#small-screw" x="543.5" y="851.5"/>
+      <use href="#small-screw" x="543.5" y="866"/>
+      <use href="#small-screw" x="543.5" y="1034"/>
+      <use href="#small-screw" x="543.5" y="1048"/>
+      <use href="#hole" x="418.7" y="805.4"/>
+      <use href="#hole" x="561.5" y="805.4"/>
+      <use href="#hole" x="374.3" y="854"/>
+      <use href="#hole" x="605.5" y="854"/>
+      <use href="#hole" x="374.3" y="1044.5"/>
+      <use href="#hole" x="605.5" y="1044.5"/>
+      <use href="#hole" x="418.7" y="1093.5"/>
+      <use href="#hole" x="561.5" y="1093.5"/>
+      <use href="#tab" x="374" y="1120.5"/>
+      <use href="#tab" x="398" y="1120.5"/>
+      <use href="#tab" x="474" y="1120.5"/>
+      <use href="#tab" x="498" y="1120.5"/>
+    </g>
+  </g>
+
+  <g id="front-view" fill="none" stroke="#111">
+    <g id="front-outlines" stroke-width="1.25">
+      <rect x="737.5" y="621" width="286" height="499.5"/>
+      <rect x="772" y="804.5" width="217.8" height="281.5"/>
+      <rect x="779" y="812" width="203" height="266"/>
+      <path d="M773 1076H813Q829 1076 831 1086"/>
+    </g>
+    <g id="front-hidden-lines" stroke="#444" stroke-width="0.85" stroke-dasharray="5 4">
+      <path d="M738 621H1023M757 629H1000V640M738 775H1023M738 794H1023M738 829H1023M738 848H1023M738 1100H1023"/>
+      <path d="M741 621V1120M757 621V1120M1004 621V1120M1019 621V1120"/>
+      <path d="M738 761H757Q762 761 762 756V645Q762 639 768 639H994Q1000 639 1000 645V756Q1000 761 1006 761H1023"/>
+      <path d="M757 804H994V1087H757ZM765 796H998M766 797V1094M999 797V1094"/>
+      <path d="M757 1090H821Q832 1091 829 1101Q827 1108 818 1108H758"/>
+      <path d="M764 1113H776V1120M988 1113H1003V1120M1012 1025H1023M1011 1014V1076H1023M995 1014H1005V1028H995Z"/>
+    </g>
+    <g id="front-fasteners">
+      <use href="#hidden-fastener" x="756" y="618"/>
+      <use href="#hidden-fastener" x="1004" y="618"/>
+      <use href="#hidden-fastener" x="750" y="775"/>
+      <use href="#hidden-fastener" x="877" y="775"/>
+      <use href="#hidden-fastener" x="899" y="775"/>
+      <use href="#hidden-fastener" x="1006" y="775"/>
+      <use href="#hidden-fastener" x="750" y="829"/>
+      <use href="#hidden-fastener" x="780" y="829"/>
+      <use href="#hidden-fastener" x="980" y="829"/>
+      <use href="#hidden-fastener" x="1006" y="829"/>
+      <use href="#hidden-fastener" x="1014" y="659"/>
+      <use href="#hidden-fastener" x="1014" y="768"/>
+      <use href="#small-screw" x="766.5" y="1043"/>
+      <use href="#small-screw" x="766.5" y="1058"/>
+      <use href="#small-screw" x="1014" y="835"/>
+      <use href="#small-screw" x="1014" y="850"/>
+      <use href="#small-screw" x="1014" y="1043"/>
+      <use href="#small-screw" x="1014" y="1058"/>
+      <use href="#tab" x="796" y="1120.5"/>
+      <use href="#tab" x="867.5" y="1120.5"/>
+      <use href="#tab" x="965" y="1120.5"/>
+    </g>
+  </g>
+
+  <g id="right-side-view" fill="none" stroke="#111">
+    <g id="right-side-outlines" stroke-width="1.25">
+      <path d="M1119 621H1452V829H1552V1120.5H1119Z"/>
+      <path d="M1452 621V1120.5M1452 848H1552M1533 829V1120.5M1452 1100H1533"/>
+      <rect x="1237" y="643.5" width="192.5" height="430"/>
+      <rect x="1245" y="651" width="177" height="415"/>
+      <path d="M1422 659H1429V667H1422M1422 1016H1429M1422 1025H1429M1422 1051H1429V1059H1422"/>
+      <path d="M1237 775H1429M1237 794H1429"/>
+    </g>
+    <g id="right-side-hidden-lines" stroke="#444" stroke-width="0.85" stroke-dasharray="5 4">
+      <path d="M1120 621H1451V1100H1120ZM1142 629H1429V621"/>
+      <path d="M1120 775H1452M1120 794H1452M1120 1100H1552M1142 794V1120M1433 794V1120"/>
+      <rect x="1168" y="801" width="236" height="296" rx="4"/>
+      <rect x="1174" y="808" width="224" height="282"/>
+      <rect x="1162" y="797" width="249" height="303"/>
+      <path d="M1156 802V1100M1417 802V1100M1128 802V1073H1120M1128 819H1121V1055M1429 643V1073"/>
+      <path d="M1137 1119V1114H1154V1120M1424 1114H1439V1120M1518 1119V1114H1533"/>
+    </g>
+    <g id="right-side-fasteners">
+      <use href="#hidden-fastener" x="1171" y="638"/>
+      <use href="#hidden-fastener" x="1178" y="621"/>
+      <use href="#hidden-fastener" x="1192" y="621"/>
+      <use href="#hidden-fastener" x="1286" y="625"/>
+      <use href="#hidden-fastener" x="1380" y="621"/>
+      <use href="#hidden-fastener" x="1395" y="621"/>
+      <use href="#hidden-fastener" x="1133" y="775"/>
+      <use href="#hidden-fastener" x="1266" y="775"/>
+      <use href="#hidden-fastener" x="1286" y="775"/>
+      <use href="#hidden-fastener" x="1440" y="775"/>
+      <use href="#hidden-fastener" x="1471" y="829"/>
+      <use href="#hidden-fastener" x="1533" y="829"/>
+      <use href="#hidden-fastener" x="1543" y="829"/>
+      <use href="#small-screw" x="1231.5" y="669.5"/>
+      <use href="#small-screw" x="1231.5" y="683"/>
+      <use href="#small-screw" x="1231.5" y="851.5"/>
+      <use href="#small-screw" x="1231.5" y="866"/>
+      <use href="#small-screw" x="1231.5" y="1034"/>
+      <use href="#small-screw" x="1231.5" y="1048"/>
+      <use href="#hole" x="1358" y="805.5"/>
+      <use href="#hole" x="1171" y="854"/>
+      <use href="#hole" x="1402" y="854"/>
+      <use href="#hole" x="1171" y="1044.5"/>
+      <use href="#hole" x="1402" y="1044.5"/>
+      <use href="#hole" x="1358" y="1093.5"/>
+      <use href="#tab" x="1278" y="1120.5"/>
+      <use href="#tab" x="1301.5" y="1120.5"/>
+      <use href="#tab" x="1378" y="1120.5"/>
+      <use href="#tab" x="1401" y="1120.5"/>
+    </g>
+  </g>
+
+  <g id="isometric-view" stroke="#020c08" stroke-linejoin="round">
+    <g id="isometric-rear-structure" stroke-width="2.5">
+      <path d="M1434 379L1635 262L1701 300L1503 418Z" fill="#00663e"/>
+      <path d="M1434 379L1503 418V658L1434 619Z M1447 401V605L1490 629V426Z" fill="#0d432e" fill-rule="evenodd"/>
+      <path d="M1447 605L1638 495L1706 533L1503 650Z" fill="#00613b"/>
+      <path d="M1460 410V584L1635 483V278L1645 284V490L1447 605V401Z" fill="#073322"/>
+      <path d="M1460 584L1635 483L1645 490L1447 605Z" fill="#075333"/>
+      <path d="M1635 278L1704 317V534L1635 495Z M1645 298L1645 484L1692 511V326Z" fill="#07422b" fill-rule="evenodd"/>
+      <path d="M1690 161L1707 152L1707 245L1690 256Z" fill="#06402a"/>
+      <path d="M1707 152L1723 162V315L1707 326Z M1713 176V307L1717 304V180Z" fill="#073524" fill-rule="evenodd"/>
+      <path d="M1717 171L1858 252V594L1717 513Z" fill="#092d20"/>
+      <path d="M1723 188L1846 259V575L1723 504Z" fill="#fff" stroke-width="1.9"/>
+      <path d="M1846 254L1858 247V587L1846 594Z" fill="#075333"/>
+      <path d="M1858 258L1918 293V653L1858 618Z" fill="#0b422d"/>
+      <path d="M1868 281L1904 302V639L1868 618Z" fill="#073122"/>
+      <path d="M1505 619L1703 505L1917 644L1738 770Z" fill="#00603b"/>
+      <path d="M1515 625L1705 516L1908 645L1738 748Z" fill="#065435" stroke-width="1.6"/>
+      <path d="M1505 638L1705 523L1712 540L1520 652Z" fill="#063927"/>
+      <path d="M1717 523L1912 636V653L1717 540Z" fill="#075334"/>
+      <path d="M1755 549L1850 605L1850 589L1755 535Z" fill="#0a4730"/>
+      <path d="M1850 589L1860 583V595L1850 605Z" fill="#023722"/>
+      <path d="M1544 606L1567 591Q1575 585 1569 601L1544 619Z" fill="#00653d" stroke-width="2"/>
+    </g>
+    <g id="isometric-shell" stroke-width="2.6">
+      <path d="M1504 249L1739 385V793L1504 657Z M1539 416V656L1706 752V513Z" fill="#0d432d" fill-rule="evenodd"/>
+      <path d="M1739 385L1942 269V677L1739 793Z M1763 521V751L1917 663V433Z" fill="#072c20" fill-rule="evenodd"/>
+      <path d="M1504 249L1705 132L1942 269L1739 385Z M1540 250L1705 154L1906 270L1739 367Z" fill="#00633c" fill-rule="evenodd"/>
+      <path d="M1540 250L1705 154L1705 163L1548 255Z" fill="#002a19" stroke-width="1.5"/>
+      <path d="M1705 154L1906 270L1898 275L1705 163Z" fill="#07472c" stroke-width="1.5"/>
+      <path d="M1539 416L1706 513V752L1539 656Z M1545 426V649L1700 740V520Z" fill="#00613b" fill-rule="evenodd" stroke-width="1.6"/>
+      <path d="M1545 426L1545 649L1553 644V432Z" fill="#042e1e" stroke-width="1.3"/>
+      <path d="M1545 649L1700 740V731L1553 644Z" fill="#023524" stroke-width="1.4"/>
+      <path d="M1700 520L1693 524V727L1700 731Z" fill="#023422" stroke-width="1.3"/>
+      <path d="M1763 521L1917 433V663L1763 751Z M1770 526V739L1910 658V446Z" fill="#005333" fill-rule="evenodd" stroke-width="1.7"/>
+      <path d="M1910 446L1903 449V652L1770 730V739L1910 658Z" fill="#031e16" stroke-width="1.4"/>
+      <path d="M1763 521L1770 526L1910 446L1917 433Z" fill="#032b1d" stroke-width="1.3"/>
+      <path d="M1739 385V793" stroke-width="3"/>
+      <path d="M1942 269V677" stroke-width="1.7"/>
+    </g>
+    <g id="isometric-fasteners" stroke-width="0.7" fill="none">
+      <use href="#iso-hole" x="1556" y="266"/>
+      <use href="#iso-hole" x="1566" y="271"/>
+      <use href="#iso-hole" x="1612" y="283"/>
+      <use href="#iso-hole" x="1637" y="274"/>
+      <use href="#iso-hole" x="1702" y="272"/>
+      <use href="#iso-hole" x="1711" y="355"/>
+      <use href="#iso-hole" x="1806" y="223"/>
+      <use href="#iso-hole" x="1470" y="363"/>
+      <use href="#iso-hole" x="1453" y="381"/>
+      <use href="#iso-hole" x="1498" y="405"/>
+      <use href="#iso-hole" x="1475" y="618"/>
+      <use href="#iso-hole" x="1581" y="653"/>
+      <use href="#iso-hole" x="1631" y="624"/>
+      <use href="#iso-hole" x="1669" y="704"/>
+      <ellipse cx="1612" cy="323" rx="2" ry="1.1"/>
+      <ellipse cx="1522" cy="375" rx="1.8" ry="1"/>
+      <ellipse cx="1631" cy="438" rx="1.8" ry="1"/>
+      <ellipse cx="1718" cy="595" rx="1.8" ry="1"/>
+      <ellipse cx="1720" cy="676" rx="1.8" ry="1"/>
+      <ellipse cx="1751" cy="386" rx="1.5" ry="1"/>
+      <ellipse cx="1825" cy="343" rx="1.5" ry="1"/>
+      <ellipse cx="1830" cy="450" rx="1.5" ry="1"/>
+      <ellipse cx="1920" cy="397" rx="1.5" ry="1"/>
+      <path d="M1714 175L1719 178V186L1714 183ZM1712 177L1716 179V184L1712 182Z"/>
+      <path d="M1856 260L1862 263Q1867 267 1861 267L1856 264M1856 272L1862 275Q1867 279 1861 279L1856 276"/>
+      <path d="M1856 558L1862 560Q1868 565 1861 565L1856 563M1856 571L1862 573Q1868 578 1861 578L1856 576"/>
+      <path d="M1758 542L1764 545M1758 554L1764 557M1758 718L1764 721M1758 730L1764 733"/>
+      <path d="M1705 476L1709 479M1705 480L1709 483M1717 502L1719 504M1862 411L1864 413M1862 422L1864 424"/>
+      <path d="M1635 522Q1643 519 1640 524L1636 526M1884 263L1884 274L1889 277V266L1895 269"/>
+      <path d="M1740 770L1745 767M1899 679L1904 676"/>
+    </g>
+    <g id="isometric-fine-edges" fill="none" stroke-width="0.5" stroke-dasharray="4 2 1 2" stroke="#163529">
+      <path d="M1541 387L1733 499M1744 508L1937 396M1531 669L1729 783M1750 781L1929 678"/>
+    </g>
+  </g>
+
+  <g id="dimensions" fill="none" stroke="#111" stroke-width="0.8">
+    <g id="top-width-dimension">
+      <path d="M737.5 123V101M1023.5 123V101"/>
+      <path d="M737.5 105H1023.5" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    </g>
+    <g id="top-height-dimension">
+      <path d="M733 127.3H609M733 560.8H609"/>
+      <path d="M613.5 127.3V560.8" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    </g>
+    <g id="overall-height-dimension">
+      <path d="M318.5 620.8H104M218.5 1120.5H104"/>
+      <path d="M108.8 620.8V1120.5" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    </g>
+    <g id="lower-height-dimension">
+      <path d="M218.5 829H147.5M218.5 1120.5H147.5"/>
+      <path d="M152 829V1120.5" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    </g>
+    <g id="overall-width-dimension">
+      <path d="M223 1125V1235M656.5 1125V1235"/>
+      <path d="M223 1230H656.5" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    </g>
+    <g fill="#111" stroke="none" font-family="Arial, sans-serif" font-size="29" text-anchor="middle">
+      <text x="874" y="101">600</text>
+      <text x="609.5" y="316.5" transform="rotate(-90 609.5 316.5)">910</text>
+      <text x="104.5" y="843" transform="rotate(-90 104.5 843)">1050</text>
+      <text x="148.8" y="912.5" transform="rotate(-90 148.8 912.5)">612.50</text>
+      <text x="410.5" y="1226">910</text>
+    </g>
+  </g>
+
+  <g id="annotations" stroke="#111" fill="none" stroke-width="0.85">
+    <path d="M1851 206L1870 225L1889 191M1848 205H1880"/>
+    <g fill="#111" stroke="none" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+      <text x="1782" y="205" font-size="21">其余：</text>
+      <text x="1853" y="204" font-size="18" font-family="Arial Narrow, sans-serif" font-weight="300">3.2</text>
+    </g>
+  </g>
+
+  <g id="title-block-and-notes" stroke="#111" fill="none" stroke-width="1">
+    <g id="general-notes" stroke="none" fill="#111" font-family="Arial, 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+      <text x="109" y="1252" font-size="23">要求:</text>
+      <text x="107" y="1291" font-size="20">1.未注尺寸公差按 GB/T 1804-2000M标准加工；</text>
+      <text x="107" y="1319" font-size="20">2.锐棱倒钝，去毛刺；</text>
+      <text x="107" y="1349" font-size="20">3.未注倒角均为C0.5</text>
+    </g>
+    <g id="tolerance-table">
+      <rect x="889" y="1232" width="366.5" height="158"/>
+      <path d="M984.5 1232V1390M1038.8 1232V1369M1093 1232V1369M1147 1232V1369M1201 1232V1369"/>
+      <path d="M889 1256H1255.5M889 1275H1255.5M889 1293.5H1255.5M889 1312.5H1255.5M889 1331.5H1255.5M889 1354H1255.5M889 1369H1255.5"/>
+      <path d="M889 1232L984.5 1256"/>
+      <g stroke="none" fill="#111" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="11">
+        <text x="893" y="1250">尺寸</text>
+        <text x="955" y="1245">级别</text>
+        <text x="925" y="1365">角度</text>
+        <text x="915" y="1384">公差级别</text>
+        <text x="1101" y="1387" font-size="12" font-weight="300">D</text>
+      </g>
+      <g stroke="none" fill="#b2b2b2" font-family="Arial Narrow, sans-serif" font-weight="200" font-size="11" text-anchor="middle">
+        <text x="1012" y="1253">A</text>
+        <text x="1066" y="1253">B</text>
+        <text x="1120" y="1253">C</text>
+        <text x="1174" y="1253">D</text>
+        <text x="1228" y="1253">E</text>
+        <text x="936" y="1272" textLength="28" lengthAdjust="spacingAndGlyphs">L&lt;=5</text>
+        <text x="936" y="1291" textLength="46" lengthAdjust="spacingAndGlyphs">5&lt;L&lt;=10</text>
+        <text x="936" y="1310" textLength="48" lengthAdjust="spacingAndGlyphs">10&lt;L&lt;=50</text>
+        <text x="936" y="1329" textLength="54" lengthAdjust="spacingAndGlyphs">50&lt;L&lt;=100</text>
+        <text x="936" y="1348" textLength="27" lengthAdjust="spacingAndGlyphs">L&gt;100</text>
+        <text x="1012" y="1272" textLength="28" lengthAdjust="spacingAndGlyphs">±0.03</text>
+        <text x="1066" y="1272" textLength="28" lengthAdjust="spacingAndGlyphs">±0.05</text>
+        <text x="1120" y="1272" textLength="28" lengthAdjust="spacingAndGlyphs">±0.08</text>
+        <text x="1174" y="1272" textLength="28" lengthAdjust="spacingAndGlyphs">±0.15</text>
+        <text x="1228" y="1272" textLength="28" lengthAdjust="spacingAndGlyphs">±0.20</text>
+        <text x="1012" y="1291" textLength="28" lengthAdjust="spacingAndGlyphs">±0.05</text>
+        <text x="1066" y="1291" textLength="28" lengthAdjust="spacingAndGlyphs">±0.08</text>
+        <text x="1120" y="1291" textLength="28" lengthAdjust="spacingAndGlyphs">±0.10</text>
+        <text x="1174" y="1291" textLength="28" lengthAdjust="spacingAndGlyphs">±0.20</text>
+        <text x="1228" y="1291" textLength="28" lengthAdjust="spacingAndGlyphs">±0.25</text>
+        <text x="1012" y="1310" textLength="28" lengthAdjust="spacingAndGlyphs">±0.08</text>
+        <text x="1066" y="1310" textLength="28" lengthAdjust="spacingAndGlyphs">±0.10</text>
+        <text x="1120" y="1310" textLength="28" lengthAdjust="spacingAndGlyphs">±0.15</text>
+        <text x="1174" y="1310" textLength="28" lengthAdjust="spacingAndGlyphs">±0.25</text>
+        <text x="1228" y="1310" textLength="28" lengthAdjust="spacingAndGlyphs">±0.30</text>
+        <text x="1012" y="1329" textLength="28" lengthAdjust="spacingAndGlyphs">±0.10</text>
+        <text x="1066" y="1329" textLength="28" lengthAdjust="spacingAndGlyphs">±0.15</text>
+        <text x="1120" y="1329" textLength="28" lengthAdjust="spacingAndGlyphs">±0.20</text>
+        <text x="1174" y="1329" textLength="28" lengthAdjust="spacingAndGlyphs">±0.30</text>
+        <text x="1228" y="1329" textLength="28" lengthAdjust="spacingAndGlyphs">±0.40</text>
+        <text x="1012" y="1348" textLength="36" lengthAdjust="spacingAndGlyphs">±0.10%</text>
+        <text x="1066" y="1348" textLength="36" lengthAdjust="spacingAndGlyphs">±0.15%</text>
+        <text x="1120" y="1348" textLength="36" lengthAdjust="spacingAndGlyphs">±0.20%</text>
+        <text x="1174" y="1348" textLength="36" lengthAdjust="spacingAndGlyphs">±0.30%</text>
+        <text x="1228" y="1348" textLength="36" lengthAdjust="spacingAndGlyphs">±0.40%</text>
+        <text x="1012" y="1366" textLength="25" lengthAdjust="spacingAndGlyphs">±0.3°</text>
+        <text x="1066" y="1366" textLength="25" lengthAdjust="spacingAndGlyphs">±0.5°</text>
+        <text x="1120" y="1366" textLength="25" lengthAdjust="spacingAndGlyphs">±1.0°</text>
+        <text x="1174" y="1366" textLength="25" lengthAdjust="spacingAndGlyphs">±1.0°</text>
+        <text x="1228" y="1366" textLength="25" lengthAdjust="spacingAndGlyphs">±1.0°</text>
+      </g>
+    </g>
+    <g id="material-and-process">
+      <path d="M1255.5 1232H1426V1390H1255.5M1255.5 1275H1426M1255.5 1312.5H1426M1255.5 1354H1426"/>
+      <g fill="#111" stroke="none" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+        <text x="1258" y="1245" font-size="10">材 料：</text>
+        <text x="1296" y="1262" font-size="15">A3</text>
+        <text x="1258" y="1289" font-size="10">热处理：</text>
+        <text x="1317" y="1301" font-size="18">-</text>
+        <text x="1258" y="1327" font-size="10">表面处理：</text>
+        <text x="1296" y="1345" font-size="15">烤乳白色漆非光面</text>
+        <text x="1258" y="1364" font-size="10">数量：</text>
+        <text x="1315" y="1382" font-size="15">2PCS</text>
+      </g>
+    </g>
+    <g id="drawing-title-block">
+      <rect x="1426" y="1194.5" width="530" height="195.5"/>
+      <path d="M1604 1194.5V1390M1604 1229.5H1956M1426 1251H1604M1426 1275H1956M1426 1312.5H1956M1426 1354H1956"/>
+      <path d="M1515 1251V1390M1910.5 1275V1354M1686.5 1354V1390M1742.5 1354V1390M1849.5 1354V1390"/>
+      <g stroke="none" fill="#111" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+        <text x="1777" y="1219" font-size="22">-</text>
+        <text x="1606" y="1243" font-size="10">客户名称：</text>
+        <text x="1696" y="1263" font-size="21">-</text>
+        <text x="1449" y="1266" font-size="14">姓　名</text>
+        <text x="1540" y="1266" font-size="14">日　期</text>
+        <text x="1428" y="1285" font-size="10">设计：</text>
+        <text x="1456" y="1301" font-size="14">王标</text>
+        <text x="1523" y="1303" font-family="Arial Narrow, sans-serif" font-size="11" font-weight="300" letter-spacing="1">2016/4/2</text>
+        <text x="1428" y="1323" font-size="10">审核：</text>
+        <text x="1468" y="1337" font-size="19">-</text>
+        <text x="1551" y="1347" font-size="14">_</text>
+        <text x="1428" y="1363" font-size="10">批准：</text>
+        <text x="1468" y="1380" font-size="19">-</text>
+        <text x="1552" y="1388" font-size="14">_</text>
+        <text x="1606" y="1285" font-size="10">零件名称：</text>
+        <text x="1689" y="1301" font-size="16">2016-3-28-005</text>
+        <text x="1606" y="1326" font-size="10">零件号：</text>
+        <text x="1606" y="1363" font-size="10">批准：</text>
+        <text x="1933" y="1289" font-family="Arial Narrow, sans-serif" font-size="10" text-anchor="middle" textLength="15" lengthAdjust="spacingAndGlyphs">REV</text>
+        <text x="1931" y="1307" font-size="14" text-anchor="middle">V0</text>
+        <text x="1933" y="1328" font-family="Arial Narrow, sans-serif" font-size="10" text-anchor="middle" textLength="15" lengthAdjust="spacingAndGlyphs">SIZE</text>
+        <text x="1933" y="1346" font-size="14" text-anchor="middle" textLength="14" lengthAdjust="spacingAndGlyphs">A3</text>
+        <text x="1693" y="1378" font-size="15">比例：</text>
+        <text x="1777" y="1381" font-size="15">1:1</text>
+        <text x="1853" y="1380" font-family="Arial Narrow, sans-serif" font-size="10" font-weight="300" letter-spacing="1">SHEET</text>
+        <text x="1903" y="1380" font-size="14">1</text>
+        <text x="1919" y="1380" font-size="10">of</text>
+        <text x="1937" y="1380" font-size="14">1</text>
+      </g>
+      <g id="projection-symbol" stroke-width="0.7">
+        <circle cx="1620.5" cy="1373" r="11.3"/>
+        <circle cx="1620.5" cy="1373" r="5.8"/>
+        <path d="M1606 1373H1637M1620.5 1358V1387"/>
+        <path d="M1646.5 1367L1675.5 1362V1384L1646.5 1378Z"/>
+        <path d="M1640 1373H1680"/>
+      </g>
+    </g>
+  </g>
+</svg>

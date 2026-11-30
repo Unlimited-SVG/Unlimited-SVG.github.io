@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="251" viewBox="0 0 378 251" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="378" height="251"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(0 -63.488235294118) scale(0.369140625 0.36911764705882)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs font-size="43.3439153439153">
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a5e1ef"/>
+      <stop offset=".18" stop-color="#d9f5fc"/>
+      <stop offset=".51" stop-color="#f5fcfd"/>
+      <stop offset=".83" stop-color="#e0f6fb"/>
+      <stop offset="1" stop-color="#a8deea"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a7dce7"/>
+      <stop offset=".27" stop-color="#d7e7e7"/>
+      <stop offset=".52" stop-color="#e5e9e7"/>
+      <stop offset=".75" stop-color="#d5e4e5"/>
+      <stop offset="1" stop-color="#a1d5df"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4f8fc"/>
+      <stop offset=".5" stop-color="#c7edf6"/>
+      <stop offset="1" stop-color="#a7dce9"/>
+    </linearGradient>
+    <radialGradient id="particle" cx=".35" cy=".28" r=".85">
+      <stop offset="0" stop-color="#ffd51a"/>
+      <stop offset=".7" stop-color="#ffd00a"/>
+      <stop offset="1" stop-color="#efc51b"/>
+    </radialGradient>
+    <g id="vessel">
+      <path d="M38 199 52 234 53 604C53 634 82 643 126 644L293 644C347 644 388 635 390 607L398 199Z" fill="url(#glass)" stroke="#8dbecb" stroke-width="4"/>
+      <path d="M55 312 393 312 389 606C388 631 354 640 293 641L128 641C87 641 59 631 58 606Z" fill="url(#liquid)"/>
+      <path d="M58 314H391" fill="none" stroke="#c7e5e9" stroke-width="3" opacity=".65"/>
+      <path d="M37 175 391 175C401 175 406 178 404 186L399 197C400 199 397 200 390 200L42 200C32 200 26 196 23 189 20 182 26 177 37 175Z" fill="url(#lip)" stroke="#8dbdc9" stroke-width="4"/>
+      <path d="M43 179H392" fill="none" stroke="#f1fcff" stroke-width="4" opacity=".8"/>
+      <path d="M42 201H393" fill="none" stroke="#bce7f0" stroke-width="3"/>
+    </g>
+    <g id="bubble">
+      <circle r="32" fill="#e9c94b" opacity=".2" cy="172"/>
+      <circle r="30" fill="url(#particle)" stroke="#f3d34a" stroke-width="2" cy="172"/>
+      <path d="M-19 155C-11 145 3 142 15 152" fill="none" stroke="#ffe14b" stroke-width="2" opacity=".45"/>
+    </g>
+    <g id="label" fill="#202020" font-family="Arial, Helvetica, sans-serif" font-size="44">
+      <text x="0" y="172">Solvent volume: 45 mL</text>
+    </g>
+  </defs>
+  <g id="background">
+    <path d="M0 172H1024V852H0Z" fill="#fff"/>
+  </g>
+  <g id="glass-containers" font-size="43">
+    <use href="#vessel"/>
+    <use href="#vessel" transform="translate(585)"/>
+  </g>
+  <g id="solution-particles" font-size="43">
+    <use href="#bubble" transform="translate(156 196)"/>
+    <use href="#bubble" transform="translate(268 199)"/>
+    <use href="#bubble" transform="translate(101 271)"/>
+    <use href="#bubble" transform="translate(234 301)"/>
+    <use href="#bubble" transform="translate(337 273)"/>
+    <use href="#bubble" transform="translate(332 366)"/>
+    <use href="#bubble" transform="translate(115 413)"/>
+    <use href="#bubble" transform="translate(755 200)"/>
+    <use href="#bubble" transform="translate(872 196)"/>
+    <use href="#bubble" transform="translate(687 273)"/>
+    <use href="#bubble" transform="translate(791 302)"/>
+    <use href="#bubble" transform="translate(923 269)"/>
+    <use href="#bubble" transform="translate(693 363)"/>
+    <use href="#bubble" transform="translate(910 410)"/>
+  </g>
+  <g id="labels" font-size="43">
+    <use href="#label" transform="translate(0 579)"/>
+    <use href="#label" transform="translate(585 579)"/>
+  </g>
+  <g id="solution-labels" fill="#202020" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">
+    <text x="110" y="850">Solution A</text>
+    <text x="695" y="850">Solution B</text>
+  </g>
+</svg>
+</g></g>
+</svg>

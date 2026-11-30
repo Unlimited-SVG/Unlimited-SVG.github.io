@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="stoneLight" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#242421"/>
+      <stop offset=".55" stop-color="#343530"/>
+      <stop offset="1" stop-color="#292b27"/>
+    </linearGradient>
+    <pattern id="granite" width="126" height="114" patternUnits="userSpaceOnUse">
+      <rect width="126" height="114" fill="#282a27"/>
+      <g fill="#494a42">
+        <path d="M3 7l12-5 9 8-6 11-12-2zM41 3l11 4-2 10-13 2-5-7zM83 9l10-7 11 9-5 10-13 2zM110 33l12-4 4 15-14 5-7-7zM15 40l12-4 8 10-7 13-17-6zM54 35l14-9 8 10-4 13-15 2zM81 57l12-4 10 11-7 9-14-4zM7 81l10-9 12 4-4 14-13 4zM39 88l10-9 10 5 1 17-12 3zM72 93l14-7 8 10-3 12-17 1zM108 89l14-8 4 17-9 10-12-7z"/>
+      </g>
+      <g fill="#363934">
+        <path d="M23 21l14-5 8 10-8 12-12-3zM62 11l13-6 7 11-6 11-15-5zM101 19l11-4 7 10-9 7-10-4zM1 57l10-3 6 10-6 8-11-3zM40 53l12-9 10 10-5 14-11-2zM66 67l8-12 8 14-5 12-11-3zM99 72l13-10 11 5-4 15-15 1zM21 99l10-8 7 10-3 13H20zM54 109l7-11 10 9-1 7H53z"/>
+      </g>
+      <g fill="#171a18">
+        <path d="M0 25l9-4 8 6-5 9-12-2zM30 0l6 10-9 5-4-8zM47 22l8-5 9 7-6 8-9-3zM78 36l10-10 9 6-3 11-14 3zM103 0l5 10 13 6 5-11V0zM29 63l8-8 9 13-7 9-12-5zM53 77l12-4 5 12-7 9-11-6zM89 80l6-7 7 8-3 9-7 1zM4 103l9-5 5 11-6 5H0zM97 111l6-9 10 7-3 5z"/>
+      </g>
+      <g fill="#626157" opacity=".43">
+        <path d="M10 12l5-3 5 5-3 5-7-2zM42 7l6 2-3 7-5-3zM58 37l9-5 3 7-7 5zM17 45l9-5 4 8-8 4zM86 59l6 1 5 6-10 1zM43 91l6-5 6 5-3 7-7-1zM76 96l8-5 4 9-10 4zM111 94l8-5 3 9-7 3z"/>
+      </g>
+      <g fill="#111411" opacity=".65">
+        <path d="M17 29l5-4 4 5-3 5zM67 1l5 3-2 5-5-2zM94 43l7-4 5 7-5 5zM4 46l6-5 3 5-3 5zM47 44l3-7 6 4-3 6zM80 74l6-2 2 6-5 3zM32 88l5-4 4 6-4 5zM61 104l4-5 5 3-3 7zM117 56l7-4 2 7-7 4z"/>
+      </g>
+    </pattern>
+    <radialGradient id="leftRim" cx=".16" cy=".32" r=".93">
+      <stop stop-color="#a19c91"/>
+      <stop offset=".7" stop-color="#a29c90"/>
+      <stop offset=".88" stop-color="#918b80"/>
+      <stop offset=".97" stop-color="#77776d"/>
+      <stop offset="1" stop-color="#b0a99c"/>
+    </radialGradient>
+    <radialGradient id="leftBowl" cx=".16" cy=".42" r=".85">
+      <stop stop-color="#a5a093"/>
+      <stop offset=".57" stop-color="#aaa396"/>
+      <stop offset=".83" stop-color="#999387"/>
+      <stop offset="1" stop-color="#807f73"/>
+    </radialGradient>
+    <linearGradient id="rightRim" x1=".12" y1=".1" x2=".84" y2=".92">
+      <stop stop-color="#9d978b"/>
+      <stop offset=".42" stop-color="#a8a094"/>
+      <stop offset=".79" stop-color="#a19b8e"/>
+      <stop offset="1" stop-color="#b0a99b"/>
+    </linearGradient>
+    <radialGradient id="rightBowl" cx=".69" cy=".38" r=".71">
+      <stop stop-color="#979085"/>
+      <stop offset=".48" stop-color="#a19a8e"/>
+      <stop offset=".73" stop-color="#a69e90"/>
+      <stop offset=".92" stop-color="#88887b"/>
+      <stop offset="1" stop-color="#a39e91"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" x2="1">
+      <stop stop-color="#474841"/>
+      <stop offset=".15" stop-color="#939489"/>
+      <stop offset=".28" stop-color="#c2c1b1"/>
+      <stop offset=".42" stop-color="#62635a"/>
+      <stop offset=".57" stop-color="#333630"/>
+      <stop offset=".7" stop-color="#98968b"/>
+      <stop offset=".86" stop-color="#77766a"/>
+      <stop offset="1" stop-color="#34372f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1">
+      <stop stop-color="#898c79" stop-opacity=".35"/>
+      <stop offset=".08" stop-color="#b5b8a1" stop-opacity=".48"/>
+      <stop offset=".17" stop-color="#404c3f" stop-opacity=".2"/>
+      <stop offset=".56" stop-color="#8e9480" stop-opacity=".13"/>
+      <stop offset=".72" stop-color="#a7ac92" stop-opacity=".36"/>
+      <stop offset=".84" stop-color="#d1cab2" stop-opacity=".53"/>
+      <stop offset=".93" stop-color="#7f8874" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#b3b4a0" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="creamTube" x1="0" x2="1">
+      <stop stop-color="#918d77"/>
+      <stop offset=".14" stop-color="#b0a68c"/>
+      <stop offset=".49" stop-color="#b7ac91"/>
+      <stop offset=".82" stop-color="#aaa18a"/>
+      <stop offset="1" stop-color="#7d806e"/>
+    </linearGradient>
+    <linearGradient id="tubeCap" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#b3ad9b"/>
+      <stop offset=".48" stop-color="#9d9e90"/>
+      <stop offset="1" stop-color="#74796e"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1">
+      <stop stop-color="#111a30"/>
+      <stop offset=".23" stop-color="#182850"/>
+      <stop offset=".5" stop-color="#1d2e56"/>
+      <stop offset=".75" stop-color="#131d33"/>
+      <stop offset="1" stop-color="#080e18"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" x2="1">
+      <stop stop-color="#3a0c12"/>
+      <stop offset=".32" stop-color="#660c1b"/>
+      <stop offset=".58" stop-color="#701020"/>
+      <stop offset="1" stop-color="#35090f"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" x2="1">
+      <stop stop-color="#080b0a"/>
+      <stop offset=".28" stop-color="#242821"/>
+      <stop offset=".48" stop-color="#080b09"/>
+      <stop offset=".84" stop-color="#030604"/>
+      <stop offset="1" stop-color="#1a2019"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" x2="1">
+      <stop stop-color="#681c36"/>
+      <stop offset=".24" stop-color="#8f2547"/>
+      <stop offset=".59" stop-color="#983450"/>
+      <stop offset=".83" stop-color="#802442"/>
+      <stop offset="1" stop-color="#48192e"/>
+    </linearGradient>
+    <radialGradient id="drain">
+      <stop stop-color="#373a32"/>
+      <stop offset=".45" stop-color="#494b41"/>
+      <stop offset=".61" stop-color="#292c25"/>
+      <stop offset=".69" stop-color="#666359"/>
+      <stop offset="1" stop-color="#5d594f"/>
+    </radialGradient>
+    <g id="chainLink">
+      <ellipse rx="3" ry="5" fill="none" stroke="#46453c" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <rect width="1920" height="1080" fill="url(#stoneLight)"/>
+    <rect width="1920" height="1080" fill="url(#granite)"/>
+    <path d="M260 0h915L930 500 780 1080H0V893L428 336Z" fill="#000" opacity=".13"/>
+  </g>
+
+  <g id="basin-shadows" fill="#101411" opacity=".45">
+    <path d="M0 0h295c120 134 183 255 164 427-23 205-174 387-459 491Z"/>
+    <path d="M1149 0h771v1080h-193c-324-15-595-171-732-402-86-145-94-310-44-462 31-95 99-169 198-216Z"/>
+  </g>
+
+  <g id="left-basin">
+    <path d="M0 0h281c87 94 141 193 158 294 25 146-21 273-102 386C254 790 135 857 0 900Z" fill="url(#leftRim)"/>
+    <path d="M0 0h259c70 88 120 198 132 292 19 134-12 228-84 324C226 722 114 792 0 826Z" fill="url(#leftBowl)"/>
+    <path d="M0 721c150-53 243-139 310-243 48-78 67-165 51-263" fill="none" stroke="#bab2a1" stroke-width="12" opacity=".12"/>
+    <path d="M282 0c82 107 133 209 152 306 25 140-26 277-111 385C237 794 127 861 0 898" fill="none" stroke="#c0b8a6" stroke-width="5" opacity=".25"/>
+    <path d="M421 401l-4 9m-3 18-4 13m-7 13-3 8m-4 7-4 7" fill="none" stroke="#30342d" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 114c99 30 177 80 226 126" fill="none" stroke="#b4ad9e" stroke-width="8" opacity=".12"/>
+  </g>
+
+  <g id="right-basin">
+    <path d="M1154 0H1920v1080c-180-3-337-34-478-94-210-89-369-232-448-418-59-139-67-263-30-385 25-78 85-139 190-183Z" fill="url(#rightRim)"/>
+    <path d="M1238 0H1920v938c-191 10-378-30-544-110-172-83-294-203-349-341-40-100-37-203-1-297 30-78 105-145 212-190Z" fill="url(#rightBowl)"/>
+    <path d="M1128 47c-95 88-151 181-163 294-15 150 37 282 130 402 154 190 423 310 699 332" fill="none" stroke="#d0c6b3" stroke-width="8" opacity=".2"/>
+    <path d="M1099 348c-1 169 100 321 252 421 161 106 357 152 569 160" fill="none" stroke="#bfb6a4" stroke-width="22" opacity=".09"/>
+    <path d="M1821 0c29 15 54 12 79 0" fill="#64645a"/>
+  </g>
+
+  <g id="drain-and-plug">
+    <path d="M1919 80 1815 279" fill="none" stroke="#797468" stroke-width="7" opacity=".4"/>
+    <path d="M1919 78 1815 277" fill="none" stroke="#393c33" stroke-width="4"/>
+    <g opacity=".9">
+      <use href="#chainLink" x="1916" y="87" transform="rotate(28 1916 87)"/>
+      <use href="#chainLink" x="1906" y="106" transform="rotate(28 1906 106)"/>
+      <use href="#chainLink" x="1896" y="125" transform="rotate(28 1896 125)"/>
+      <use href="#chainLink" x="1886" y="144" transform="rotate(28 1886 144)"/>
+      <use href="#chainLink" x="1876" y="163" transform="rotate(28 1876 163)"/>
+      <use href="#chainLink" x="1866" y="182" transform="rotate(28 1866 182)"/>
+      <use href="#chainLink" x="1856" y="201" transform="rotate(28 1856 201)"/>
+      <use href="#chainLink" x="1846" y="220" transform="rotate(28 1846 220)"/>
+      <use href="#chainLink" x="1836" y="239" transform="rotate(28 1836 239)"/>
+      <use href="#chainLink" x="1826" y="258" transform="rotate(28 1826 258)"/>
+    </g>
+    <path d="M1752 287c22-19 63-25 89-5 22 18 19 49-4 66-23 18-57 8-77-11-15-13-23-33-8-50Z" fill="#9b957d" stroke="#938d75" stroke-width="4"/>
+    <path d="M1762 289c22-15 53-14 71 0 18 14 17 35-2 49-24 14-48 4-64-10-12-12-16-27-5-39Z" fill="#a49c81" opacity=".46"/>
+    <path d="M1811 285l-12 26" stroke="#474a3e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1829 275c9 12-2 19-15 13-12-5-13-14-5-20 5-4 9 0 9 7" fill="none" stroke="#4a4d3f" stroke-width="4"/>
+    <ellipse cx="1684" cy="458" rx="79" ry="66" transform="rotate(23 1684 458)" fill="#787265" opacity=".5"/>
+    <ellipse cx="1684" cy="458" rx="77" ry="65" transform="rotate(23 1684 458)" fill="url(#drain)" stroke="#6d695e" stroke-width="3"/>
+    <path d="M1656 404c-9-6-14 9-3 14" fill="none" stroke="#403f36" stroke-width="4" opacity=".6"/>
+    <ellipse cx="1681" cy="461" rx="47" ry="40" transform="rotate(24 1681 461)" fill="#22271f" stroke="#3e4035" stroke-width="5"/>
+    <ellipse cx="1679" cy="470" rx="39" ry="31" transform="rotate(24 1679 470)" fill="#66665a"/>
+    <path d="M1647 449c18-14 48-6 62 14" fill="none" stroke="#8c8b79" stroke-width="3" opacity=".6"/>
+    <g fill="#11180f" stroke="#404638" stroke-width="2">
+      <ellipse cx="1652" cy="456" rx="7" ry="8" transform="rotate(-22 1652 456)"/>
+      <ellipse cx="1675" cy="453" rx="7" ry="8" transform="rotate(-24 1675 453)"/>
+      <ellipse cx="1695" cy="471" rx="9" ry="7" transform="rotate(16 1695 471)"/>
+      <ellipse cx="1686" cy="493" rx="9" ry="7" transform="rotate(25 1686 493)"/>
+      <ellipse cx="1664" cy="491" rx="7" ry="6"/>
+      <ellipse cx="1651" cy="477" rx="7" ry="6"/>
+    </g>
+    <ellipse cx="1673" cy="473" rx="7" ry="6" fill="#8b8b78" stroke="#4e5446" stroke-width="2"/>
+  </g>
+
+  <g id="toiletry-shadows" fill="#090d09" opacity=".42">
+    <path d="M523 405c14-36 53-54 94-38 52 25 88 147 91 254 4 57-24 81-86 93l-95-25Z"/>
+    <path d="m759 364 158-12 22 171-43 151-73 15-41-59Z"/>
+    <path d="m431 528 37 3-7 381-48 11Z"/>
+    <path d="m484 590 56-8 26 363-62 27-38-26Z"/>
+    <path d="m685 698 50 7 2 208-58 27-33-13Z"/>
+    <path d="m831 704 57-12 42 192-3 70-80 21-33-42Z"/>
+  </g>
+
+  <g id="clear-bottle">
+    <path d="M568 361c-6 26-26 37-41 67-13 25-14 64-13 105l1 103c0 37 7 55 32 63 29 11 81 10 111-4 22-10 29-28 29-56l-6-176c-1-28-13-51-32-76-12-16-22-22-23-30Z" fill="url(#glass)" stroke="#848975" stroke-opacity=".42" stroke-width="3"/>
+    <path d="M568 367c15-7 41-8 58-2" fill="none" stroke="#161f18" stroke-width="6" opacity=".6"/>
+    <path d="M558 385c-21 19-36 47-35 88l3 151c0 23 5 38 17 47" fill="none" stroke="#b2b4a1" stroke-width="5" opacity=".35"/>
+    <path d="M626 388c18 37 22 76 23 120l6 123c0 23-9 37-20 43" fill="none" stroke="#d0c8b4" stroke-width="8" opacity=".32"/>
+    <path d="M670 442l6 187c1 18-4 31-13 42" fill="none" stroke="#a9ac99" stroke-width="3" opacity=".35"/>
+    <path d="M595 375 589 510 566 642" fill="none" stroke="#a4aa94" stroke-width="5" opacity=".25"/>
+    <path d="M532 648c34 13 77 2 122-2l-5 29c-30 14-79 15-108 2Z" fill="#a3aa91" opacity=".18"/>
+    <path d="M544 650c24-4 57-7 86-2M547 678c27 8 50 7 66 2" fill="none" stroke="#c0c1ab" stroke-width="4" opacity=".27"/>
+    <ellipse cx="597" cy="685" rx="26" ry="7" fill="#ccc9b4" opacity=".36"/>
+    <path d="M567 302h58l-1 64c-19-5-38-5-56 1Z" fill="url(#chrome)"/>
+    <path d="M575 306v55m40-57v56" stroke="#c9c7b8" stroke-width="2" opacity=".48"/>
+    <ellipse cx="594" cy="295" rx="39" ry="14" fill="#4a4e45"/>
+    <path d="M556 296c7-16 62-21 77-4l-10 9c-18-8-40-8-56 3Z" fill="url(#chrome)"/>
+    <path d="M567 291c14-7 39-7 51-1" fill="none" stroke="#dad7c4" stroke-width="4" opacity=".7"/>
+    <ellipse cx="599" cy="291" rx="8" ry="3" fill="#171e17"/>
+    <g fill="#663b35" opacity=".42">
+      <path d="M542 492l7-1 1 19-7 1zM553 490l7 1 6 12 2-13 6 1-2 22-7-1-6-12-1 12-6-1zM579 491h6v23h-6zM591 491l18-2 1 6-6 1 1 19-6 1-1-20-7 1zM614 490l6-1 2 10 7-1-1-10 6-1 3 24-7 1-1-9-7 1 1 10-6 1z"/>
+      <path d="M555 529l8-2 5 18-6 3zM573 525l8-2 10 21-7 3zM596 526l7-1 4 18-7 2zM613 522l10-1 4 18-10 2z"/>
+    </g>
+  </g>
+
+  <g id="shea-cream">
+    <path d="M749 350c52-8 112-6 166 4l-2 29-161-4Z" fill="#62685b"/>
+    <path d="M752 368c49-5 108-3 162 2-2 63-7 127-22 183l-12 47-115-1c-5-62-13-128-13-231Z" fill="url(#creamTube)" stroke="#858773" stroke-width="2"/>
+    <path d="M764 579c24-10 78-11 117-4l-3 63c-1 23-10 32-28 35l-60-4c-18-5-25-17-26-37Z" fill="url(#tubeCap)"/>
+    <path d="M772 607c26-12 72-12 105-6M774 645c23-8 64-7 96-1" fill="none" stroke="#c4bdab" stroke-width="3" opacity=".15"/>
+    <ellipse cx="825" cy="662" rx="37" ry="8" fill="#7b8172" opacity=".28"/>
+    <path d="M774 402c13-10 55-17 71-13 11 4-1 13-17 18l-49 8Z" fill="#8b3a32"/>
+    <path d="m780 413 88-10 5 31-88 8Z" fill="none" stroke="#635640" stroke-width="2"/>
+    <g fill="#40382b" font-family="Arial, sans-serif" text-anchor="middle" font-weight="bold">
+      <text x="825" y="420" font-size="9" letter-spacing="2">SHEA</text>
+      <text x="826" y="431" font-size="11" letter-spacing="2">FORMULA</text>
+      <text x="829" y="463" font-size="13" letter-spacing="2">RAW SHEA</text>
+    </g>
+    <path d="m785 471 85-3m-83 9 73-2m-72 7 68-2" stroke="#82755d" stroke-width="3" opacity=".65"/>
+    <path d="M852 502c10-20 30-18 34 4-5 19-25 10-34-4Z" fill="#6e3627"/>
+    <path d="m854 501 27 8m-23-15 21 6" stroke="#a57056" stroke-width="3"/>
+    <path d="m785 515 64-1m-64 7 72-1m-72 11 58 1" stroke="#766b50" stroke-width="3" opacity=".7"/>
+    <path d="M768 550c25-18 63-15 98-11" fill="none" stroke="#d0c5a8" stroke-width="10" opacity=".16"/>
+  </g>
+
+  <g id="eye-pencil">
+    <path d="M439 520c3-8 13-9 20-3l5 23-13 145-16 198c-1 12-9 20-17 19-8-1-9-8-8-18l18-202 11-139Z" fill="url(#black)"/>
+    <path d="m445 550-10 83" stroke="#aeb2a0" stroke-width="5"/>
+    <path d="m432 700-9 111" stroke="#666d5e" stroke-width="3" opacity=".65"/>
+    <path d="m425 760-6 91" stroke="#242d23" stroke-width="5"/>
+    <path d="m447 531-7 97" stroke="#3d463a" stroke-width="2" opacity=".6"/>
+  </g>
+
+  <g id="blue-mascara">
+    <path d="M479 586c14-8 32-10 44-4l9 156 12 193c2 15-7 23-30 26-22 3-42-2-47-12l5-211Z" fill="url(#blue)"/>
+    <path d="m480 594-3 117 5 27" fill="none" stroke="#30416b" stroke-width="6" opacity=".5"/>
+    <path d="M476 742c20 5 37 13 53 26l7 116c-20 14-41 18-63 18Z" fill="#0b0c13"/>
+    <path d="M474 745c7 11 34 22 54 22M472 925c23 7 46 5 66-2" fill="none" stroke="#24305a" stroke-width="4"/>
+    <g fill="#732348" font-family="Arial, sans-serif" font-weight="900">
+      <text x="478" y="785" font-size="15">THE</text>
+      <text x="477" y="820" font-size="35" letter-spacing="-3">BIG</text>
+      <text x="479" y="842" font-size="14">SHOT</text>
+      <text x="476" y="875" font-size="13">VOLUME</text>
+    </g>
+    <path d="m482 916 36-2" stroke="#313850" stroke-width="2"/>
+  </g>
+
+  <g id="red-lipstick">
+    <path d="M677 708c4-14 16-20 29-17 15 3 25 15 23 31l-8 84-60-4Z" fill="url(#red)"/>
+    <path d="M664 800c15 7 37 10 57 5l-6 107c-17 12-49 12-70 1Z" fill="url(#red)"/>
+    <path d="m670 720-4 67m-10 105-2 17" fill="none" stroke="#921d2c" stroke-width="3" opacity=".4"/>
+    <path d="m661 817-6 53" stroke="#b7b09c" stroke-width="5" opacity=".67"/>
+    <path d="M663 802c16 7 35 9 57 3" fill="none" stroke="#8e2030" stroke-width="3" opacity=".45"/>
+    <path d="M673 752l21 4m-23 7 24 4m-26 8 19 3" stroke="#4b0d17" stroke-width="5" opacity=".7"/>
+    <path d="M647 909c19 9 44 12 66 3" fill="none" stroke="#852030" stroke-width="4" opacity=".6"/>
+  </g>
+
+  <g id="pink-nail-polish">
+    <path d="M811 707c0-11 17-16 33-15 17-1 32 2 35 10l8 85-65 8Z" fill="url(#black)"/>
+    <ellipse cx="845" cy="706" rx="33" ry="12" fill="#080b09"/>
+    <path d="M816 713c7 7 17 9 26 10m-26 12 38 12m-30 8 13 13m19-39 5 11" fill="none" stroke="#686f63" stroke-width="4" opacity=".62"/>
+    <path d="M822 790c17-5 44-6 62-3l1 24-63 6Z" fill="#8d2b49"/>
+    <path d="M822 813c-17 5-24 13-23 31l10 77c2 23 18 29 49 26 31-2 48-9 50-31l-4-77c-1-15-12-26-28-27Z" fill="url(#pink)" stroke="#5d2c39" stroke-width="3"/>
+    <path d="m802 851 9 72c4 22 22 31 49 27l35-6c11-4 17-15 17-29l-3-12-10 23-41 11-36-3Z" fill="#858875" opacity=".2"/>
+    <path d="M815 926c20 17 64 10 86-3l-1 19c-16 14-67 18-81 7Z" fill="#656e5d" opacity=".24"/>
+    <path d="m812 841 7 61" stroke="#b34e65" stroke-width="6" opacity=".28"/>
+    <path d="m890 844 4 68" stroke="#bd6476" stroke-width="3" opacity=".2"/>
+    <path d="m842 839 11 42m-16-5 34-3m-28 8 25-2" fill="none" stroke="#b56074" stroke-width="3" opacity=".45"/>
+    <ellipse cx="858" cy="908" rx="21" ry="24" transform="rotate(-18 858 908)" fill="#ba8b91" opacity=".72"/>
+    <text x="858" y="914" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#885362" transform="rotate(-18 858 908)">GEL</text>
+    <path d="m840 933 39-11" stroke="#c5999b" stroke-width="3" opacity=".45"/>
+  </g>
+
+  <g id="ambient-shading">
+    <rect width="1920" height="1080" fill="#211d20" opacity=".12"/>
+    <path d="M0 0h1920v1080H0Z" fill="#262421" opacity=".035"/>
+  </g>
+</svg>

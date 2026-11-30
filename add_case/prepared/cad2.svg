@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="307" viewBox="0 0 480 307" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="480" height="307"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(0 -86.475572519084) scale(0.46875 0.46870229007634)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Sectional drawing of a hub showing depth, length, outside diameter, and inside diameter.</title>
+  <defs>
+    <pattern id="section-hatching" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="matrix(0.707106781186548 -0.707106781186547 0.707106781186547 0.707106781186548 -131 54)" x="0" y="184">
+      <line x1="0" y1="0" x2="0" y2="30" stroke="#000" stroke-width="2"/>
+    </pattern>
+    <marker id="dimension-arrow" viewBox="0 0 12 8" refX="12" refY="4" markerWidth="26" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <polygon points="0 0 12 4 0 8" fill="#000" font-size="46.77734375%"/>
+    </marker>
+  </defs>
+
+  <g id="hub-section" stroke="#000" stroke-width="5" stroke-linejoin="round">
+    <path d="M72 391 66 362 86 335 140 335 140 313 355 313 355 362 194 362 194 391Z" fill="url(#section-hatching)"/>
+    <path d="M64 608 194 608 194 637 355 637 355 687 140 687 140 663 75 663 60 627Z" fill="url(#section-hatching)"/>
+    <g fill="none">
+      <path d="M194 391 194 362 355 362 355 637 194 637 194 608"/>
+      <path d="M72 391C75 424 90 455 92 494 86 530 75 559 64 582L64 608"/>
+    </g>
+  </g>
+
+  <g id="centerline" stroke="#000" stroke-width="2">
+    <line x1="2" y1="502" x2="430" y2="502"/>
+  </g>
+
+  <g id="dimension-extension-lines" fill="none" stroke="#000" stroke-width="2">
+    <line x1="194" y1="212" x2="194" y2="362"/>
+    <line x1="357" y1="217" x2="357" y2="304"/>
+    <line x1="140" y1="696" x2="140" y2="800"/>
+    <line x1="357" y1="696" x2="357" y2="800"/>
+    <line x1="366" y1="313" x2="539" y2="313"/>
+    <line x1="366" y1="687" x2="539" y2="687"/>
+    <line x1="366" y1="362" x2="468" y2="362"/>
+    <line x1="366" y1="637" x2="468" y2="637"/>
+  </g>
+
+  <g id="dimension-arrows" fill="none" stroke="#000" stroke-width="2" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)">
+    <line x1="194" y1="233" x2="357" y2="233"/>
+    <line x1="140" y1="783" x2="357" y2="783"/>
+    <line x1="451" y1="364" x2="451" y2="637"/>
+    <line x1="532" y1="313" x2="532" y2="687"/>
+  </g>
+
+  <g id="diameter-label-leaders" fill="none" stroke="#000" stroke-width="2" marker-end="url(#dimension-arrow)">
+    <line x1="639" y1="618" x2="537" y2="496"/>
+    <line x1="592" y1="698" x2="455" y2="539"/>
+  </g>
+
+  <g id="labels" fill="#000" font-family="Courier New, monospace" font-size="32" font-weight="bold">
+    <text x="217" y="213">depth</text>
+    <text x="132" y="830">hub_length</text>
+    <text x="586" y="639">hub_outside_diameter</text>
+    <text x="554" y="736">hub_inside_diameter</text>
+  </g>
+</svg>
+</g></g>
+</svg>

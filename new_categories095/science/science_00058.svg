@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="545" height="432" viewBox="0 0 545 432">
+  <defs>
+    <linearGradient id="leafWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4fff0"/>
+      <stop offset=".5" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f7fff2"/>
+    </linearGradient>
+  </defs>
+
+  <g id="background">
+    <path fill="#808080" d="M0 0H545V432H0Z"/>
+  </g>
+
+  <g id="label-panels" fill="#fff">
+    <path d="M15 15H241V35H15Z"/>
+    <path d="M37 49H82V68H37Z"/>
+    <path d="M126 51H201V68H126Z"/>
+    <path d="M236 46H283V68H236Z"/>
+    <path d="M324 51H362V69H324Z"/>
+    <path d="M427 49H465V66H427Z"/>
+    <path d="M30 230H123V248H30Z"/>
+    <path d="M152 254H185V271H152Z"/>
+    <path d="M262 261H340V280H262Z"/>
+  </g>
+
+  <g id="upper-cross-sections" stroke="#008000" stroke-linejoin="miter">
+    <path fill="url(#leafWhite)" stroke-width="3" d="M72 129L80 137V201L73 208L65 201V137Z"/>
+    <path fill="none" stroke-width="1" d="M72 130V214"/>
+    <path fill="none" stroke="#79b95a" stroke-width="1" d="M69 141V201L70 208V216M76 141V202L75 209"/>
+
+    <path fill="none" stroke-width="2.5" d="M158 88C152 98 146 115 141 130C138 140 139 150 142 160C146 172 153 184 156 196L160 211C161 197 166 185 172 173C176 162 181 152 180 143C179 127 168 103 158 88Z"/>
+    <path fill="none" stroke-width="1.5" d="M159 91L159 215"/>
+    <path fill="none" stroke="#61a83e" stroke-width="1" d="M161 103V217"/>
+
+    <path fill="url(#leafWhite)" stroke-width="2" d="M255 86C246 90 241 110 240 128C238 146 239 165 243 181C246 192 250 200 255 205C262 195 267 183 269 168C273 147 272 126 268 108C265 95 261 87 255 86Z"/>
+    <path fill="none" stroke-width="2" d="M255 88V210"/>
+    <path fill="none" stroke="#a1cd85" stroke-width="1" d="M257 192V213M253 197V213"/>
+
+    <path fill="none" stroke-width="2.5" d="M343 196C335 193 328 191 325 184C321 176 321 166 323 155C325 136 334 116 342 101L348 93C354 104 364 123 369 140C374 153 375 166 372 180C372 185 367 189 362 192L353 196"/>
+    <path fill="none" stroke-width="2" d="M347 96L345 216"/>
+    <path fill="none" stroke="#6bae45" stroke-width="1" d="M349 105L348 207"/>
+
+    <path fill="none" stroke-width="2.5" d="M447 209V105C447 95 448 89 451 84C454 85 457 94 458 104V212"/>
+    <path fill="none" stroke-width="1.5" d="M452 85L453 215"/>
+  </g>
+
+  <g id="lower-cross-sections" fill="#008000">
+    <path d="M94 339C94 352 83 362 69 362C56 362 45 352 45 339C45 326 56 316 69 316C83 316 94 327 94 339Z"/>
+    <path d="M155 281C156 293 159 307 163 321C166 333 169 341 173 345C178 339 181 329 183 318C186 305 188 292 187 280L191 291C191 307 187 325 182 340C179 349 176 356 174 361C169 358 165 349 161 340C156 327 152 313 151 300C151 292 153 285 155 281Z"/>
+    <path d="M265 296C270 309 273 322 280 335C285 344 290 350 297 352C304 353 311 344 316 334C322 321 326 307 330 294C331 304 328 320 323 333C318 347 310 358 301 360C292 361 285 354 279 345C272 334 268 320 265 296Z"/>
+  </g>
+
+  <g id="labels" fill="#000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400">
+    <text x="125" y="31">I</text>
+    <text x="52" y="65">C</text>
+    <text x="156" y="66">B</text>
+    <text x="251" y="63">G</text>
+    <text x="337" y="66">E</text>
+    <text x="440" y="63">F</text>
+    <text x="70" y="245">A</text>
+    <text x="161" y="267">D</text>
+    <text x="294" y="277">H</text>
+    <text x="46" y="268" font-size="13" letter-spacing=".4">Terete</text>
+  </g>
+</svg>

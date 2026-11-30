@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="electrode-shading" cx="32%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#ffad0a" />
+      <stop offset=".42" stop-color="#ff9400" />
+      <stop offset=".75" stop-color="#eb7900" />
+      <stop offset="1" stop-color="#a44b00" />
+    </radialGradient>
+    <radialGradient id="oxygen-shading" cx="65%" cy="28%" r="77%">
+      <stop offset="0" stop-color="#ff0806" />
+      <stop offset=".48" stop-color="#f80000" />
+      <stop offset=".76" stop-color="#d90000" />
+      <stop offset="1" stop-color="#650000" />
+    </radialGradient>
+    <radialGradient id="hydrogen-shading" cx="64%" cy="27%" r="76%">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".43" stop-color="#fff" />
+      <stop offset=".65" stop-color="#e2e4e4" />
+      <stop offset=".83" stop-color="#a5aaab" />
+      <stop offset="1" stop-color="#535b5e" />
+    </radialGradient>
+    <radialGradient id="carbon-shading" cx="60%" cy="30%" r="85%">
+      <stop offset="0" stop-color="#000" />
+      <stop offset=".72" stop-color="#000" />
+      <stop offset="1" stop-color="#080b0b" />
+    </radialGradient>
+    <circle id="electrode-atom" r="29" fill="url(#electrode-shading)" stroke="#d47b19" stroke-width=".5" />
+    <circle id="hydrogen-atom" r="16" fill="url(#hydrogen-shading)" stroke="#a2b1b5" stroke-width=".4" />
+    <circle id="oxygen-atom" r="25" fill="url(#oxygen-shading)" stroke="#be3024" stroke-width=".5" />
+    <circle id="carbon-atom" r="29" fill="url(#carbon-shading)" />
+    <clipPath id="artwork-bounds">
+      <path d="M1 1H752V377H1Z" />
+    </clipPath>
+  </defs>
+
+  <g transform="translate(0 255) scale(1.3598937583)"><g id="background">
+    <path d="M0 0H753V378H0Z" fill="#fff" />
+    <path d="M1 1H752V377H1Z" fill="#afe8f7" />
+  </g>
+
+  <g id="electrode-surface" clip-path="url(#artwork-bounds)">
+    <g id="surface-defects">
+      <use href="#electrode-atom" transform="translate(192 264) scale(1.1)" />
+      <use href="#electrode-atom" transform="translate(253 264) scale(1.1)" />
+    </g>
+    <g id="rear-electrode-atoms">
+      <use href="#electrode-atom" x="-18" y="306" />
+      <use href="#electrode-atom" x="52" y="307" />
+      <use href="#electrode-atom" x="110" y="307" />
+      <use href="#electrode-atom" x="167" y="306" />
+      <use href="#electrode-atom" x="222" y="306" />
+      <use href="#electrode-atom" x="278" y="307" />
+      <use href="#electrode-atom" x="334" y="306" />
+      <use href="#electrode-atom" x="390" y="305" />
+      <use href="#electrode-atom" x="447" y="305" />
+      <use href="#electrode-atom" x="503" y="305" />
+      <use href="#electrode-atom" x="559" y="306" />
+      <use href="#electrode-atom" x="615" y="306" />
+      <use href="#electrode-atom" x="672" y="306" />
+      <use href="#electrode-atom" x="728" y="307" />
+    </g>
+    <g id="middle-electrode-atoms">
+      <use href="#electrode-atom" x="24" y="337" />
+      <use href="#electrode-atom" x="80" y="337" />
+      <use href="#electrode-atom" x="135" y="337" />
+      <use href="#electrode-atom" x="191" y="337" />
+      <use href="#electrode-atom" x="247" y="337" />
+      <use href="#electrode-atom" x="303" y="337" />
+      <use href="#electrode-atom" x="359" y="337" />
+      <use href="#electrode-atom" x="415" y="337" />
+      <use href="#electrode-atom" x="471" y="337" />
+      <use href="#electrode-atom" x="527" y="337" />
+      <use href="#electrode-atom" x="583" y="337" />
+      <use href="#electrode-atom" x="639" y="337" />
+      <use href="#electrode-atom" x="695" y="337" />
+      <use href="#electrode-atom" x="751" y="337" />
+    </g>
+    <g id="front-electrode-atoms">
+      <use href="#electrode-atom" x="-5" y="370" />
+      <use href="#electrode-atom" x="51" y="370" />
+      <use href="#electrode-atom" x="107" y="370" />
+      <use href="#electrode-atom" x="163" y="370" />
+      <use href="#electrode-atom" x="219" y="370" />
+      <use href="#electrode-atom" x="275" y="370" />
+      <use href="#electrode-atom" x="331" y="370" />
+      <use href="#electrode-atom" x="387" y="370" />
+      <use href="#electrode-atom" x="443" y="370" />
+      <use href="#electrode-atom" x="499" y="370" />
+      <use href="#electrode-atom" x="555" y="370" />
+      <use href="#electrode-atom" x="611" y="370" />
+      <use href="#electrode-atom" x="667" y="370" />
+      <use href="#electrode-atom" x="723" y="370" />
+    </g>
+  </g>
+
+  <g id="left-product-molecule">
+    <g id="left-product-rear-hydrogens">
+      <use href="#hydrogen-atom" transform="translate(73 54) scale(.97)" />
+      <use href="#hydrogen-atom" x="38" y="105" />
+      <use href="#hydrogen-atom" x="122" y="122" />
+    </g>
+    <g id="left-product-oxygen">
+      <use href="#oxygen-atom" transform="translate(131 63) scale(.96)" />
+    </g>
+    <g id="left-product-carbon-backbone">
+      <use href="#carbon-atom" transform="translate(61 79) scale(.94)" />
+      <use href="#carbon-atom" transform="translate(102 101) scale(.92)" />
+    </g>
+    <g id="left-product-front-hydrogens">
+      <use href="#hydrogen-atom" transform="translate(40 57) scale(.97)" />
+      <use href="#hydrogen-atom" x="156" y="78" />
+      <use href="#hydrogen-atom" x="89" y="124" />
+    </g>
+  </g>
+
+  <g id="central-reactant-molecule">
+    <g id="reactant-carbon-backbone">
+      <use href="#carbon-atom" transform="translate(349 75) scale(1.02)" />
+      <use href="#carbon-atom" transform="translate(404 63) scale(1.03)" />
+    </g>
+    <g id="reactant-oxygen-atoms">
+      <use href="#oxygen-atom" transform="translate(319 42) scale(1.04)" />
+      <use href="#oxygen-atom" transform="translate(435 96) scale(1.04)" />
+    </g>
+    <g id="reactant-hydrogen-atoms">
+      <use href="#hydrogen-atom" transform="translate(413 23) scale(1.08)" />
+      <use href="#hydrogen-atom" transform="translate(340 115) scale(1.08)" />
+    </g>
+  </g>
+
+  <g id="right-product-molecule">
+    <g id="right-product-rear-hydrogens">
+      <use href="#hydrogen-atom" x="664" y="97" />
+      <use href="#hydrogen-atom" x="598" y="151" />
+      <use href="#hydrogen-atom" x="719" y="162" />
+    </g>
+    <g id="right-product-oxygen-atoms">
+      <use href="#oxygen-atom" transform="translate(606 93) scale(.97)" />
+      <use href="#oxygen-atom" x="687" y="167" />
+    </g>
+    <g id="right-product-carbon-backbone">
+      <use href="#carbon-atom" transform="translate(623 134) scale(.98)" />
+      <use href="#carbon-atom" transform="translate(669 125) scale(.98)" />
+    </g>
+    <g id="right-product-front-hydrogens">
+      <use href="#hydrogen-atom" transform="translate(575 101) scale(1.04)" />
+      <use href="#hydrogen-atom" transform="translate(694 111) scale(1.04)" />
+      <use href="#hydrogen-atom" transform="translate(628 164) scale(1.06)" />
+    </g>
+  </g>
+
+  <g id="defect-reaction-arrows" fill="#0786c6">
+    <path d="M170 231L139 172L133 182L131 147L160 173L146 167L182 225Z" />
+    <path d="M323 144L331 149L299 212L311 209L281 231L285 194L291 208Z" />
+  </g>
+  <g id="terrace-reaction-arrows" fill="#862aa2">
+    <path d="M425 149L436 145L463 228L473 222L469 264L440 233L456 240Z" />
+    <path d="M582 261L606 218L589 220L625 197L622 238L616 224L593 267Z" />
+  </g>
+
+  <g id="reaction-labels" fill="#080b0c" font-family="Arial, Helvetica, sans-serif" font-size="24">
+    <text x="186" y="206" data-ocr="6H⁺/6e⁻">6H<tspan baseline-shift="super" font-size="15">+</tspan><tspan>/6e</tspan><tspan baseline-shift="super" font-size="15">-</tspan></text>
+    <text x="493" y="246" data-ocr="4H⁺/4e⁻">4H<tspan baseline-shift="super" font-size="15">+</tspan><tspan>/4e</tspan><tspan baseline-shift="super" font-size="15">-</tspan></text>
+  </g>
+  <g id="electrode-labels" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">
+    <text x="179" y="273" data-ocr="defects">defects</text>
+    <text x="484" y="314" data-ocr="terraces">terraces</text>
+    <text x="16" y="341" data-ocr="Cu electrodes">Cu electrodes</text>
+  </g>
+</g></svg>

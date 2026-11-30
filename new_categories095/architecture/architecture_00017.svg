@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="915" height="292" viewBox="0 0 915 292">
+  <defs>
+    <linearGradient id="woodland-light" x2="1" y2="1">
+      <stop stop-color="#8eaaa9"/>
+      <stop offset=".45" stop-color="#435f61"/>
+      <stop offset="1" stop-color="#253c44"/>
+    </linearGradient>
+    <linearGradient id="river-light" x2=".2" y2="1">
+      <stop stop-color="#687b89"/>
+      <stop offset=".55" stop-color="#b9bcc4"/>
+      <stop offset="1" stop-color="#e0dce0"/>
+    </linearGradient>
+    <linearGradient id="wall-light" x2="1" y2=".6">
+      <stop stop-color="#241b19"/>
+      <stop offset=".6" stop-color="#523b34"/>
+      <stop offset="1" stop-color="#372625"/>
+    </linearGradient>
+    <linearGradient id="skin-light" x2="1" y2=".2">
+      <stop stop-color="#b9785b"/>
+      <stop offset=".45" stop-color="#f2c4a8"/>
+      <stop offset=".8" stop-color="#e6b194"/>
+      <stop offset="1" stop-color="#be8067"/>
+    </linearGradient>
+    <linearGradient id="hair-light" x2="1" y2=".4">
+      <stop stop-color="#120e0c"/>
+      <stop offset=".5" stop-color="#302019"/>
+      <stop offset=".75" stop-color="#573728"/>
+      <stop offset="1" stop-color="#1e1613"/>
+    </linearGradient>
+    <linearGradient id="sweater-light" x2="1" y2="1">
+      <stop stop-color="#901e22"/>
+      <stop offset=".5" stop-color="#c13332"/>
+      <stop offset="1" stop-color="#73161c"/>
+    </linearGradient>
+    <pattern id="brickwork" width="42" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 1H40V10H0ZM21 12H42V21H21ZM0 12H18V21H0Z" fill="#876457" opacity=".24"/>
+      <path d="M0 11H42M20 0V11M0 11V22M40 0V11" fill="none" stroke="#171413" stroke-width="2" opacity=".7"/>
+      <path d="M2 2H38M23 13H40M2 13H16" fill="none" stroke="#b28a77" stroke-width="1" opacity=".16"/>
+    </pattern>
+    <pattern id="woven-fabric" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M1 0L3 5M4 0L5 3" fill="none" stroke="#e77460" stroke-width=".6" opacity=".28"/>
+    </pattern>
+    <g id="tree-canopy">
+      <path d="M0 9L3 4 8 5 9 0 14 3 17 2 20 7 17 11 21 15 15 19 10 17 6 21 2 16 3 12Z" fill="#40594c"/>
+      <path d="M3 7L8 6 10 3 14 5 13 9 17 10 14 13 10 12 7 16 4 12Z" fill="#74826a" opacity=".65"/>
+      <path d="M6 6L10 4 12 7 9 10 5 10Z" fill="#a1a18a" opacity=".5"/>
+      <path d="M12 14L16 12 18 15 14 18 11 17Z" fill="#243f3c" opacity=".7"/>
+    </g>
+    <symbol id="aerial-scene" viewBox="0 0 118 94">
+      <path d="M0 0H118V94H0Z" fill="url(#woodland-light)"/>
+      <path d="M3 0L12 16 16 35 9 53 0 62V75L14 64 23 44 22 20 15 0Z" fill="#92988b" opacity=".5"/>
+      <path d="M78 0L74 21 78 39 70 54 71 72 62 94H75L82 71 81 56 89 37 85 20 88 0Z" fill="#80959b" opacity=".6"/>
+      <path d="M0 69L33 65 52 70 74 68 94 77 118 74V84L93 86 72 77 52 80 30 74 0 79Z" fill="#bac0bd" opacity=".72"/>
+      <path d="M0 72L31 69 52 75 75 72 95 81 118 79" fill="none" stroke="#72838a" stroke-width="2"/>
+      <g opacity=".85">
+        <use href="#tree-canopy" x="22" y="-2"/>
+        <use href="#tree-canopy" x="43" y="0"/>
+        <use href="#tree-canopy" x="58" y="-6"/>
+        <use href="#tree-canopy" x="89" y="0"/>
+        <use href="#tree-canopy" x="103" y="13"/>
+        <use href="#tree-canopy" x="29" y="17"/>
+        <use href="#tree-canopy" x="49" y="16"/>
+        <use href="#tree-canopy" x="59" y="31"/>
+        <use href="#tree-canopy" x="87" y="23"/>
+        <use href="#tree-canopy" x="14" y="34"/>
+        <use href="#tree-canopy" x="33" y="36"/>
+        <use href="#tree-canopy" x="47" y="45"/>
+        <use href="#tree-canopy" x="91" y="43"/>
+        <use href="#tree-canopy" x="105" y="49"/>
+        <use href="#tree-canopy" x="6" y="53"/>
+        <use href="#tree-canopy" x="23" y="50"/>
+        <use href="#tree-canopy" x="81" y="58"/>
+        <use href="#tree-canopy" x="2" y="78"/>
+        <use href="#tree-canopy" x="28" y="77"/>
+        <use href="#tree-canopy" x="47" y="80"/>
+        <use href="#tree-canopy" x="84" y="82"/>
+        <use href="#tree-canopy" x="105" y="75"/>
+      </g>
+      <path d="M25 0L29 94M48 0L51 65M97 0L96 94" fill="none" stroke="#b4b8a3" stroke-width=".7" opacity=".28"/>
+    </symbol>
+    <symbol id="river-scene" viewBox="0 0 54 48">
+      <path d="M0 0H54V48H0Z" fill="url(#river-light)"/>
+      <path d="M0 0H54V15L42 18 33 15 23 21 10 19 0 23Z" fill="#4a6267"/>
+      <path d="M0 23L11 21 21 24 31 20 43 22 54 19V27L43 29 32 26 22 30 10 27 0 29Z" fill="#859095"/>
+      <path d="M0 32L15 30 30 34 43 33 54 36V41L40 39 26 41 14 36 0 39Z" fill="#e0d5d6"/>
+      <path d="M0 44L15 42 26 46 40 43 54 45V48H0Z" fill="#98959b"/>
+      <path d="M9 0L11 28H9L8 5ZM37 0L39 21H37L36 5Z" fill="#323b3e"/>
+      <path d="M2 7L7 2 14 4 15 9 22 6 27 10 21 14 15 12 10 16 3 13ZM30 5L35 1 41 4 49 2 54 7 47 11 40 9 36 14 31 11Z" fill="#354d4c"/>
+      <path d="M0 25L15 25M30 31L50 30M4 35L18 35M23 39L39 39" fill="none" stroke="#e9e0df" stroke-width=".7" opacity=".6"/>
+    </symbol>
+    <filter id="patch-shadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="1.4" flood-opacity=".35"/>
+    </filter>
+    <marker id="arrowhead" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#111"/>
+    </marker>
+    <clipPath id="source-window"><path d="M487 0H606V94H487Z"/></clipPath>
+    <clipPath id="portrait-window"><path d="M490 98H608V204H490Z"/></clipPath>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0H915V292H0Z" fill="#fff"/>
+    <path d="M4 0H481V196Q481 214 463 214H4Z" fill="#f5faff"/>
+    <path d="M610 0H915V292H610Z" fill="#fff5f5"/>
+  </g>
+
+  <g id="network-connections" fill="none" stroke="#222" stroke-width="1">
+    <path d="M60 11V0"/>
+    <path d="M89 28V13H402V27" marker-end="url(#arrowhead)"/>
+    <path d="M129 47V33H342V47" marker-end="url(#arrowhead)"/>
+    <path d="M163 70V55H273V69" marker-end="url(#arrowhead)"/>
+    <path d="M462 0V11" marker-end="url(#arrowhead)"/>
+  </g>
+
+  <g id="encoder-blocks" stroke="#263e4e" stroke-width="1.2" stroke-linejoin="round">
+    <g id="input-feature-block">
+      <path d="M10 75L58 11H67L20 75Z" fill="#339ddd"/>
+      <path d="M20 75L67 11V139L20 203Z" fill="#0064a5"/>
+      <path d="M10 75H20V203H10Z" fill="#0080c8"/>
+    </g>
+    <g id="first-encoder-block">
+      <path d="M45 75L80 28H101L67 75Z" fill="#359ddd"/>
+      <path d="M67 75L101 28V145L67 192Z" fill="#0068aa"/>
+      <path d="M45 75H67V192H45Z" fill="#0079bf"/>
+    </g>
+    <g id="second-encoder-block">
+      <path d="M88 82L114 47H145L120 82Z" fill="#359bdd"/>
+      <path d="M120 82L145 47V137L120 172Z" fill="#0065a4"/>
+      <path d="M88 82H120V172H88Z" fill="#007ac1"/>
+    </g>
+    <g id="third-encoder-block">
+      <path d="M137 90L151 70H193L178 90Z" fill="#339ad9"/>
+      <path d="M178 90L193 70V135L178 156Z" fill="#0068ac"/>
+      <path d="M137 90H178V156H137Z" fill="#007abe"/>
+    </g>
+    <g id="bottleneck-block">
+      <path d="M186 96L196 82H254L245 96Z" fill="#339bdb"/>
+      <path d="M245 96L254 82V124L245 138Z" fill="#0062a0"/>
+      <path d="M186 96H245V138H186Z" fill="#007bc3"/>
+    </g>
+  </g>
+
+  <g id="decoder-blocks" stroke="#263747" stroke-width="1.2" stroke-linejoin="round">
+    <g id="first-decoder-block">
+      <path d="M252 91L267 70H279L263 91Z" fill="#374985"/>
+      <path d="M252 91H263V156H252Z" fill="#123569"/>
+      <path d="M263 91L279 70H318L304 91Z" fill="#349bd8"/>
+      <path d="M304 91L318 70V135L304 156Z" fill="#0069a9"/>
+      <path d="M263 91H304V156H263Z" fill="#0079c1"/>
+    </g>
+    <g id="second-decoder-block">
+      <path d="M315 82L340 47H350L324 82Z" fill="#384982"/>
+      <path d="M315 82H324V172H315Z" fill="#103567"/>
+      <path d="M324 82L350 47H379L354 82Z" fill="#349bd9"/>
+      <path d="M354 82L379 47V137L354 172Z" fill="#0064a5"/>
+      <path d="M324 82H354V172H324Z" fill="#007bbf"/>
+    </g>
+    <g id="third-decoder-block">
+      <path d="M366 75L401 28H409L374 75Z" fill="#364c81"/>
+      <path d="M366 75H374V192H366Z" fill="#123767"/>
+      <path d="M374 75L409 28H428L394 75Z" fill="#339adc"/>
+      <path d="M394 75L428 28V145L394 192Z" fill="#0067a7"/>
+      <path d="M374 75H394V192H374Z" fill="#007abf"/>
+    </g>
+    <g id="output-feature-block">
+      <path d="M412 75L461 11H468L420 75Z" fill="#348ebf"/>
+      <path d="M412 75H420V203H412Z" fill="#153d69"/>
+      <path d="M420 75L468 11H473L427 75Z" fill="#389cdb"/>
+      <path d="M427 75L473 11V138L427 203Z" fill="#00629f"/>
+      <path d="M420 75H427V203H420Z" fill="#007abf"/>
+    </g>
+  </g>
+
+  <g id="latent-bridge">
+    <path d="M217 139V168" fill="none" stroke="#111" marker-end="url(#arrowhead)"/>
+    <rect x="151" y="169" width="133" height="35" rx="6" fill="#c7cbcc" stroke="#222" stroke-width="1.2"/>
+  </g>
+
+  <g id="lower-network-panels" stroke="#222" stroke-width="1">
+    <path d="M0 225H207C225 225 237 237 237 255V292H0Z" fill="#d2eafa"/>
+    <path d="M259 292V254C259 237 271 226 288 226H561C578 226 589 238 589 255V292Z" fill="#ffcecf"/>
+    <path d="M0 250H168V292M275 292V251H517V292" fill="none" stroke="#777"/>
+  </g>
+
+  <g id="generator-feature-details" stroke="#263d4b" stroke-width="1" stroke-linejoin="round">
+    <path d="M0 292L27 255H35L9 292Z" fill="#8c9298"/>
+    <path d="M9 292L36 255H42L16 292Z" fill="#bddbec"/>
+    <path d="M16 292L44 255H54L28 292Z" fill="#2e9bd8"/>
+    <path d="M28 292L54 255V292Z" fill="#0067a5"/>
+    <path d="M116 292L141 255H145L121 292Z" fill="#92295c"/>
+    <path d="M121 292L146 255H149L125 292Z" fill="#279c91"/>
+    <path d="M125 292L150 255H153L129 292Z" fill="#f197bd"/>
+    <path d="M129 292L154 255H157L133 292Z" fill="#3198c8"/>
+    <path d="M133 292L158 255H162L138 292Z" fill="#37446e"/>
+    <path d="M138 292L162 255V292Z" fill="#196f84"/>
+    <path d="M174 292L201 254H208L180 292Z" fill="#f5fbff"/>
+    <path d="M180 292L208 254H215L187 292Z" fill="#5ab4e7"/>
+    <path d="M187 292L216 254H225L200 292Z" fill="#3396ca"/>
+    <path d="M200 292L225 254V292Z" fill="#567183"/>
+    <path d="M3 292L30 255M6 292L33 255M177 292L204 255M190 292L218 254M193 292L221 254M196 292L224 254" fill="none" stroke="#334c5e" stroke-width=".7"/>
+    <path d="M184 276L192 281M189 269L197 274M194 262L202 267M199 255L207 260M179 283L187 288" fill="none" stroke="#31506a" stroke-width=".8"/>
+  </g>
+
+  <g id="discriminator-feature-details" stroke="#792425" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M288 292L314 256H345L319 292Z" fill="#ff4648"/>
+    <path d="M319 292L345 256V281L337 292Z" fill="#d40000"/>
+    <path d="M336 292L362 257H393L368 292Z" fill="#ff4243"/>
+    <path d="M368 292L393 257V292Z" fill="#cf0000"/>
+    <path d="M450 292L474 256H501L478 292Z" fill="#e9b949" stroke="#414338"/>
+    <path d="M455 292L479 256M461 292L485 256M467 292L491 256" fill="none" stroke="#744939" stroke-width="2"/>
+    <path d="M472 292L496 256H501L478 292Z" fill="#fff0bd" stroke="#5e5b3c"/>
+    <path d="M496 292L501 256V292Z" fill="#ffe6a2" stroke="#5e5b3c"/>
+    <path d="M534 292L542 282H582L575 292Z" fill="#ff4548"/>
+    <path d="M575 292L582 282V292Z" fill="#d80000"/>
+  </g>
+
+  <g id="source-aerial-image" clip-path="url(#source-window)">
+    <use href="#aerial-scene" x="487" y="0" width="119" height="94"/>
+    <path d="M517 1H542V23H517ZM510 13H590V82H510ZM504 41H550V87H504ZM496 63H526V92H496ZM570 0H602V23H570Z" fill="none" stroke="#ff292b" stroke-width="1"/>
+  </g>
+
+  <g id="source-portrait" clip-path="url(#portrait-window)">
+    <path d="M490 98H608V204H490Z" fill="url(#wall-light)"/>
+    <path d="M490 98H608V204H490Z" fill="url(#brickwork)"/>
+    <path d="M514 204C514 191 521 179 521 160C521 140 523 124 538 115C548 99 564 111 569 123C577 139 573 160 580 177L589 198Z" fill="url(#hair-light)"/>
+    <path d="M536 170L537 184 527 191 546 204 568 191 557 181 557 165Z" fill="url(#skin-light)"/>
+    <path d="M535 177L539 184 550 188 560 180 557 172Z" fill="#995b4c" opacity=".5"/>
+    <path d="M533 134C537 121 554 121 563 132L566 150C565 162 560 175 551 179C541 178 533 168 531 155Z" fill="url(#skin-light)"/>
+    <path d="M534 142C531 138 529 143 531 150L534 154Z" fill="#d79e7e"/>
+    <path d="M563 147C568 141 570 146 566 154L563 158Z" fill="#c88a70"/>
+    <path d="M530 144C528 133 531 117 543 112C550 107 561 111 565 121C568 131 569 139 566 146C561 136 552 133 546 124C543 132 539 138 530 144Z" fill="url(#hair-light)"/>
+    <path d="M543 117C537 126 540 130 532 140M550 115C549 123 557 131 564 137M560 122L569 142M526 145C523 164 527 181 519 194M572 150C568 171 578 185 581 192" fill="none" stroke="#79513a" stroke-width="1" opacity=".45"/>
+    <path d="M535 143Q539 140 544 143M551 144Q556 142 560 146" fill="none" stroke="#55372d" stroke-width="1.2"/>
+    <path d="M535 146Q539 143 543 146Q539 149 535 146Z" fill="#f0e5d8"/>
+    <path d="M551 148Q555 145 559 148Q555 151 551 148Z" fill="#eee3d5"/>
+    <ellipse cx="540" cy="146" rx="1.8" ry="2" fill="#394841"/>
+    <ellipse cx="555" cy="148" rx="1.7" ry="2" fill="#39433b"/>
+    <ellipse cx="540" cy="146.2" rx=".8" ry="1.3" fill="#171a19"/>
+    <ellipse cx="555" cy="148.2" rx=".8" ry="1.3" fill="#171a19"/>
+    <path d="M547 147L545 157 549 159" fill="none" stroke="#b47b65" stroke-width="1"/>
+    <path d="M545 162Q549 160 554 163Q550 168 546 165Z" fill="#ac5e58"/>
+    <path d="M546 163L553 163" fill="none" stroke="#f0baa8" stroke-width=".7"/>
+    <path d="M534 151C535 159 536 166 542 171" fill="none" stroke="#ffddba" stroke-width="2" opacity=".35"/>
+    <path d="M505 204C508 196 516 190 530 186L539 184C542 191 550 194 558 184L569 187C584 190 591 195 596 204Z" fill="url(#sweater-light)"/>
+    <path d="M531 187L538 183Q548 197 558 183L566 188Q551 205 531 187Z" fill="#771a1d"/>
+    <path d="M533 188Q547 200 563 188" fill="none" stroke="#e15b51" stroke-width="2"/>
+    <path d="M507 198L515 194 519 204H507ZM575 193L584 197 589 204H576Z" fill="#d3463e" opacity=".55"/>
+    <path d="M505 204C508 196 516 190 530 186L539 184C542 191 550 194 558 184L569 187C584 190 591 195 596 204Z" fill="url(#woven-fabric)"/>
+    <path d="M521 197L523 204M573 195L573 204" fill="none" stroke="#73171b" stroke-width="2" opacity=".6"/>
+  </g>
+
+  <g id="crop-patch-stacks" stroke="#111" stroke-width="1.2">
+    <g id="small-crop-stack">
+      <use href="#aerial-scene" x="628" y="41" width="35" height="31" preserveAspectRatio="none"/>
+      <path d="M628 41H663V72H628Z" fill="none"/>
+      <use href="#river-scene" x="637" y="54" width="35" height="31" preserveAspectRatio="none"/>
+      <path d="M637 54H672V85H637Z" fill="none"/>
+      <use href="#river-scene" x="648" y="68" width="35" height="30" preserveAspectRatio="none"/>
+      <path d="M648 68H683V98H648Z" fill="none"/>
+    </g>
+    <g id="medium-crop-stack">
+      <use href="#aerial-scene" x="701" y="30" width="51" height="45" preserveAspectRatio="none"/>
+      <path d="M701 30H752V75H701Z" fill="none"/>
+      <use href="#river-scene" x="711" y="42" width="51" height="44" preserveAspectRatio="none"/>
+      <path d="M711 42H762V86H711Z" fill="none"/>
+      <use href="#river-scene" x="722" y="55" width="51" height="45" preserveAspectRatio="none"/>
+      <path d="M722 55H773V100H722Z" fill="none"/>
+    </g>
+    <g id="large-crop-stack" filter="url(#patch-shadow)">
+      <use href="#aerial-scene" x="798" y="14" width="67" height="60" preserveAspectRatio="none"/>
+      <path d="M798 14H865V74H798Z" fill="none"/>
+      <use href="#aerial-scene" x="810" y="34" width="67" height="60" preserveAspectRatio="none"/>
+      <path d="M810 34H877V94H810Z" fill="none"/>
+      <use href="#aerial-scene" x="826" y="53" width="66" height="60" preserveAspectRatio="none"/>
+      <path d="M826 53H892V113H826Z" fill="none"/>
+    </g>
+  </g>
+
+  <g id="patch-sequence-indicators" fill="#111">
+    <circle cx="672" cy="47" r=".8"/>
+    <circle cx="676" cy="54" r=".8"/>
+    <circle cx="680" cy="61" r=".8"/>
+    <circle cx="760" cy="32" r=".8"/>
+    <circle cx="765" cy="40" r=".8"/>
+    <circle cx="769" cy="47" r=".8"/>
+    <circle cx="879" cy="15" r=".8"/>
+    <circle cx="883" cy="23" r=".8"/>
+    <circle cx="888" cy="31" r=".8"/>
+  </g>
+
+  <g id="discriminator-patch-stack" stroke="#4c1717" stroke-width="1.2" stroke-linejoin="round">
+    <g id="bottom-patch-layer">
+      <path d="M718 292L749 274H815L784 292Z" fill="#b50000"/>
+      <path d="M784 292L815 274V292Z" fill="#d52227"/>
+    </g>
+    <g id="lower-patch-layer">
+      <path d="M697 245L737 221H834L796 245Z" fill="#ab0000"/>
+      <path d="M796 245L834 221V259L796 281Z" fill="#cf2026"/>
+      <path d="M697 245H796V281H697Z" fill="#bc0000"/>
+    </g>
+    <g id="middle-patch-layer">
+      <path d="M675 211L718 186H848L805 211Z" fill="#b30000"/>
+      <path d="M805 211L848 186V210L805 234Z" fill="#d3292e"/>
+      <path d="M675 211H805V234H675Z" fill="#bd0000"/>
+    </g>
+    <g id="top-patch-layer">
+      <path d="M648 184L736 132H904L816 184Z" fill="#aa0000"/>
+      <path d="M816 184L904 132V141L816 194Z" fill="#ce252a"/>
+      <path d="M648 184H816V194H648Z" fill="#c00000"/>
+    </g>
+  </g>
+
+  <g id="crop-flow-arrows" fill="none" stroke="#111" stroke-width="1">
+    <path d="M607 13H642" marker-end="url(#arrowhead)"/>
+    <path d="M675 110L732 150" marker-end="url(#arrowhead)"/>
+    <path d="M768 114V151" marker-end="url(#arrowhead)"/>
+    <path d="M855 116L817 149" marker-end="url(#arrowhead)"/>
+  </g>
+
+  <g id="diagram-labels" fill="#111" font-family="Times New Roman, Times, serif" font-size="13.5">
+    <text x="160" y="51" data-ocr="U-Net skip connections">U-Net skip connections</text>
+    <text x="217" y="185" text-anchor="middle" data-ocr="Latent Bridge Network"><tspan x="217">Latent Bridge</tspan><tspan x="217" dy="14">Network</tspan></text>
+    <text x="5" y="240" data-ocr="Generator Block">Generator Block</text>
+    <text x="356" y="241" data-ocr="Discriminator Block">Discriminator Block</text>
+    <text x="731" y="4" text-anchor="middle" data-ocr="Crop Patches">Crop Patches</text>
+  </g>
+</svg>

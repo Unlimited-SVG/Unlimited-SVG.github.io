@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="931" height="1397" viewBox="0 0 931 1397" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="931" height="1397"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(-233.26153846154 0) scale(1.3641025641026 1.3642578125)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>三卧室住宅平面图，包含厨房、卫生间、餐厅、客厅及两个阳台。</title>
+  <defs>
+    <pattern id="wood-floor" width="22" height="110" patternUnits="userSpaceOnUse" x="171" y="0">
+      <rect width="22" height="110" fill="#e8c782"/>
+      <rect width="10" height="110" fill="#efd398"/>
+    </pattern>
+    <pattern id="tile-floor" width="22" height="22" patternUnits="userSpaceOnUse" x="171" y="0">
+      <rect width="22" height="22" fill="#f5edce"/>
+      <rect x="2" y="4" width="6" height="6" fill="#eee4c2" opacity=".5"/>
+      <rect x="12" y="15" width="6" height="6" fill="#fff8df" opacity=".6"/>
+    </pattern>
+  </defs>
+
+  <g id="room-floors">
+    <path d="M230 154H453V158H660V367H563V966H313V568H307V528H230Z" fill="url(#tile-floor)"/>
+    <rect x="230" y="155" width="221" height="209" fill="url(#wood-floor)"/>
+    <rect x="230" y="369" width="221" height="146" fill="#e5e5e3"/>
+    <rect x="455" y="53" width="203" height="100" fill="#e5e5e2"/>
+    <rect x="664" y="263" width="123" height="106" fill="#fafbf0"/>
+    <rect x="565" y="369" width="221" height="228" fill="url(#wood-floor)"/>
+    <rect x="565" y="604" width="221" height="253" fill="url(#wood-floor)"/>
+    <rect x="319" y="779" width="161" height="125" fill="#d8ccb0"/>
+  </g>
+
+  <g id="balcony-rails" fill="#f6f6f1" stroke="#555650" stroke-width="2">
+    <rect x="232" y="40" width="217" height="12"/>
+    <line x1="233" y1="45" x2="448" y2="45"/>
+    <line x1="338" y1="40" x2="338" y2="52"/>
+    <rect x="457" y="40" width="199" height="12"/>
+    <line x1="458" y1="45" x2="655" y2="45"/>
+    <line x1="553" y1="40" x2="553" y2="52"/>
+    <rect x="672" y="250" width="117" height="11"/>
+    <line x1="673" y1="255" x2="787" y2="255"/>
+    <line x1="728" y1="250" x2="728" y2="261"/>
+    <rect x="319" y="963" width="243" height="12"/>
+    <line x1="320" y1="968" x2="559" y2="968"/>
+    <line x1="434" y1="963" x2="434" y2="975"/>
+    <rect x="569" y="963" width="214" height="12"/>
+    <line x1="570" y1="968" x2="782" y2="968"/>
+    <line x1="672" y1="963" x2="672" y2="975"/>
+  </g>
+
+  <g id="walls" fill="none" stroke="#11120f" stroke-linecap="square" stroke-linejoin="miter">
+    <g stroke-width="17">
+      <polyline points="224 44 224 521 308 521 308 533"/>
+      <line x1="308" y1="603" x2="308" y2="968"/>
+      <line x1="794" y1="255" x2="794" y2="968"/>
+    </g>
+    <g stroke-width="10">
+      <line x1="453" y1="44" x2="453" y2="284"/>
+      <line x1="453" y1="350" x2="453" y2="388"/>
+      <polyline points="453 445 453 514 230 514"/>
+      <line x1="230" y1="155" x2="268" y2="155"/>
+      <line x1="401" y1="155" x2="506" y2="155"/>
+      <line x1="614" y1="155" x2="660" y2="155"/>
+      <line x1="660" y1="44" x2="660" y2="365"/>
+      <line x1="566" y1="369" x2="682" y2="369"/>
+      <line x1="549" y1="369" x2="560" y2="369"/>
+      <line x1="563" y1="369" x2="563" y2="518"/>
+      <line x1="563" y1="584" x2="563" y2="617"/>
+      <line x1="563" y1="684" x2="563" y2="966"/>
+      <line x1="563" y1="602" x2="788" y2="602"/>
+      <line x1="566" y1="858" x2="605" y2="858"/>
+      <line x1="747" y1="858" x2="788" y2="858"/>
+    </g>
+    <line x1="230" y1="368" x2="466" y2="368" stroke-width="10"/>
+  </g>
+
+  <g id="windows" fill="#d9dcd5" stroke="#555650" stroke-width="2">
+    <rect x="308" y="965" width="251" height="10"/>
+    <line x1="310" y1="969" x2="558" y2="969"/>
+    <line x1="434" y1="965" x2="434" y2="975"/>
+    <rect x="569" y="965" width="214" height="10"/>
+    <line x1="570" y1="969" x2="782" y2="969"/>
+    <line x1="672" y1="965" x2="672" y2="975"/>
+  </g>
+
+  <g id="doors" fill="none" stroke="#a59b7d" stroke-width="2">
+    <line x1="452" y1="344" x2="396" y2="344"/>
+    <path d="M396 344A56 56 0 0 1 452 288"/>
+    <line x1="452" y1="393" x2="405" y2="393"/>
+    <path d="M405 393A47 47 0 0 0 452 440"/>
+    <line x1="562" y1="578" x2="619" y2="578"/>
+    <path d="M619 578A57 57 0 0 0 562 521"/>
+    <line x1="563" y1="624" x2="619" y2="624"/>
+    <path d="M619 624A57 57 0 0 1 563 681"/>
+    <line x1="312" y1="541" x2="312" y2="596"/>
+    <path d="M312 596A55 55 0 0 0 367 541"/>
+    <line x1="311" y1="539" x2="367" y2="539"/>
+  </g>
+
+  <g id="kitchen-fixtures" stroke="#8b897c" stroke-width="2">
+    <rect x="484" y="57" width="138" height="38" fill="#efeee2"/>
+    <rect x="488" y="62" width="33" height="28" rx="2" fill="#faf9ed"/>
+    <circle cx="496" cy="74" r="6" fill="none"/>
+    <line x1="508" y1="70" x2="508" y2="82"/>
+    <rect x="520" y="62" width="37" height="26" fill="#e9dba7" stroke="none"/>
+    <ellipse cx="520" cy="74" rx="7" ry="8" fill="#77786f" stroke="none"/>
+    <rect x="548" y="62" width="22" height="9" fill="#d9cda1" stroke="none"/>
+    <rect x="554" y="73" width="11" height="4" fill="#77786f" stroke="none"/>
+    <rect x="579" y="61" width="38" height="28" fill="#f0eee4"/>
+    <g fill="#77786f" stroke="none">
+      <circle cx="589" cy="70" r="3"/>
+      <circle cx="605" cy="70" r="3"/>
+    </g>
+    <rect x="509" y="151" width="50" height="7" fill="#d8d9cd"/>
+    <rect x="563" y="151" width="46" height="7" fill="#d8d9cd"/>
+  </g>
+
+  <g id="bedroom-a-furniture" stroke="#898577" stroke-width="2">
+    <rect x="235" y="197" width="136" height="120" rx="3" fill="#716451"/>
+    <rect x="238" y="199" width="39" height="117" fill="#e9e5d8"/>
+    <rect x="318" y="198" width="37" height="119" fill="#e7e3d8"/>
+    <polygon points="245 204 255 204 273 248 264 263 253 251" fill="#c5b68d" stroke="none"/>
+    <polygon points="243 309 254 309 273 268 264 257" fill="#c5b68d" stroke="none"/>
+    <rect x="242" y="253" width="11" height="12" fill="#a9c5c7" stroke="none"/>
+    <rect x="323" y="246" width="22" height="22" fill="#34372c" stroke="none"/>
+    <circle cx="330" cy="253" r="4" fill="#f4f1d9" stroke="none"/>
+    <circle cx="339" cy="260" r="4" fill="#f4f1d9" stroke="none"/>
+  </g>
+
+  <g id="bedroom-b-furniture" stroke="#898577" stroke-width="2">
+    <rect x="648" y="420" width="133" height="118" rx="3" fill="#716451"/>
+    <rect x="663" y="419" width="41" height="121" fill="#e8e5d9"/>
+    <rect x="743" y="420" width="37" height="118" fill="#e9e5d8"/>
+    <polygon points="750 426 760 426 775 467 767 483 756 469" fill="#c5b68d" stroke="none"/>
+    <polygon points="748 518 760 518 776 481 767 473" fill="#c5b68d" stroke="none"/>
+    <rect x="671" y="467" width="24" height="24" fill="#34372c" stroke="none"/>
+    <circle cx="678" cy="483" r="5" fill="#f5f0d9" stroke="none"/>
+    <circle cx="688" cy="475" r="3" fill="#f5f0d9" stroke="none"/>
+    <rect x="756" y="475" width="14" height="10" fill="#a9c5c7" stroke="none"/>
+    <rect x="756" y="645" width="26" height="32" fill="#b7b36f" stroke="#6e6d46"/>
+    <circle cx="769" cy="660" r="11" fill="#e5df9c" stroke="#77784d"/>
+    <circle cx="769" cy="660" r="6" fill="#8b8d57" stroke="none"/>
+    <rect x="756" y="799" width="26" height="32" fill="#b7b36f" stroke="#6e6d46"/>
+    <circle cx="769" cy="814" r="11" fill="#e5df9c" stroke="#77784d"/>
+    <circle cx="769" cy="814" r="6" fill="#8b8d57" stroke="none"/>
+  </g>
+
+  <g id="bedroom-c-furniture" stroke="#898577" stroke-width="2">
+    <rect x="648" y="677" width="133" height="121" rx="3" fill="#716451"/>
+    <rect x="663" y="677" width="41" height="119" fill="#e8e5d9"/>
+    <rect x="743" y="678" width="37" height="118" fill="#e9e5d8"/>
+    <polygon points="750 684 760 684 775 725 767 741 756 727" fill="#c5b68d" stroke="none"/>
+    <polygon points="748 775 760 775 776 738 767 729" fill="#c5b68d" stroke="none"/>
+    <rect x="671" y="725" width="24" height="24" fill="#34372c" stroke="none"/>
+    <circle cx="678" cy="741" r="5" fill="#f5f0d9" stroke="none"/>
+    <circle cx="688" cy="733" r="3" fill="#f5f0d9" stroke="none"/>
+    <rect x="756" y="796" width="26" height="32" fill="#b7b36f" stroke="#6e6d46"/>
+    <circle cx="769" cy="811" r="11" fill="#e5df9c" stroke="#77784d"/>
+    <circle cx="769" cy="811" r="6" fill="#8b8d57" stroke="none"/>
+  </g>
+
+  <g id="dining-furniture" stroke="#878475" stroke-width="2">
+    <g fill="#d3d0bc">
+      <rect x="579" y="202" width="33" height="30"/>
+      <rect x="579" y="289" width="33" height="28"/>
+      <rect x="542" y="240" width="28" height="33"/>
+      <rect x="626" y="240" width="27" height="33"/>
+    </g>
+    <g fill="#e9e6d5" stroke="none">
+      <rect x="583" y="211" width="26" height="16"/>
+      <rect x="583" y="294" width="26" height="15"/>
+      <rect x="547" y="245" width="19" height="22"/>
+      <rect x="631" y="245" width="16" height="22"/>
+    </g>
+    <rect x="562" y="224" width="69" height="69" fill="#d3b16b"/>
+    <g fill="#eee9d8" stroke="#b6ae98" stroke-width="1">
+      <rect x="592" y="228" width="15" height="16"/>
+      <rect x="566" y="249" width="15" height="15"/>
+      <rect x="612" y="256" width="15" height="15"/>
+      <rect x="586" y="275" width="15" height="15"/>
+    </g>
+    <g fill="#9b978a" stroke="none">
+      <circle cx="599" cy="236" r="3"/>
+      <circle cx="573" cy="257" r="3"/>
+      <circle cx="620" cy="264" r="3"/>
+      <circle cx="593" cy="282" r="3"/>
+    </g>
+  </g>
+
+  <g id="bathroom-fixtures" fill="#f7f8f4" stroke="#a5a8a4" stroke-width="2">
+    <rect x="262" y="463" width="26" height="44" rx="3"/>
+    <rect x="357" y="479" width="75" height="29" rx="3"/>
+    <rect x="362" y="483" width="64" height="22" rx="2" fill="#e9ebe7"/>
+    <path d="M399 504V494Q399 486 409 486 417 486 417 493" fill="none" stroke="#c5c9c5"/>
+  </g>
+
+  <g id="kitchen-appliances" stroke="#999b8d" stroke-width="2">
+    <rect x="536" y="744" width="21" height="140" fill="#696c65"/>
+    <g stroke="#c5c9c0" stroke-width="4">
+      <line x1="542" y1="788" x2="552" y2="832"/>
+      <line x1="552" y1="788" x2="542" y2="832"/>
+    </g>
+    <g fill="#393e38" stroke="none">
+      <circle cx="547" cy="755" r="3"/>
+      <circle cx="547" cy="869" r="3"/>
+    </g>
+  </g>
+
+  <g id="living-room-furniture" stroke="#8c8879" stroke-width="2">
+    <rect x="322" y="721" width="79" height="181" rx="5" fill="#d8d5c9"/>
+    <rect x="330" y="726" width="49" height="69" rx="5" fill="#eeece2"/>
+    <rect x="332" y="795" width="46" height="40" rx="4" fill="#eeece2"/>
+    <rect x="331" y="835" width="48" height="62" rx="5" fill="#eeece2"/>
+    <path d="M327 733 343 736 337 751 329 752M330 771 344 761 343 753 331 749" fill="#c2beb0"/>
+    <path d="M332 887 343 870 343 859 363 859 364 876 348 877" fill="#c2beb0"/>
+    <rect x="398" y="765" width="65" height="89" rx="4" fill="#c9a66a"/>
+    <rect x="418" y="783" width="27" height="23" fill="#eee9d6" stroke="#b9b09b"/>
+    <path d="M426 811 435 810 438 824 445 831 440 839 430 835 425 824Z" fill="#4f4e43" stroke="none"/>
+    <circle cx="422" cy="833" r="3" fill="#e7dfc1" stroke="none"/>
+  </g>
+
+  <g id="room-labels" font-family="Arial, 'Noto Sans CJK SC', sans-serif" font-size="21" fill="#4c4d3c" text-anchor="middle">
+    <text x="342" y="99">阳台A</text>
+    <text x="342" y="123">4.2㎡</text>
+    <text x="557" y="117">厨房</text>
+    <text x="557" y="141">3.8㎡</text>
+    <text x="405" y="255">卧室A</text>
+    <text x="405" y="279">8.8㎡</text>
+    <text x="504" y="257">餐厅</text>
+    <text x="504" y="281">8.1㎡</text>
+    <text x="725" y="311">阳台B</text>
+    <text x="725" y="335">2.4㎡</text>
+    <text x="340" y="438">卫生间</text>
+    <text x="340" y="463">6.0㎡</text>
+    <text x="607" y="479">卧室B</text>
+    <text x="607" y="503">9.8㎡</text>
+    <text x="419" y="647">客厅</text>
+    <text x="419" y="671">24.1㎡</text>
+    <text x="673" y="646">卧室C</text>
+    <text x="673" y="670">10.8㎡</text>
+    <text x="674" y="908">阳台C</text>
+    <text x="674" y="932">4.4㎡</text>
+  </g>
+</svg>
+</g></g>
+</svg>

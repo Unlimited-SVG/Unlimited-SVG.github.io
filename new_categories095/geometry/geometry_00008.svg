@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="605" height="220" viewBox="0 0 605 220">
+  <defs>
+    <linearGradient id="paperFace" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fcfcfb"/>
+    </linearGradient>
+    <linearGradient id="sideFace" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#fdfdfc"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <g id="leftLines" fill="none">
+      <path d="M32 90L85 37H237V137L183 190H32Z"/>
+      <path d="M32 90H183L237 37M183 90V190"/>
+      <path d="M82.5 190V90L135.5 37M133 190V90L186 37"/>
+      <path d="M32 139.5H183L237 86"/>
+      <path d="M50 72H201V172M68 54.5H219V154.5"/>
+    </g>
+    <g id="rightLines" fill="none">
+      <path d="M364 190V90L382 72H433V87H500V54L518 36H569.5V137L515 190Z"/>
+      <path d="M364 90H415L433 72M415 90V190"/>
+      <path d="M364 139.5H515V190"/>
+      <path d="M415 139.5L433 122V87M465 190V139.5L500 105"/>
+      <path d="M433 87H500M433 122H533L552 104.5"/>
+      <path d="M450 105H500"/>
+      <path d="M515 139.5L552 104.5"/>
+      <path d="M533 122V172M552 54V154.5"/>
+      <path d="M500 105V54H552L569.5 36"/>
+      <path d="M500 105H552L569.5 87"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <path fill="#ffffff" d="M0 0H605V220H0Z"/>
+  </g>
+
+  <g id="left-block-faces">
+    <path fill="url(#paperFace)" d="M32 90L85 37H237L183 90Z"/>
+    <path fill="url(#sideFace)" d="M183 90L237 37V137L183 190Z"/>
+    <path fill="url(#paperFace)" d="M32 90H183V190H32Z"/>
+  </g>
+
+  <g id="left-block-details" stroke-linejoin="miter" stroke-linecap="square">
+    <use href="#leftLines" stroke="#858681" stroke-width="4.8" opacity="0.12"/>
+    <use href="#leftLines" stroke="#292b28" stroke-width="2.7"/>
+  </g>
+
+  <g id="right-block-faces">
+    <path fill="url(#paperFace)" d="M415 139.5L433 122V87H500V105H552L515 139.5Z"/>
+    <path fill="url(#sideFace)" d="M515 139.5L552 104.5V54L569.5 36V137L515 190Z"/>
+    <path fill="url(#paperFace)" d="M364 139.5H515V190H364Z"/>
+    <path fill="url(#paperFace)" d="M364 90L382 72H433L415 90Z"/>
+    <path fill="url(#sideFace)" d="M415 90L433 72V122L415 139.5Z"/>
+    <path fill="url(#paperFace)" d="M364 90H415V139.5H364Z"/>
+    <path fill="url(#paperFace)" d="M500 54L518 36H569.5L552 54Z"/>
+    <path fill="url(#paperFace)" d="M500 54H552V105H500Z"/>
+  </g>
+
+  <g id="right-block-details" stroke-linejoin="miter" stroke-linecap="square">
+    <use href="#rightLines" stroke="#858681" stroke-width="4.8" opacity="0.12"/>
+    <use href="#rightLines" stroke="#292b28" stroke-width="2.7"/>
+  </g>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="419" viewBox="0 0 630 419">
+  <defs>
+    <radialGradient id="ocean" cx="25%" cy="38%" r="82%">
+      <stop offset="0" stop-color="#e4faff"/>
+      <stop offset=".25" stop-color="#b9edf7"/>
+      <stop offset=".53" stop-color="#6cc5df"/>
+      <stop offset=".78" stop-color="#2a9abd"/>
+      <stop offset="1" stop-color="#087292"/>
+    </radialGradient>
+    <linearGradient id="oceanDepth" x1="232" y1="200" x2="491" y2="213" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".18"/>
+      <stop offset=".45" stop-color="#c5edf2" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#006e9a" stop-opacity=".25"/>
+    </linearGradient>
+    <radialGradient id="polarLight" cx=".27" cy=".1" r=".74">
+      <stop stop-color="#f4fcfd" stop-opacity=".65"/>
+      <stop offset=".55" stop-color="#e5f9fa" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="northLand" x1="258" y1="132" x2="334" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b9cfb1"/>
+      <stop offset=".28" stop-color="#b9cdb5"/>
+      <stop offset=".56" stop-color="#cfb88b"/>
+      <stop offset=".8" stop-color="#a9bc8f"/>
+      <stop offset="1" stop-color="#739c87"/>
+    </linearGradient>
+    <linearGradient id="southLand" x1="361" y1="193" x2="427" y2="298" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#80a88a"/>
+      <stop offset=".35" stop-color="#88aa8e"/>
+      <stop offset=".64" stop-color="#94ac90"/>
+      <stop offset="1" stop-color="#bcba98"/>
+    </linearGradient>
+    <linearGradient id="landLight" x1="237" y1="145" x2="455" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f9faf0" stop-opacity=".75"/>
+      <stop offset=".4" stop-color="#e4ead5" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#69aaa3" stop-opacity=".03"/>
+    </linearGradient>
+    <clipPath id="globeClip">
+      <path d="M490 208C490 279 432 336 361 336C290 336 232 279 232 208C232 137 290 80 361 80C432 80 490 137 490 208Z"/>
+    </clipPath>
+    <marker id="arrow" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L9 3.5L0 7L1.6 3.5Z" fill="#ffe22d"/>
+    </marker>
+  </defs>
+
+  <g id="background">
+    <path fill="#000" d="M0 0H630V419H0Z"/>
+  </g>
+
+  <g id="axis">
+    <path d="M264 41L462 377" stroke="#d4d4d4" stroke-width="1.2" fill="none"/>
+  </g>
+
+  <g id="globe">
+    <path d="M490 208C490 279 432 336 361 336C290 336 232 279 232 208C232 137 290 80 361 80C432 80 490 137 490 208Z" fill="url(#ocean)"/>
+    <g id="geography" clip-path="url(#globeClip)">
+      <path d="M263 148L268 139L278 137L280 131L291 133L296 128L303 133L309 128L314 131L314 138L321 143L317 151L322 157L316 162L312 160L308 165L310 171L303 175L303 183L309 189L305 194L292 194L288 189L281 188L277 178L269 174L265 162L260 157Z" fill="url(#northLand)" opacity=".8"/>
+      <path d="M251 147L257 142L260 149L258 157L262 164L267 168L269 179L279 190L278 194L270 185L266 175L261 171L257 160Z" fill="#d8bc8c" opacity=".69"/>
+      <path d="M261 152L265 151L269 161L269 169L275 177L278 189L273 185L268 177L265 170Z" fill="#cda46a" opacity=".66"/>
+      <path d="M275 148L280 154L278 162L283 166L283 176L288 183L294 188L288 189L280 178L277 169L274 162Z" fill="#d4b980" opacity=".55"/>
+      <path d="M285 140L291 143L293 139L299 141L302 146L307 145L311 150L307 157L299 157L296 166L289 164L284 159L281 152Z" fill="#a8c6ae" opacity=".65"/>
+      <path d="M306 130L310 135L317 134L321 140L317 146L319 149L314 154L310 150L308 144L303 140Z" fill="#d0d2b8" opacity=".7"/>
+      <path d="M292 116L296 111L302 111L308 106L315 108L316 114L310 116L311 121L305 126L300 121L294 125Z" fill="#c4d9c7" opacity=".5"/>
+      <path d="M318 100L326 97L333 99L336 105L331 109L325 107L321 111L317 107Z" fill="#c9dbce" opacity=".36"/>
+      <path d="M311 171L316 169L320 172L319 180L326 182L329 188L335 187L341 191L344 195L339 196L335 191L329 194L323 190L317 187L311 180L307 178Z" fill="#82a994" opacity=".82"/>
+      <path d="M299 174L304 167L312 164L315 167L309 174L308 182L302 183L297 180Z" fill="#9fdde9"/>
+      <path d="M334 182L342 183L349 187L347 190L339 187Z" fill="#91b39a" opacity=".8"/>
+      <path d="M350 193L354 190L362 188L369 191L378 189L384 184L393 186L400 181L409 184L417 181L424 184L432 180L440 182L443 190L440 200L443 209L438 218L436 230L429 237L429 247L421 253L421 264L426 273L426 281L436 290L438 295L432 302L425 307L420 301L415 291L409 284L405 273L404 261L399 252L397 243L387 239L381 234L374 231L368 224L362 216L359 206L355 203Z" fill="url(#southLand)" opacity=".84"/>
+      <path d="M358 193L366 195L368 203L365 209L372 216L374 227L382 234L389 237L389 242L381 237L373 233L367 227L362 220L360 211L355 201Z" fill="#b3b192" opacity=".67"/>
+      <path d="M372 194L381 190L388 193L395 189L403 191L409 186L418 189L426 185L435 187L434 197L438 207L432 214L424 213L417 220L409 216L401 219L395 213L386 214L380 207L373 210L369 203Z" fill="#729c83" opacity=".48"/>
+      <path d="M381 197L389 199L393 196L402 202L411 197L418 200L422 208L418 218L409 221L406 231L398 231L392 223L385 222L383 212Z" fill="#86b69a" opacity=".56"/>
+      <path d="M397 241L404 240L408 247L411 254L415 261L417 273L421 281L425 287L423 297L418 293L414 284L409 280L408 266L402 257Z" fill="#b6b391" opacity=".61"/>
+      <path d="M417 230L424 224L431 224L430 235L425 243L420 249L414 249L411 243Z" fill="#9db19b" opacity=".64"/>
+      <path d="M426 288L432 291L435 296L429 303L427 302L430 297L424 295Z" fill="#c4c0a9" opacity=".74"/>
+      <path d="M392 187L394 194L390 201L392 207L397 211L395 216M405 187L402 195L407 204L403 213L407 222M421 190L418 195L424 204L421 213M366 205L369 212L370 219L377 226L383 233M403 244L406 256L412 267L414 280L423 293" fill="none" stroke="#c7c9a8" stroke-opacity=".24" stroke-width="2"/>
+      <path d="M276 145L278 155L273 159M287 135L287 143L294 147M305 138L301 152L304 159M292 170L293 179L300 187" fill="none" stroke="#ebdcba" stroke-opacity=".45" stroke-width="2"/>
+      <path d="M414 89L421 94L421 100L427 102L430 109L439 112L443 121L451 124L461 132L469 138L468 146L461 144L456 137L448 137L442 132L434 134L429 127L426 119L420 114L416 106L411 101Z" fill="#8a9987" opacity=".63"/>
+      <path d="M429 104L436 110L438 117L446 120L450 129L461 134L466 142L457 136L450 135L443 129L438 128L431 116Z" fill="#b3aa8a" opacity=".52"/>
+      <path d="M276 110C288 106 293 101 306 101C315 97 322 92 335 94L331 99L317 103L307 109L294 112L282 118Z" fill="#e6f4ef" opacity=".47"/>
+      <path d="M244 181C252 166 252 151 266 140L278 129L291 126L297 132L285 139L277 146L267 148L262 163L258 179L252 186Z" fill="#f3fcfa" opacity=".31"/>
+      <path d="M255 220C265 215 281 218 286 226C279 229 270 227 263 232L248 239L243 234Z" fill="#e0f8fa" opacity=".12"/>
+      <path d="M305 260C316 253 329 251 335 256C324 263 315 270 303 271L287 275Z" fill="#def5f6" opacity=".1"/>
+      <path d="M438 269L445 269L449 264L453 266L449 274L444 276L440 281L438 277Z" fill="#afc0b3" opacity=".42"/>
+      <path d="M232 80H491V337H232Z" fill="url(#landLight)"/>
+      <path d="M232 80H491V337H232Z" fill="url(#polarLight)"/>
+      <path d="M232 80H491V337H232Z" fill="url(#oceanDepth)"/>
+    </g>
+  </g>
+
+  <g id="latitude-lines" clip-path="url(#globeClip)" fill="none" stroke="#fafdf5" stroke-width="1.65" stroke-opacity=".94">
+    <path d="M240 141L358 77"/>
+    <path d="M226 215L426 99"/>
+    <path d="M244 278L477 143"/>
+    <path d="M283 323L492 204"/>
+    <path d="M349 341L475 269"/>
+  </g>
+
+  <g id="sunlight-rays" fill="none" stroke="#ffe22d" stroke-width="2.3" marker-end="url(#arrow)">
+    <path d="M106 81.5H357"/>
+    <path d="M106 98.5H294"/>
+    <path d="M106 120H265"/>
+    <path d="M106 145H246"/>
+    <path d="M106 176.5H234"/>
+    <path d="M107 208.5H233"/>
+    <path d="M107 240.5H236"/>
+    <path d="M107 271.5H248"/>
+    <path d="M107 295H265"/>
+    <path d="M107 318H294"/>
+    <path d="M107 333.5H357"/>
+  </g>
+
+  <g id="labels">
+    <g id="label-backgrounds" fill="#fff">
+      <path d="M53 191H107V232H53Z"/>
+      <path d="M273 60H296V82H273Z"/>
+      <path d="M363 60H463V78H363Z"/>
+      <path d="M429 81H552V105H429Z"/>
+      <path d="M480 128H544V160H480Z"/>
+      <path d="M493 196H571V239H493Z"/>
+      <path d="M481 265H548V312H481Z"/>
+      <path d="M435 333H450V351H435Z"/>
+      <path d="M280 398H453V419H280Z"/>
+    </g>
+    <g id="label-lettering" fill="#000" font-family="Arial, Helvetica, sans-serif" font-weight="400" text-anchor="middle">
+      <text x="80" y="224" font-size="40">F</text>
+      <text x="284" y="77" font-size="18">D</text>
+      <text x="413" y="74" font-size="16">C</text>
+      <text x="490" y="100" font-size="24">I</text>
+      <text x="510" y="149" font-size="24">B</text>
+      <text x="531" y="230" font-size="40">G</text>
+      <text x="514" y="298" font-size="40">E</text>
+      <text x="442.5" y="347" font-size="16">A</text>
+      <text x="366" y="415" font-size="18">H</text>
+    </g>
+  </g>
+</svg>

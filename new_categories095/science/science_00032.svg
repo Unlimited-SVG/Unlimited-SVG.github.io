@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="800" viewBox="0 0 836 800">
+  <defs>
+    <radialGradient id="sun">
+      <stop offset="0" stop-color="#fbf32b"/>
+      <stop offset=".68" stop-color="#faf12e"/>
+      <stop offset=".85" stop-color="#f9ef47" stop-opacity=".92"/>
+      <stop offset=".95" stop-color="#faf286" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fffbd5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2=".15" y2="1">
+      <stop stop-color="#79502b"/>
+      <stop offset=".48" stop-color="#614022"/>
+      <stop offset="1" stop-color="#472b16"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#5e9e42"/>
+      <stop offset=".48" stop-color="#7fba40"/>
+      <stop offset="1" stop-color="#a7d63b"/>
+    </linearGradient>
+    <linearGradient id="leafTop" x1="0" y1=".4" x2="1" y2=".3">
+      <stop stop-color="#58a047"/>
+      <stop offset=".55" stop-color="#89c83d"/>
+      <stop offset="1" stop-color="#a7d039"/>
+    </linearGradient>
+    <linearGradient id="leafLower" x1=".12" y1=".1" x2=".73" y2="1">
+      <stop stop-color="#62a047"/>
+      <stop offset=".6" stop-color="#8bc53d"/>
+      <stop offset="1" stop-color="#b4d43c"/>
+    </linearGradient>
+    <linearGradient id="bud" x1="0" y1=".5" x2="1" y2=".5">
+      <stop stop-color="#62a847"/>
+      <stop offset=".55" stop-color="#89c83e"/>
+      <stop offset="1" stop-color="#b4d43d"/>
+    </linearGradient>
+    <radialGradient id="dew" cx=".35" cy=".25" r=".8">
+      <stop stop-color="#f3f5b0" stop-opacity=".85"/>
+      <stop offset=".6" stop-color="#cee993" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#99cd60" stop-opacity=".1"/>
+    </radialGradient>
+    <radialGradient id="water" cx=".33" cy=".25" r=".75">
+      <stop stop-color="#b2faff"/>
+      <stop offset=".38" stop-color="#35d2f0"/>
+      <stop offset=".8" stop-color="#0ba9ce"/>
+      <stop offset="1" stop-color="#198b9f" stop-opacity=".45"/>
+    </radialGradient>
+    <g id="lightDiamond"><path d="M0-6 6 0 0 6-6 0Z" fill="#f8f82c"/></g>
+    <g id="drop"><ellipse rx="4.3" ry="3.7" fill="url(#water)"/></g>
+    <g id="stone"><ellipse rx="5.7" ry="6.1" fill="#888a82" opacity=".65"/></g>
+    <g id="grain"><circle r="3" fill="#322011" opacity=".55"/></g>
+  </defs>
+  <g id="background">
+    <path fill="#fff" d="M0 0H836V800H0Z"/>
+    <circle cx="163" cy="160" r="151" fill="url(#sun)"/>
+  </g>
+  <g id="sunlight">
+    <use href="#lightDiamond" x="315" y="168"/>
+    <use href="#lightDiamond" x="330" y="182"/>
+    <use href="#lightDiamond" x="344" y="195"/>
+    <use href="#lightDiamond" x="359" y="208"/>
+    <use href="#lightDiamond" x="374" y="221"/>
+    <use href="#lightDiamond" x="388" y="234"/>
+    <use href="#lightDiamond" x="402" y="247"/>
+    <use href="#lightDiamond" x="416" y="259" transform="translate(83 52) scale(.8)"/>
+    <use href="#lightDiamond" x="307" y="210"/>
+    <use href="#lightDiamond" x="322" y="223"/>
+    <use href="#lightDiamond" x="336" y="236"/>
+    <use href="#lightDiamond" x="351" y="249"/>
+    <use href="#lightDiamond" x="366" y="262"/>
+    <use href="#lightDiamond" x="380" y="276"/>
+    <use href="#lightDiamond" x="291" y="242"/>
+    <use href="#lightDiamond" x="305" y="255"/>
+    <use href="#lightDiamond" x="320" y="268"/>
+    <use href="#lightDiamond" x="334" y="282"/>
+    <use href="#lightDiamond" x="348" y="295"/>
+    <use href="#lightDiamond" x="363" y="308"/>
+    <use href="#lightDiamond" x="378" y="321"/>
+    <use href="#lightDiamond" x="267" y="267"/>
+    <use href="#lightDiamond" x="280" y="280"/>
+    <use href="#lightDiamond" x="295" y="293"/>
+    <use href="#lightDiamond" x="310" y="306"/>
+    <use href="#lightDiamond" x="325" y="319"/>
+    <use href="#lightDiamond" x="339" y="332"/>
+    <use href="#lightDiamond" x="353" y="345"/>
+    <use href="#lightDiamond" x="366" y="359" transform="translate(73 72) scale(.8)"/>
+    <use href="#lightDiamond" x="233" y="293"/>
+    <use href="#lightDiamond" x="248" y="305"/>
+    <use href="#lightDiamond" x="263" y="318"/>
+    <use href="#lightDiamond" x="277" y="331"/>
+    <use href="#lightDiamond" x="291" y="344"/>
+    <use href="#lightDiamond" x="305" y="357"/>
+    <use href="#lightDiamond" x="320" y="370"/>
+    <use href="#lightDiamond" x="334" y="383" transform="translate(67 77) scale(.8)"/>
+  </g>
+  <g id="plant">
+    <path d="M509 608C512 555 513 514 510 472C509 424 504 383 491 343C477 309 466 278 458 235C452 207 448 177 444 150L449 150C453 182 458 207 464 233C474 278 486 303 500 339C517 381 523 427 526 473L533 608Z" fill="url(#stem)"/>
+    <path d="M466 271C479 263 491 248 500 232" fill="none" stroke="#83bd42" stroke-width="4"/>
+    <path d="M499 357C479 351 459 344 442 333" fill="none" stroke="#8bc343" stroke-width="4"/>
+    <path d="M516 473C515 439 523 411 540 390" fill="none" stroke="#79b740" stroke-width="6" stroke-linecap="round"/>
+    <path d="M447 157C431 146 420 133 419 114C418 92 436 62 458 54C461 84 461 113 458 133C456 145 453 153 447 157Z" fill="url(#bud)"/>
+    <path d="M448 155C440 137 434 119 439 97C443 82 450 68 458 54C448 91 446 121 448 155Z" fill="#88bd37" opacity=".55"/>
+    <path d="M499 244C481 236 485 213 499 198C516 181 541 177 562 177C592 177 615 185 639 201C617 197 599 201 581 210C548 229 516 248 499 244Z" fill="url(#leafTop)"/>
+    <path d="M499 243C518 216 548 196 581 190C600 188 617 193 639 201C617 197 599 201 581 210C550 228 518 247 499 243Z" fill="#9bcd36" opacity=".45"/>
+    <path d="M310 377C320 355 321 331 336 311C352 289 376 281 397 281C428 281 449 305 452 336C447 351 426 358 407 358C387 359 368 353 349 354C332 354 321 365 310 377Z" fill="url(#leafLower)"/>
+    <path d="M312 375C337 330 362 313 388 313C413 312 435 321 452 336C449 308 429 283 401 281C371 278 347 297 335 311C321 330 320 355 312 375Z" fill="#5c9b43" opacity=".32"/>
+    <path d="M321 350C345 328 370 316 393 316" fill="none" stroke="#96c94b" stroke-width="2" opacity=".35"/>
+    <path d="M525 413C539 375 565 346 599 322C608 315 615 312 621 306C628 319 613 334 601 344C569 372 539 393 525 413Z" fill="url(#bud)"/>
+    <path d="M526 410C552 379 588 349 621 310C611 340 552 379 526 410Z" fill="#98ce37" opacity=".4"/>
+  </g>
+  <g id="leaf-reflections">
+    <ellipse cx="387" cy="325" rx="12" ry="5.5" fill="url(#dew)"/>
+    <ellipse cx="387" cy="324" rx="8" ry="3.6" fill="#eaf1ae" opacity=".53"/>
+    <ellipse cx="345" cy="339" rx="8" ry="4.8" transform="rotate(-27 345 339)" fill="url(#dew)"/>
+    <ellipse cx="560" cy="186" rx="8" ry="3.4" fill="url(#dew)"/>
+    <ellipse cx="560" cy="185" rx="4.8" ry="2" fill="#e1ec9e" opacity=".7"/>
+  </g>
+  <g id="ground">
+    <path d="M0 621C79 618 141 614 211 606C288 598 353 593 400 596C455 598 477 604 530 605L836 604V800H0Z" fill="url(#soil)"/>
+  </g>
+  <g id="roots" fill="none" stroke-linecap="round">
+    <path d="M510 605C510 627 502 649 494 666C477 701 467 733 457 756C447 778 424 791 418 803M527 606C520 632 518 656 523 680C529 709 544 735 566 755C578 771 575 789 584 802" stroke="#3d2918" stroke-width="9"/>
+    <path d="M516 611C518 634 517 657 510 682C505 710 500 739 498 766L493 799" stroke="#402a17" stroke-width="7"/>
+    <path d="M513 624C495 646 476 659 452 680C430 696 412 699 394 699M522 623C541 640 557 651 578 658C596 665 607 680 621 692M519 637C535 666 546 687 559 702C573 718 595 733 619 738M508 639C482 650 467 658 445 662M511 656C487 674 482 688 466 701C449 714 428 720 416 733M523 665C534 685 552 694 565 700M510 678C496 690 489 708 479 719C466 734 454 737 446 746M518 693C510 722 509 747 517 768C521 780 532 791 537 800" stroke="#422c19" stroke-width="3.2"/>
+    <path d="M510 608C498 626 483 640 472 652C459 664 450 674 436 680M501 632C481 646 465 653 447 655M481 650C472 669 467 680 451 689M482 660C465 661 453 668 438 669M518 624C541 628 567 628 586 638M533 633C548 653 562 669 578 678M550 650C567 655 581 660 594 667M571 663C578 680 584 693 595 704M585 679C602 685 616 690 629 699C645 709 666 718 684 724M595 690C600 709 610 720 624 731M622 699C632 714 645 729 658 739M520 649C543 666 550 679 550 691M532 674C540 695 535 709 541 725M546 693C557 695 568 704 576 714M555 708C558 724 568 739 582 748M569 725C588 730 601 742 611 754M530 710C530 734 540 746 548 760M540 741C535 758 541 775 553 789M555 751C570 754 587 764 598 778M510 700C487 716 475 718 459 724M492 714C478 737 470 755 452 765M480 734C461 745 443 747 429 758M467 750C457 776 448 788 435 800M456 766C443 770 430 779 419 789M517 721C523 742 520 760 523 779M511 745C506 763 510 783 505 800M496 751C479 768 475 786 467 800M492 773C482 782 475 790 460 795M501 659C482 681 456 684 437 692M476 680C460 682 445 686 432 686M471 694C450 700 434 707 416 707M459 708C443 730 423 738 403 742M444 724C424 727 408 724 395 719M452 716C448 735 436 750 423 764M424 740C416 759 406 770 391 779M438 746C418 751 399 753 383 751M458 737C445 756 442 775 433 789M490 699C477 707 469 717 463 731M499 684C496 708 491 723 479 737M498 718C490 735 490 750 479 763M481 755C466 761 455 779 449 791M486 777C491 785 492 795 488 800M518 757C513 775 516 790 521 800M521 776C535 785 541 791 548 800" stroke="#4b301b" stroke-width="1.5" opacity=".8"/>
+    <path d="M498 667C473 671 451 675 427 670M473 683C454 691 428 693 410 690M467 720C449 725 437 741 432 756M532 687C540 713 554 731 574 738M574 738C590 740 607 745 620 757M487 744C482 764 480 785 479 800M524 701C520 730 529 754 541 770M449 765C425 775 409 785 404 800" stroke="#694125" stroke-width="1.2" opacity=".65"/>
+  </g>
+  <g id="soil-particles">
+    <use href="#stone" x="592" y="701" transform="translate(118 140) scale(.8)"/>
+    <use href="#stone" x="640" y="720"/>
+    <use href="#stone" x="655" y="699"/>
+    <use href="#stone" x="614" y="695" transform="translate(123 139) scale(.8)"/>
+    <use href="#stone" x="694" y="747" transform="translate(-139 -149) scale(1.2)"/>
+    <use href="#stone" x="709" y="730"/>
+    <use href="#stone" x="751" y="737" transform="translate(150 147) scale(.8)"/>
+    <use href="#stone" x="771" y="708"/>
+    <use href="#stone" x="779" y="718" transform="translate(156 144) scale(.8)"/>
+    <use href="#stone" x="759" y="728" transform="translate(152 146) scale(.8)"/>
+    <use href="#stone" x="760" y="742" transform="translate(228 223) scale(.7)"/>
+    <use href="#stone" x="735" y="724" transform="translate(294 290) scale(.6)"/>
+    <use href="#stone" x="726" y="747" transform="translate(145 149) scale(.8)"/>
+    <use href="#grain" x="674" y="715"/>
+    <use href="#grain" x="685" y="730" transform="translate(-137 -146) scale(1.2)"/>
+    <use href="#grain" x="657" y="737"/>
+    <use href="#grain" x="650" y="680"/>
+    <use href="#grain" x="670" y="682"/>
+    <use href="#grain" x="680" y="680" transform="translate(204 204) scale(.7)"/>
+    <use href="#grain" x="708" y="681" transform="translate(-212 -204) scale(1.3)"/>
+    <use href="#grain" x="719" y="695"/>
+    <use href="#grain" x="700" y="703"/>
+    <use href="#grain" x="731" y="708"/>
+    <use href="#grain" x="745" y="695"/>
+    <use href="#grain" x="757" y="685"/>
+    <use href="#grain" x="770" y="692" transform="translate(154 138) scale(.8)"/>
+    <use href="#grain" x="736" y="716"/>
+    <use href="#grain" x="731" y="733"/>
+    <use href="#grain" x="744" y="751"/>
+    <use href="#grain" x="783" y="740"/>
+    <use href="#grain" x="712" y="741"/>
+    <circle cx="797" cy="743" r="2" fill="#a78f57" opacity=".5"/>
+    <circle cx="700" cy="722" r="2" fill="#a78f57" opacity=".4"/>
+    <circle cx="747" cy="707" r="2.2" fill="#a78f57" opacity=".4"/>
+  </g>
+  <g id="root-water">
+    <use href="#drop" x="520" y="672"/>
+    <use href="#drop" x="468" y="675"/>
+    <use href="#drop" x="465" y="685"/>
+    <use href="#drop" x="489" y="686"/>
+    <use href="#drop" x="502" y="683"/>
+    <use href="#drop" x="443" y="689"/>
+    <use href="#drop" x="426" y="702"/>
+    <use href="#drop" x="414" y="705"/>
+    <use href="#drop" x="443" y="701"/>
+    <use href="#drop" x="459" y="709"/>
+    <use href="#drop" x="470" y="700"/>
+    <use href="#drop" x="485" y="702"/>
+    <use href="#drop" x="499" y="694"/>
+    <use href="#drop" x="528" y="692"/>
+    <use href="#drop" x="524" y="706"/>
+    <use href="#drop" x="513" y="705"/>
+    <use href="#drop" x="508" y="714"/>
+    <use href="#drop" x="496" y="711"/>
+    <use href="#drop" x="483" y="710"/>
+    <use href="#drop" x="475" y="720"/>
+    <use href="#drop" x="467" y="727"/>
+    <use href="#drop" x="473" y="735"/>
+    <use href="#drop" x="494" y="722"/>
+    <use href="#drop" x="507" y="727"/>
+    <use href="#drop" x="521" y="719"/>
+    <use href="#drop" x="532" y="715"/>
+    <use href="#drop" x="551" y="710"/>
+    <use href="#drop" x="560" y="724"/>
+    <use href="#drop" x="553" y="738"/>
+    <use href="#drop" x="534" y="725"/>
+    <use href="#drop" x="522" y="735"/>
+    <use href="#drop" x="513" y="741"/>
+    <use href="#drop" x="489" y="741"/>
+    <use href="#drop" x="479" y="751"/>
+    <use href="#drop" x="458" y="742"/>
+    <use href="#drop" x="444" y="747"/>
+    <use href="#drop" x="440" y="734"/>
+    <use href="#drop" x="443" y="720"/>
+    <use href="#drop" x="428" y="720"/>
+    <use href="#drop" x="414" y="727"/>
+    <use href="#drop" x="413" y="713"/>
+    <use href="#drop" x="401" y="721"/>
+    <use href="#drop" x="389" y="736"/>
+    <use href="#drop" x="407" y="736"/>
+    <use href="#drop" x="424" y="736"/>
+    <use href="#drop" x="420" y="746"/>
+    <use href="#drop" x="396" y="745"/>
+    <use href="#drop" x="378" y="750"/>
+    <use href="#drop" x="391" y="759"/>
+    <use href="#drop" x="402" y="767"/>
+    <use href="#drop" x="407" y="754"/>
+    <use href="#drop" x="427" y="762"/>
+    <use href="#drop" x="435" y="768"/>
+    <use href="#drop" x="424" y="775"/>
+    <use href="#drop" x="416" y="778"/>
+    <use href="#drop" x="442" y="780"/>
+    <use href="#drop" x="455" y="774"/>
+    <use href="#drop" x="463" y="768"/>
+    <use href="#drop" x="457" y="758"/>
+    <use href="#drop" x="477" y="766"/>
+    <use href="#drop" x="488" y="757"/>
+    <use href="#drop" x="497" y="771"/>
+    <use href="#drop" x="489" y="782"/>
+    <use href="#drop" x="477" y="779"/>
+    <use href="#drop" x="470" y="789"/>
+    <use href="#drop" x="453" y="793"/>
+    <use href="#drop" x="435" y="789"/>
+    <use href="#drop" x="418" y="797"/>
+    <use href="#drop" x="407" y="785"/>
+    <use href="#drop" x="386" y="784"/>
+    <use href="#drop" x="388" y="774"/>
+    <use href="#drop" x="402" y="798"/>
+    <use href="#drop" x="513" y="758"/>
+    <use href="#drop" x="515" y="770"/>
+    <use href="#drop" x="506" y="783"/>
+    <use href="#drop" x="521" y="789"/>
+    <use href="#drop" x="518" y="800"/>
+    <use href="#drop" x="504" y="797"/>
+    <use href="#drop" x="535" y="743"/>
+    <use href="#drop" x="539" y="760"/>
+    <use href="#drop" x="538" y="775"/>
+    <use href="#drop" x="530" y="781"/>
+    <use href="#drop" x="541" y="787"/>
+    <use href="#drop" x="552" y="764"/>
+    <use href="#drop" x="568" y="759"/>
+    <use href="#drop" x="571" y="746"/>
+    <use href="#drop" x="589" y="767"/>
+    <use href="#drop" x="566" y="775"/>
+    <use href="#drop" x="561" y="782"/>
+    <use href="#drop" x="559" y="793"/>
+    <use href="#drop" x="539" y="798"/>
+  </g>
+  <g id="annotation-arrows" fill="#050505">
+    <path d="M539 499 606 501 606 493 626 506 605 518 606 510 539 509Z"/>
+    <path d="M216 330 275 359 279 352 290 374 267 375 271 368 212 339Z"/>
+    <path d="M616 175 651 116 644 112 664 104 664 127 657 123 624 180Z"/>
+    <path d="M721 359 655 357 655 350 635 362 655 374 655 366 721 369Z"/>
+    <path d="M324 643H402V634L427 648 402 663V654H324Z"/>
+    <path d="M650 674 670 662 670 669 737 669V679H670V686Z"/>
+  </g>
+  <g id="annotation-labels" fill="#000" font-family="Arial, Helvetica, sans-serif" font-weight="400">
+    <text x="201" y="414" font-size="38">B</text>
+    <text x="646" y="88" font-size="40">C</text>
+    <text x="683" y="409" font-size="40">D</text>
+    <text x="672" y="515" font-size="50">A</text>
+    <path d="M632 614H824V658H632Z" fill="#fff"/>
+    <text x="713" y="650" font-size="44">E</text>
+    <path d="M206 664H381V742H206Z" fill="#fff"/>
+    <text x="261" y="730" font-size="82">G</text>
+    <path d="M619 751H835V800H619Z" fill="#fff"/>
+    <text x="710" y="792" font-size="48">F</text>
+  </g>
+</svg>

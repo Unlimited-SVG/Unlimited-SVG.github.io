@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1098" height="381" viewBox="0 0 1098 381">
+  <defs>
+    <linearGradient id="panel-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a5a5a5"/>
+      <stop offset=".16" stop-color="#e6e6e6"/>
+      <stop offset=".72" stop-color="#e0e0e0"/>
+      <stop offset="1" stop-color="#bcbcbc"/>
+    </linearGradient>
+    <linearGradient id="embedding-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8e1f3"/>
+      <stop offset="1" stop-color="#98bdd9"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-15%" y="-20%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="1"/>
+    </filter>
+    <marker id="arrowhead" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 5 2.5 0 5Z" fill="#111"/>
+    </marker>
+    <g id="attention-cell">
+      <path d="M1 1H23V11H1Z" fill="#777" opacity=".3" filter="url(#soft-shadow)" transform="translate(1 1)"/>
+      <path d="M0 0H22V10H0Z" fill="#818181" stroke="#333" stroke-width=".8"/>
+    </g>
+    <g id="prefix-cell">
+      <path d="M1 1H23V11H1Z" fill="#555" opacity=".3" filter="url(#soft-shadow)" transform="translate(1 1)"/>
+      <path d="M0 0H22V10H0Z" fill="#337fb4" stroke="#173749" stroke-width=".8"/>
+    </g>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0H1098V381H0Z" fill="#fff"/>
+  </g>
+
+  <g id="network-boundaries" fill="none">
+    <rect x="11" y="41" width="817" height="276" stroke="#ffbd00" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <rect x="837" y="41" width="250" height="276" stroke="#ffbd00" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <rect x="28" y="45" width="362" height="96" stroke="#aaa" stroke-width="1" stroke-dasharray="3 2"/>
+    <rect x="236" y="178" width="137" height="80" stroke="#aaa" stroke-width="1" stroke-dasharray="3 2"/>
+    <path d="M390 92C400 93 399 109 413 113M373 217C409 217 407 241 452 241" stroke="#aaa" stroke-width="1.2" stroke-dasharray="4 2" marker-end="url(#arrowhead)"/>
+  </g>
+
+  <g id="generator-connections" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#arrowhead)">
+    <path d="M217 49V35"/>
+    <path d="M67 225V211"/>
+    <path d="M67 182V170"/>
+    <path d="M67 149V133"/>
+    <path d="M67 108V96H159V89"/>
+    <path d="M178 149V133"/>
+    <path d="M178 108V99H201V89"/>
+    <path d="M178 182V170"/>
+    <path d="M178 321V211"/>
+    <path d="M303 149V133"/>
+    <path d="M303 108V104H245V89"/>
+    <path d="M303 182V170"/>
+    <path d="M280 263V252"/>
+    <path d="M280 231V222"/>
+    <path d="M280 293V284"/>
+    <path d="M222 196H228V303H253"/>
+    <path d="M347 321V222"/>
+    <path d="M359 333H379V97H284V89"/>
+  </g>
+
+  <g id="generator-transformers" stroke="#292929" stroke-width="1.4">
+    <rect x="131" y="49" width="174" height="40" rx="7" fill="#ccc"/>
+    <rect x="240" y="182" width="125" height="40" rx="7" fill="#ccc"/>
+  </g>
+
+  <g id="generator-prefixes" fill="#9fc4e3" stroke="#222" stroke-width="1.4">
+    <rect x="31" y="108" width="72" height="25" rx="4"/>
+    <rect x="142" y="108" width="71" height="25" rx="4"/>
+    <rect x="267" y="108" width="71" height="25" rx="4"/>
+    <rect x="249" y="231" width="61" height="21" rx="4"/>
+  </g>
+
+  <g id="generator-projections" stroke="#333" stroke-width="1.2" fill="#ffa5a6">
+    <rect x="23" y="149" width="87" height="21" rx="3"/>
+    <rect x="134" y="149" width="88" height="21" rx="3"/>
+    <rect x="259" y="149" width="88" height="21" rx="3"/>
+    <rect x="237" y="263" width="86" height="21" rx="3"/>
+  </g>
+
+  <g id="generator-embeddings">
+    <g stroke="#333" stroke-width="1.3">
+      <rect x="20" y="182" width="94" height="29" rx="4" fill="#f6c7a4"/>
+      <rect x="131" y="182" width="93" height="29" rx="4" fill="#f6c7a4"/>
+      <rect x="253" y="293" width="53" height="19" rx="3" fill="#f6c7a4"/>
+    </g>
+    <g fill="#c66a20" stroke="#5b3b22" stroke-width=".8">
+      <path d="M31 198H54V208H31Z"/>
+      <path d="M81 198H104V208H81Z"/>
+      <path d="M142 198H165V208H142Z"/>
+      <path d="M192 198H214V208H192Z"/>
+    </g>
+  </g>
+
+  <g id="generator-tokens">
+    <rect x="20" y="225" width="93" height="26" rx="4" fill="#fff5cc" stroke="#333" stroke-width="1.4"/>
+    <path d="M31 237H53V250H31ZM81 237H103V250H81Z" fill="#ffe795" stroke="#776949" stroke-width=".8"/>
+  </g>
+
+  <g id="generator-input-output" fill="#c9e4b6" stroke="#222" stroke-width="1.4">
+    <rect x="206" y="11" width="24" height="24" rx="4"/>
+    <rect x="166" y="322" width="23" height="24" rx="3"/>
+    <rect x="336" y="322" width="23" height="24" rx="3"/>
+  </g>
+
+  <g id="generator-labels" font-family="Times New Roman, serif" fill="#080808" text-anchor="middle">
+    <text x="218" y="28" font-size="14" font-style="italic" data-ocr="Y">Y</text>
+    <text x="218" y="74" font-size="12" data-ocr="GPT-2">GPT-2</text>
+    <text x="67" y="124" font-size="11" data-ocr="PREshared">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">shared</tspan></text>
+    <text x="178" y="124" font-size="11" data-ocr="PREstyle">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">style</tspan></text>
+    <text x="303" y="124" font-size="11" data-ocr="PREcontent">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">content</tspan></text>
+    <text x="67" y="164" font-size="11" data-ocr="Projection Layer">Projection Layer</text>
+    <text x="178" y="164" font-size="11" data-ocr="Projection Layer">Projection Layer</text>
+    <text x="303" y="164" font-size="11" data-ocr="Projection Layer">Projection Layer</text>
+    <text x="67" y="194" font-size="10.5" data-ocr="shared embeddings">shared embeddings</text>
+    <text x="178" y="194" font-size="10.5" data-ocr="style embeddings">style embeddings</text>
+    <text x="67" y="207" font-size="10" data-ocr="...">...</text>
+    <text x="178" y="207" font-size="10" data-ocr="...">...</text>
+    <text x="67" y="234" font-size="10" data-ocr="shared tokens">shared tokens</text>
+    <text x="42" y="248" font-size="11" data-ocr="T0">T<tspan baseline-shift="sub" font-size="8">0</tspan></text>
+    <text x="67" y="248" font-size="10" data-ocr="...">...</text>
+    <text x="92" y="248" font-size="11" data-ocr="TN">T<tspan baseline-shift="sub" font-size="8">N</tspan></text>
+    <text x="303" y="207" font-size="12" data-ocr="GPT-2">GPT-2</text>
+    <text x="280" y="245" font-size="11" data-ocr="PREpre">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">pre</tspan></text>
+    <text x="280" y="278" font-size="11" data-ocr="Projection Layer">Projection Layer</text>
+    <text x="280" y="307" font-size="11" data-ocr="FFN(·)">FFN(·)</text>
+    <text x="178" y="339" font-size="14" font-style="italic" data-ocr="ŝ">ŝ</text>
+    <text x="347" y="339" font-size="14" font-style="italic" data-ocr="X">X</text>
+    <text x="417" y="362" font-size="16" data-ocr="Generator Network fθ(X, ŝ)">Generator Network <tspan font-style="italic">f<tspan baseline-shift="sub" font-size="11">θ</tspan>(X, ŝ)</tspan></text>
+  </g>
+
+  <g id="expanded-generator-transformers">
+    <rect x="413" y="73" width="408" height="81" rx="14" fill="url(#panel-shading)" stroke="#333" stroke-width="1.6"/>
+    <path d="M428 78H806Q816 78 816 88V139Q816 149 806 149H428Q418 149 418 139V88Q418 78 428 78Z" fill="none" stroke="#f5f5f5" stroke-width="2" opacity=".7"/>
+    <rect x="452" y="201" width="234" height="81" rx="14" fill="url(#panel-shading)" stroke="#333" stroke-width="1.6"/>
+    <path d="M467 206H671Q681 206 681 216V267Q681 277 671 277H467Q457 277 457 267V216Q457 206 467 206Z" fill="none" stroke="#f5f5f5" stroke-width="2" opacity=".7"/>
+  </g>
+
+  <g id="expanded-generator-prefix-blocks" fill="url(#embedding-shading)" stroke="#152633" stroke-width="1.4">
+    <rect x="420" y="82" width="77" height="64" rx="10"/>
+    <rect x="506" y="82" width="78" height="64" rx="10"/>
+    <rect x="592" y="82" width="78" height="64" rx="10"/>
+    <rect x="459" y="210" width="77" height="63" rx="10"/>
+  </g>
+
+  <g id="expanded-generator-prefix-cells">
+    <use href="#prefix-cell" x="427" y="98"/><use href="#prefix-cell" x="468" y="98"/>
+    <use href="#prefix-cell" x="427" y="113"/><use href="#prefix-cell" x="468" y="113"/>
+    <use href="#prefix-cell" x="427" y="128"/><use href="#prefix-cell" x="468" y="128"/>
+    <use href="#prefix-cell" x="514" y="98"/><use href="#prefix-cell" x="555" y="98"/>
+    <use href="#prefix-cell" x="514" y="113"/><use href="#prefix-cell" x="555" y="113"/>
+    <use href="#prefix-cell" x="514" y="128"/><use href="#prefix-cell" x="555" y="128"/>
+    <use href="#prefix-cell" x="599" y="98"/><use href="#prefix-cell" x="640" y="98"/>
+    <use href="#prefix-cell" x="599" y="113"/><use href="#prefix-cell" x="640" y="113"/>
+    <use href="#prefix-cell" x="599" y="128"/><use href="#prefix-cell" x="640" y="128"/>
+    <use href="#prefix-cell" x="465" y="226"/><use href="#prefix-cell" x="506" y="226"/>
+    <use href="#prefix-cell" x="465" y="241"/><use href="#prefix-cell" x="506" y="241"/>
+    <use href="#prefix-cell" x="465" y="256"/><use href="#prefix-cell" x="506" y="256"/>
+  </g>
+
+  <g id="expanded-generator-attention-cells">
+    <use href="#attention-cell" x="681" y="98"/><use href="#attention-cell" x="713" y="98"/>
+    <use href="#attention-cell" x="681" y="113"/><use href="#attention-cell" x="713" y="113"/>
+    <use href="#attention-cell" x="681" y="128"/><use href="#attention-cell" x="713" y="128"/>
+    <use href="#attention-cell" x="762" y="98"/><use href="#attention-cell" x="793" y="98"/>
+    <use href="#attention-cell" x="762" y="113"/><use href="#attention-cell" x="793" y="113"/>
+    <use href="#attention-cell" x="762" y="128"/><use href="#attention-cell" x="793" y="128"/>
+    <use href="#attention-cell" x="546" y="226"/><use href="#attention-cell" x="577" y="226"/>
+    <use href="#attention-cell" x="546" y="241"/><use href="#attention-cell" x="577" y="241"/>
+    <use href="#attention-cell" x="546" y="256"/><use href="#attention-cell" x="577" y="256"/>
+    <use href="#attention-cell" x="626" y="226"/><use href="#attention-cell" x="657" y="226"/>
+    <use href="#attention-cell" x="626" y="241"/><use href="#attention-cell" x="657" y="241"/>
+    <use href="#attention-cell" x="626" y="256"/><use href="#attention-cell" x="657" y="256"/>
+  </g>
+
+  <g id="expanded-generator-labels" font-family="Times New Roman, serif" text-anchor="middle" fill="#080808">
+    <text x="459" y="93" font-size="11" data-ocr="PREshared">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">shared</tspan></text>
+    <text x="545" y="93" font-size="11" data-ocr="PREstyle">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">style</tspan></text>
+    <text x="631" y="93" font-size="11" data-ocr="PREcontent">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">content</tspan></text>
+    <text x="497" y="222" font-size="11" data-ocr="PREpre">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">pre</tspan></text>
+    <text x="749" y="90" font-size="14" data-ocr="GPT-2">GPT-2</text>
+    <text x="614" y="218" font-size="14" data-ocr="GPT-2">GPT-2</text>
+    <text x="458" y="123" font-size="10" data-ocr="...">...</text>
+    <text x="544" y="123" font-size="10" data-ocr="...">...</text>
+    <text x="629" y="123" font-size="10" data-ocr="...">...</text>
+    <text x="746" y="123" font-size="10" data-ocr="...">...</text>
+    <text x="497" y="252" font-size="10" data-ocr="...">...</text>
+    <text x="612" y="252" font-size="10" data-ocr="...">...</text>
+  </g>
+
+  <g id="discriminator-connections" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#arrowhead)">
+    <path d="M963 49V35"/>
+    <path d="M903 143V130"/>
+    <path d="M903 182V168"/>
+    <path d="M903 217V205"/>
+    <path d="M903 257V246"/>
+    <path d="M1007 322V130"/>
+  </g>
+
+  <g id="discriminator-transformer">
+    <rect x="845" y="49" width="235" height="81" rx="14" fill="url(#panel-shading)" stroke="#333" stroke-width="1.6"/>
+    <path d="M860 54H1065Q1075 54 1075 64V115Q1075 125 1065 125H860Q850 125 850 115V64Q850 54 860 54Z" fill="none" stroke="#fff" stroke-width="2" opacity=".65"/>
+    <rect x="852" y="58" width="78" height="63" rx="10" fill="url(#embedding-shading)" stroke="#162b3a" stroke-width="1.4"/>
+  </g>
+
+  <g id="discriminator-prefix-cells">
+    <use href="#prefix-cell" x="859" y="74"/><use href="#prefix-cell" x="900" y="74"/>
+    <use href="#prefix-cell" x="859" y="89"/><use href="#prefix-cell" x="900" y="89"/>
+    <use href="#prefix-cell" x="859" y="104"/><use href="#prefix-cell" x="900" y="104"/>
+  </g>
+
+  <g id="discriminator-attention-cells">
+    <use href="#attention-cell" x="940" y="74"/><use href="#attention-cell" x="971" y="74"/>
+    <use href="#attention-cell" x="940" y="89"/><use href="#attention-cell" x="971" y="89"/>
+    <use href="#attention-cell" x="940" y="104"/><use href="#attention-cell" x="971" y="104"/>
+    <use href="#attention-cell" x="1020" y="74"/><use href="#attention-cell" x="1051" y="74"/>
+    <use href="#attention-cell" x="1020" y="89"/><use href="#attention-cell" x="1051" y="89"/>
+    <use href="#attention-cell" x="1020" y="104"/><use href="#attention-cell" x="1051" y="104"/>
+  </g>
+
+  <g id="discriminator-prefix-and-projection" stroke="#292929" stroke-width="1.4">
+    <rect x="868" y="143" width="71" height="24" rx="4" fill="#9fc4e3"/>
+    <rect x="861" y="182" width="85" height="23" rx="4" fill="#f7c9aa"/>
+  </g>
+
+  <g id="discriminator-embeddings">
+    <rect x="847" y="217" width="114" height="29" rx="4" fill="#f6c7a4" stroke="#333" stroke-width="1.4"/>
+    <path d="M864 234H887V244H864ZM920 234H942V244H920Z" fill="#c66a20" stroke="#5b3b22" stroke-width=".8"/>
+  </g>
+
+  <g id="discriminator-tokens">
+    <rect x="848" y="257" width="113" height="29" rx="4" fill="#fff5cc" stroke="#333" stroke-width="1.4"/>
+    <path d="M865 272H887V285H865ZM920 272H942V285H920Z" fill="#ffe795" stroke="#776949" stroke-width=".8"/>
+  </g>
+
+  <g id="discriminator-input-output" fill="#c9e4b6" stroke="#222" stroke-width="1.4">
+    <rect x="951" y="11" width="23" height="24" rx="4"/>
+    <rect x="995" y="322" width="24" height="24" rx="3"/>
+  </g>
+
+  <g id="discriminator-labels" font-family="Times New Roman, serif" text-anchor="middle" fill="#080808">
+    <text x="963" y="28" font-size="14" font-style="italic" data-ocr="ŝ">ŝ</text>
+    <text x="1008" y="65" font-size="14" data-ocr="GPT-2">GPT-2</text>
+    <text x="890" y="69" font-size="11" data-ocr="PREdis">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">dis</tspan></text>
+    <text x="890" y="98" font-size="10" data-ocr="...">...</text>
+    <text x="1005" y="98" font-size="10" data-ocr="...">...</text>
+    <text x="903" y="159" font-size="11" data-ocr="PREdis">PRE<tspan baseline-shift="sub" font-size="8" font-style="italic">dis</tspan></text>
+    <text x="904" y="197" font-size="11" data-ocr="Projection Layer">Projection Layer</text>
+    <text x="904" y="228" font-size="11" data-ocr="discriminator embds">discriminator embds</text>
+    <text x="903" y="243" font-size="10" data-ocr="...">...</text>
+    <text x="904" y="269" font-size="10" data-ocr="discriminator tokens">discriminator tokens</text>
+    <text x="876" y="283" font-size="11" data-ocr="T0">T<tspan baseline-shift="sub" font-size="8">0</tspan></text>
+    <text x="903" y="283" font-size="10" data-ocr="...">...</text>
+    <text x="931" y="283" font-size="11" data-ocr="TM">T<tspan baseline-shift="sub" font-size="8">M</tspan></text>
+    <text x="1007" y="339" font-size="14" font-style="italic" data-ocr="X">X</text>
+    <text x="963" y="362" font-size="16" data-ocr="Discriminator Network Dφ(X)">Discriminator Network <tspan font-style="italic">D<tspan baseline-shift="sub" font-size="11">φ</tspan>(X)</tspan></text>
+  </g>
+</svg>

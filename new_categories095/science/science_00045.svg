@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="248" viewBox="0 0 504 248">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#183b4b"/>
+      <stop offset=".35" stop-color="#487e91"/>
+      <stop offset=".58" stop-color="#285668"/>
+      <stop offset=".82" stop-color="#123341"/>
+      <stop offset="1" stop-color="#407489"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".28" stop-color="#fffbe5"/>
+      <stop offset=".5" stop-color="#ffc9b2" stop-opacity=".95"/>
+      <stop offset=".72" stop-color="#f7e7d5" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nucleus">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".65" stop-color="#fff7dc"/>
+      <stop offset="1" stop-color="#ffb99a"/>
+    </radialGradient>
+    <linearGradient id="redOrbit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#591719" stop-opacity=".35"/>
+      <stop offset=".45" stop-color="#b53a36"/>
+      <stop offset=".72" stop-color="#f05d4a"/>
+      <stop offset="1" stop-color="#8f2427" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#e4f5f9" stop-opacity=".1"/>
+      <stop offset=".5" stop-color="#d5f2fa" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#93b8c4" stop-opacity=".15"/>
+    </linearGradient>
+    <filter id="halo" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="2.7"/>
+    </filter>
+    <filter id="soft" x="-35%" y="-80%" width="170%" height="260%">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+    <filter id="coreGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <circle id="star" r="1" fill="#bb67d8"/>
+  </defs>
+
+  <g id="background">
+    <path fill="#000" d="M0 0h504v248H0z"/>
+  </g>
+
+  <g id="distant-stars" opacity=".9">
+    <use href="#star" x="48" y="82"/>
+    <use href="#star" x="90" y="67"/>
+    <use href="#star" x="271" y="40"/>
+    <use href="#star" x="295" y="45"/>
+    <use href="#star" x="354" y="50"/>
+    <use href="#star" x="415" y="77"/>
+    <use href="#star" x="461" y="87"/>
+    <use href="#star" x="472" y="129"/>
+    <use href="#star" x="465" y="171"/>
+    <use href="#star" x="420" y="197"/>
+    <use href="#star" x="318" y="212"/>
+    <use href="#star" x="278" y="214"/>
+    <use href="#star" x="182" y="213"/>
+    <use href="#star" x="116" y="207"/>
+    <use href="#star" x="50" y="185"/>
+    <use href="#star" x="28" y="135"/>
+    <use href="#star" x="168" y="102"/>
+    <use href="#star" x="237" y="92" opacity=".7"/>
+  </g>
+
+  <g id="outer-halo" fill="none">
+    <ellipse cx="252" cy="133" rx="235" ry="87" stroke="#1a3d4a" stroke-width="9" opacity=".55" filter="url(#halo)"/>
+    <ellipse cx="252" cy="133" rx="236" ry="87" stroke="url(#rim)" stroke-width="5.5" opacity=".65" filter="url(#soft)"/>
+    <ellipse cx="252" cy="133" rx="234" ry="86" stroke="url(#rim)" stroke-width="2" opacity=".48"/>
+  </g>
+
+  <g id="orbital-rings" fill="none" stroke="#ffbe00">
+    <ellipse cx="248" cy="129" rx="206" ry="71" stroke-width="1.4"/>
+    <ellipse cx="244" cy="128" rx="172" ry="62" stroke-width="1.45"/>
+    <ellipse cx="244" cy="125" rx="140" ry="50" stroke-width="1.35"/>
+    <ellipse cx="240" cy="124" rx="113" ry="40" stroke-width="1.3"/>
+  </g>
+
+  <g id="inner-orbit">
+    <ellipse cx="248" cy="128" rx="87" ry="31" fill="none" stroke="#b53435" stroke-width="7" opacity=".48" filter="url(#soft)"/>
+    <ellipse cx="248" cy="128" rx="87" ry="30" fill="none" stroke="url(#redOrbit)" stroke-width="3"/>
+    <path d="M174 112c-9 5-13 10-13 16 0 12 19 23 48 28" fill="none" stroke="#ef6450" stroke-width="2" opacity=".7" filter="url(#soft)"/>
+  </g>
+
+  <g id="central-system">
+    <ellipse cx="248" cy="124" rx="55" ry="23" fill="none" stroke="#f3f3ec" stroke-width="1.3"/>
+    <ellipse cx="247" cy="125" rx="42" ry="17" fill="none" stroke="#e7e7e0" stroke-width="1.2"/>
+    <ellipse cx="246" cy="124" rx="28" ry="11" fill="none" stroke="#f5f5ee" stroke-width="1.15"/>
+    <ellipse cx="246" cy="123" rx="17" ry="7" fill="none" stroke="#fff" stroke-width="1.1"/>
+    <ellipse cx="246" cy="127" rx="32" ry="14" fill="url(#core)" opacity=".62" filter="url(#coreGlow)"/>
+    <ellipse cx="246" cy="124" rx="23" ry="15" fill="url(#core)" opacity=".9"/>
+    <path d="M225 132c11 6 27 7 39 1" fill="none" stroke="#fff" stroke-width="2.1" opacity=".85" filter="url(#soft)"/>
+    <ellipse cx="247" cy="123" rx="6.2" ry="5.8" fill="url(#nucleus)"/>
+    <ellipse cx="246.5" cy="121.5" rx="3.3" ry="2.7" fill="#fff" opacity=".85"/>
+  </g>
+
+  <g id="particles">
+    <circle cx="51" cy="109" r="4.3" fill="#5a80e9" stroke="#a4b6e8" stroke-width=".7"/>
+    <circle cx="142.5" cy="89.5" r="5.5" fill="#f5d07b" stroke="#fff2b6" stroke-width="1"/>
+    <circle cx="327.5" cy="97.5" r="7.5" fill="#ffbb80" stroke="#ffe0a8" stroke-width="1"/>
+    <path d="M322.7 94.5c.8-2 2.4-3 4.5-3" fill="none" stroke="#ffebbc" stroke-width="1.1" opacity=".7"/>
+    <circle cx="112.5" cy="165" r="4.2" fill="#009d9e" stroke="#3be5d2" stroke-width="1"/>
+    <circle cx="195.8" cy="112.9" r="2.5" fill="#ffebdc" stroke="#ffa99f" stroke-width=".5"/>
+    <circle cx="216.8" cy="134.4" r="3" fill="#1599b8" stroke="#84d9e8" stroke-width=".7"/>
+    <circle cx="266.7" cy="130" r="3.1" fill="#e0df89" stroke="#fffbd2" stroke-width=".6"/>
+    <circle cx="438.4" cy="184.5" r="2.8" fill="#b8bfb5" stroke="#e1e5d6" stroke-width=".6"/>
+    <circle cx="437.6" cy="183.7" r="1" fill="#fff" opacity=".8"/>
+  </g>
+
+  <g id="annotation-lines" fill="none">
+    <path d="M246.5 32v86" stroke="url(#beam)" stroke-width="3"/>
+    <path d="M246.5 33v85" stroke="#d5d7cb" stroke-width=".9" opacity=".55"/>
+    <path d="M160 49v79" stroke="#c4828a" stroke-width="2" opacity=".75"/>
+    <path d="M160 50v78" stroke="#efc0b9" stroke-width=".65" opacity=".6"/>
+    <path d="M216.5 138v88" stroke="#6b9aa9" stroke-width="3" opacity=".42"/>
+    <path d="M216.5 138v88" stroke="#aac1c6" stroke-width=".7" opacity=".5"/>
+    <path d="M438.3 185.2l-1.4 3.6" stroke="#d5e5e3" stroke-width="1"/>
+  </g>
+
+  <g id="annotation-panels" fill="#fff">
+    <path d="M120 10h82v40h-82z"/>
+    <path d="M203 0h180v32H203z"/>
+    <path d="M387 18h84v49h-84z"/>
+    <path d="M49 112h98v36H49z"/>
+    <path d="M432 186h45v22h-45z"/>
+    <path d="M196 226h84v22h-84z"/>
+  </g>
+
+  <g id="annotation-lettering" fill="#000">
+    <path d="M150 14h20v4h-16v8h15v4h-15v9h16v4h-20z"/>
+    <path fill-rule="evenodd" d="M283 4h9c5.5 0 8.3 2.1 8.3 6.1 0 2.6-1.4 4.3-3.7 5.2 3.1.8 4.8 2.8 4.8 5.8 0 4.5-3.3 6.9-9 6.9H283zm3.4 2.9v7.2h5.1c3.7 0 5.3-1.2 5.3-3.7 0-2.3-1.6-3.5-5.3-3.5zm0 10v8.2h5.9c4 0 5.8-1.3 5.8-4.1s-1.9-4.1-5.8-4.1z"/>
+    <path fill-rule="evenodd" d="M425.1 24h5.3L444 59h-4.9l-4-10.6h-14.9L416.3 59h-4.7zm2.6 4.5-6.1 16.1h12.1z"/>
+    <path d="M89 116h18v3H92.5v8h12.8v3H92.5v12H89z"/>
+    <path d="M459.7 191.3c-1-2.2-2.8-3.2-5.2-3.2-4.1 0-6.4 2.8-6.4 7.1 0 4.4 2.4 7 6.3 7 2.6 0 4.5-1.3 5.4-3.8l-2-.6c-.6 1.7-1.7 2.6-3.4 2.6-2.7 0-4.1-1.9-4.1-5.2 0-3.4 1.4-5.3 4.2-5.3 1.5 0 2.6.7 3.2 2.2z"/>
+    <path fill-rule="evenodd" d="M233 229h5.1c4.6 0 7.1 2.5 7.1 7.1 0 4.8-2.5 7.2-7.1 7.2H233zm2.1 1.8v10.7h2.8c3.4 0 5.1-1.8 5.1-5.3 0-3.6-1.7-5.4-5.1-5.4z"/>
+  </g>
+</svg>
