@@ -512,24 +512,62 @@
     .future-list > li { padding: 22px 20px 20px; }
   }
   @media (max-width: 560px) {
+    .hero-kicker { text-wrap: balance; }
+    .tagline-anim { font-size: 14px; height: 28px; }
+  }
+  @media (max-width: 560px) and (orientation: landscape) {
     :root { --header-height: 88px; --nav-font-size: 13px; }
     header.nav { display: grid; align-content: center; justify-content: stretch; gap: 4px; }
     header.nav .logo { justify-self: start; }
     .nav-right { justify-self: end; }
-    .hero-kicker { text-wrap: balance; }
-    .tagline-anim { font-size: 14px; height: 28px; }
   }
-  @media (max-width: 540px) {
+  @media (max-width: 540px) and (orientation: landscape) {
     .hero {
       --hero-copy-stretch: semi-condensed;
       padding-inline: max(var(--page-pad), env(safe-area-inset-left)) max(12px, env(safe-area-inset-right));
     }
   }
-  @media (max-width: 416px) {
+  @media (max-width: 416px) and (orientation: landscape) {
     .hero { --hero-copy-stretch: condensed; }
   }
-  @media (max-width: 372px) {
+  @media (max-width: 372px) and (orientation: landscape) {
     .hero { --hero-copy-stretch: extra-condensed; }
+  }
+  @media (max-width: 767px) and (orientation: portrait) {
+    :root { --header-height: 56px; --nav-font-size: clamp(11.5px, 3.5vw, 12px); }
+    header.nav {
+      --nav-edge: clamp(8px, 2.5vw, 16px);
+      display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px;
+      align-content: center; align-items: baseline;
+      height: auto; min-height: var(--header-height); padding-block: 4px;
+    }
+    header.nav .logo { justify-self: start; min-width: 0; max-width: 100%; gap: 5px; }
+    .brand-copy { min-width: 0; align-self: baseline; }
+    .brand-credit { white-space: normal; }
+    #site-links { gap: 2px; }
+    .nav-right a {
+      display: inline-flex; align-items: center; min-height: 44px;
+      padding: 0 clamp(3px, 1vw, 8px);
+    }
+    .hero-content { font-size: 14px; }
+    .hero-kicker, .hero-lead { letter-spacing: -.012em; }
+  }
+  @media (max-width: 540px) and (orientation: portrait) {
+    .hero {
+      padding-inline: max(clamp(16px, 4vw, 24px), env(safe-area-inset-left)) max(10px, env(safe-area-inset-right));
+    }
+  }
+  @media (max-width: 374px) and (orientation: portrait) {
+    /* Let the team credit use the full width beneath the mark and name. */
+    header.nav .logo { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1px 4px; }
+    .logo svg { grid-area: 1 / 1; width: 18px; }
+    .brand-copy { display: contents; }
+    .brand-name {
+      grid-area: 1 / 2; align-self: baseline;
+      font-size: clamp(13px, 4vw, 15px); white-space: normal;
+    }
+    .brand-credit { grid-area: 2 / 1 / auto / -1; }
+    .nav-right a { padding-inline: 2px; }
   }
   @media (max-width: 760px) and (orientation: portrait) {
     .hero-film { --frame-position: 53% center; }
