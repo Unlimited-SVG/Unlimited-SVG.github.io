@@ -117,35 +117,14 @@
   .nav-divider { width: 1px; height: 18px; background: rgba(255, 255, 255, .22); }
   header.nav:not(.on-hero) .nav-divider { background: var(--border); }
 
-  #site-links { display: flex; align-items: center; gap: clamp(8px, 1.2vw, 14px); white-space: nowrap; }
-  #site-links a, #site-links button {
-    display: inline-flex; align-items: center; justify-content: center; min-height: 32px;
-    padding: 0 10px; border-radius: 999px;
-    background: none; color: inherit; border: 0; font: inherit;
+  #site-links { display: flex; align-items: center; gap: clamp(16px, 2vw, 26px); white-space: nowrap; }
+  #site-links a {
+    display: inline-flex; align-items: center; min-height: 32px;
+    color: inherit; background: none;
     font-size: var(--nav-font-size); font-weight: 500; letter-spacing: .005em; line-height: 1.2;
-    transition: background .2s ease, color .2s ease, opacity .2s ease, transform .2s ease;
+    text-underline-offset: .25em;
   }
-  #site-links a.nav-demo {
-    padding: 5px 15px;
-    background: rgba(255, 255, 255, .95);
-    color: #121a28;
-    font-weight: 600;
-    box-shadow: 0 4px 14px -4px rgba(0, 0, 0, .28);
-  }
-  #site-links a.nav-demo:hover { background: #fff; transform: translateY(-1px); }
-  header.nav:not(.on-hero) #site-links a.nav-demo {
-    background: var(--brand-grad);
-    color: #fff;
-    box-shadow: 0 6px 16px -6px rgba(63, 103, 230, .48);
-  }
-  header.nav:not(.on-hero) #site-links a.nav-demo:hover { opacity: .94; }
-  #site-links .paper-link:hover { text-decoration: underline; text-underline-offset: 4px; }
-  #site-links button:disabled { opacity: .55; cursor: not-allowed; -webkit-text-fill-color: currentColor; }
-  #site-links .github-link { width: 32px; padding: 0; }
-  #site-links .github-link:hover { background: rgba(255, 255, 255, .15); }
-  header.nav:not(.on-hero) #site-links .github-link:hover { background: var(--bg-soft); }
-  .github-link svg { display: block; width: 19px; height: 19px; fill: currentColor; opacity: .9; transition: opacity .18s; }
-  .github-link:is(:hover, :focus-visible) svg { opacity: 1; }
+  #site-links a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; }
 
   /* Full-bleed Hero */
   .hero {
@@ -547,9 +526,8 @@
     header.nav { display: grid; align-content: center; justify-content: stretch; gap: 4px; }
     header.nav .logo { justify-self: start; }
     .nav-right { justify-self: end; }
-    #site-links { gap: 6px; }
-    #site-links a, #site-links button { min-height: 28px; padding: 0 8px; }
-    #site-links a.nav-demo { padding: 4px 12px; }
+    #site-links { gap: 16px; }
+    #site-links a { min-height: 28px; }
     .hero-kicker { text-wrap: balance; }
     .tagline-anim { font-size: 14px; height: 28px; }
   }
@@ -591,8 +569,8 @@
     .scroll-cue svg { animation: none; }
   }
 </style>
-<link rel="stylesheet" href="case-gallery/gallery.css?v=7">
-<script type="module" src="case-gallery/gallery.js?v=6"></script>
+<link rel="stylesheet" href="case-gallery/gallery.css?v=8">
+<script type="module" src="case-gallery/gallery.js?v=7"></script>
 <noscript><style>.hero-poster { display: none; }</style></noscript>
 </head>
 <body>
@@ -648,15 +626,9 @@
     </nav>
     <span class="nav-divider" aria-hidden="true"></span>
     <nav id="site-links" aria-label="Project resources">
-      <a class="nav-demo" href="/1128/demo/" target="_blank" rel="noopener">Demo</a>
-      <a class="paper-link" href="#paper">Paper</a>
-      <button type="button" disabled title="Code coming soon" aria-label="Code (coming soon)">Code</button>
-      <a class="github-link" href="https://github.com/baidu" target="_blank" rel="noopener" aria-label="Baidu on GitHub (opens in a new tab)" title="Baidu on GitHub">
-        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-          <!-- GitHub mark from Primer Octicons, https://github.com/primer/octicons -->
-          <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/>
-        </svg>
-      </a>
+      <a class="nav-demo" href="demo/" target="_blank" rel="noopener">Demo</a>
+      <a class="github-link" href="https://github.com/baidu/Unlimited-SVG" target="_blank" rel="noopener">Code</a>
+      <a class="huggingface-link" href="https://huggingface.co/baidu/Unlimited-SVG" target="_blank" rel="noopener">HuggingFace</a>
     </nav>
   </div>
 </header>
@@ -677,7 +649,7 @@
     <p class="hero-kicker">Trace On — Projection of Visual Worlds into SVG-Anything</p>
     <h1 id="hero-title">Unlimited <span class="grad">SVG</span> <span>Works</span></h1>
     <p class="hero-lead">A multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters.</p>
-    <a class="primary-link" href="/1128/demo/" target="_blank" rel="noopener">
+    <a class="primary-link" href="demo/" target="_blank" rel="noopener">
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true" focusable="false">
         <circle cx="10" cy="10" r="9.2"/>
         <path d="M6.5 10h6.6m-2.8-2.8 2.8 2.8-2.8 2.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -805,10 +777,9 @@
         </div>
         <div class="case-archive-links">
           <a id="case-video" target="_blank" rel="noopener" hidden>Case MP4 ↗</a>
-          <a href="accepted095_verified/rendered/index.html">320-case archive ↗</a>
+          <a href="http://36.102.239.41:8003">more cases ↗</a>
           <a href="new_categories095/rendered/index.html">100-case archive ↗</a>
         </div>
-        <p id="case-counts" class="case-counts">87 distinct examples · 87 appearances across 8 collections.</p>
       </section>
     </section>
 
@@ -889,7 +860,7 @@
         <a href="#future">Looking Ahead</a>
         <a href="#references">References</a>
         <a href="#citation">Citation</a>
-        <a href="/1128/demo/" target="_blank" rel="noopener">Full Playground ↗</a>
+        <a href="demo/" target="_blank" rel="noopener">Full Playground ↗</a>
       </nav>
     </div>
     <div class="footer-copy">© 2026 Baidu ERNIE, Multimodal Team · Unlimited SVG</div>

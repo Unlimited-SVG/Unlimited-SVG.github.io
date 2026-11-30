@@ -171,11 +171,12 @@
 }
 .case-thumb[aria-current="true"]::after { opacity: 1; }
 .case-thumb-image {
-  display: block; aspect-ratio: 4 / 3; background-color: var(--case-matte);
+  display: block; aspect-ratio: 4 / 3; overflow: hidden; background-color: var(--case-matte);
   background-image: var(--film); background-size: var(--film-width) 100%;
   background-position: var(--thumb-position) center; background-repeat: no-repeat;
   opacity: .58; filter: saturate(.82); transition: opacity .18s, filter .18s;
 }
+.case-thumb-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .case-thumb:is([aria-current="true"], :focus-visible) .case-thumb-image { opacity: 1; filter: none; }
 @media (hover: hover) {
   .case-thumb:hover .case-thumb-image { opacity: .9; filter: none; }
@@ -211,6 +212,8 @@
   line-height: 1.5;
 }
 .case-archive-links a { color: var(--case-muted); }
+/* Cached articles can still contain the former collection totals. */
+.case-gallery #case-counts { display: none; }
 .case-message { font-size: var(--case-control); padding: 6px 0; }
 .case-message button { text-decoration: underline; }
 @media (max-width: 900px) {

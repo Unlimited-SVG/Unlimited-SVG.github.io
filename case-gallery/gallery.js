@@ -253,6 +253,35 @@ function selectCase(next, autoplay = true) {
   loadStage();
 }
 
+async function loadFilmstrip(group) {
+  const first = strip.firstElementChild;
+  const url = new URL('./thumbs/' + group.id + '.webp', import.meta.url);
+  url.search = new URL(import.meta.url).search;
+  const sheet = new Image();
+  sheet.src = url.href;
+  try {
+    await sheet.decode();
+    if (strip.firstElementChild !== first) return;
+    if (sheet.naturalWidth * 3 === sheet.naturalHeight * 4 * group.cases.length) {
+      strip.style.setProperty('--film', 'url("' + url.href + '")');
+      return;
+    }
+  } catch { /* Individual case images can also supply the filmstrip. */ }
+  if (strip.firstElementChild !== first) return;
+  group.cases.forEach((entry, i) => {
+    const original = entry.asset + entry.ext;
+    const thumbnail = new Image(384, 288);
+    thumbnail.alt = entry.title;
+    thumbnail.loading = 'lazy';
+    thumbnail.decoding = 'async';
+    if (entry.preview && entry.preview !== original) {
+      thumbnail.addEventListener('error', () => { thumbnail.src = original; }, { once: true });
+    }
+    thumbnail.src = entry.preview || original;
+    strip.children[i].querySelector('.case-thumb-image').append(thumbnail);
+  });
+}
+
 function selectScene(next, autoplay = true) {
   scene = catalog[next];
   const active = scenes.children[next];
@@ -263,7 +292,7 @@ function selectScene(next, autoplay = true) {
   panel.setAttribute('aria-labelledby', active.id);
   strip.setAttribute('aria-label', scene.label + ' cases');
   strip.style.setProperty('--film-width', (scene.cases.length * 100) + '%');
-  strip.style.setProperty('--film', 'url("' + new URL('./thumbs/' + scene.id + '.webp?v=4x3', import.meta.url) + '")');
+  strip.style.removeProperty('--film');
   strip.replaceChildren(...scene.cases.map((entry, i) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -277,6 +306,7 @@ function selectScene(next, autoplay = true) {
     button.append(thumb);
     return button;
   }));
+  loadFilmstrip(scene);
   strip.scrollLeft = 0;
   selectCase(remembered.get(scene.id) || 0, autoplay);
   filmMotion.reset();
