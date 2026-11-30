@@ -240,10 +240,6 @@ function selectCase(next, autoplay = true) {
   updateFilmArrows();
   byId('original-file').href = item.asset + item.ext;
   byId('svg-file').href = item.asset + '.svg';
-  const video = byId('video');
-  video.hidden = !item.video;
-  if (item.video) video.href = item.video;
-  else video.removeAttribute('href');
   image.alt = item.title + ', original image';
   image.hidden = true;
   frame.title = item.title + ', SVG stroke replay';

@@ -100,31 +100,21 @@
   header.nav:not(.on-hero) .brand-credit { color: var(--muted); }
 
   .nav-right { display: flex; align-items: center; gap: clamp(8px, 1.5vw, 20px); }
-  .section-links { display: flex; align-items: center; gap: 4px; }
-  .section-links a {
+  .section-links, #site-links { display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+  .nav-right a {
     padding: 6px 13px; border-radius: 999px; font-size: var(--nav-font-size); font-weight: 500;
-    color: rgba(255, 255, 255, .80); transition: background .2s ease, color .2s ease;
+    color: rgba(255, 255, 255, .80); transition: background-color .2s ease, color .2s ease;
   }
-  .section-links a:hover, .section-links a.active {
-    color: #fff; background: rgba(255, 255, 255, .15);
+  .nav-right a:is(:hover, .active) {
+    color: #fff; background-color: rgba(255, 255, 255, .15);
   }
-  header.nav:not(.on-hero) .section-links a { color: var(--muted); }
-  header.nav:not(.on-hero) .section-links a:hover,
-  header.nav:not(.on-hero) .section-links a.active {
-    color: var(--fg); background: var(--bg-soft);
+  header.nav:not(.on-hero) .nav-right a { color: var(--muted); }
+  header.nav:not(.on-hero) .nav-right a:is(:hover, .active) {
+    color: var(--fg); background-color: var(--bg-soft);
   }
 
   .nav-divider { width: 1px; height: 18px; background: rgba(255, 255, 255, .22); }
   header.nav:not(.on-hero) .nav-divider { background: var(--border); }
-
-  #site-links { display: flex; align-items: center; gap: clamp(16px, 2vw, 26px); white-space: nowrap; }
-  #site-links a {
-    display: inline-flex; align-items: center; min-height: 32px;
-    color: inherit; background: none;
-    font-size: var(--nav-font-size); font-weight: 500; letter-spacing: .005em; line-height: 1.2;
-    text-underline-offset: .25em;
-  }
-  #site-links a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; }
 
   /* Full-bleed Hero */
   .hero {
@@ -526,8 +516,6 @@
     header.nav { display: grid; align-content: center; justify-content: stretch; gap: 4px; }
     header.nav .logo { justify-self: start; }
     .nav-right { justify-self: end; }
-    #site-links { gap: 16px; }
-    #site-links a { min-height: 28px; }
     .hero-kicker { text-wrap: balance; }
     .tagline-anim { font-size: 14px; height: 28px; }
   }
@@ -570,7 +558,7 @@
   }
 </style>
 <link rel="stylesheet" href="case-gallery/gallery.css?v=8">
-<script type="module" src="case-gallery/gallery.js?v=7"></script>
+<script type="module" src="case-gallery/gallery.js?v=8"></script>
 <noscript><style>.hero-poster { display: none; }</style></noscript>
 </head>
 <body>
@@ -776,9 +764,7 @@
           <span></span> <button type="button">Retry</button>
         </div>
         <div class="case-archive-links">
-          <a id="case-video" target="_blank" rel="noopener" hidden>Case MP4 ↗</a>
           <a href="http://36.102.239.41:8003">more cases ↗</a>
-          <a href="new_categories095/rendered/index.html">100-case archive ↗</a>
         </div>
       </section>
     </section>
