@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1904" height="2053" viewBox="0 0 1904 2053" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="1904" height="2053"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(-74.194839389152 0) scale(2.0052659294365 2.0048828125)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Mechanical apparatus with a pivoting handle, supporting frame, linkage, and five numbered callouts.</title>
+  <defs>
+    <marker id="arrowhead" markerWidth="7" markerHeight="5" refX="6.5" refY="2.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0 7 2.5 0 5" fill="#000" font-size="195.3125%"/>
+    </marker>
+  </defs>
+
+  <g id="base" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="6">
+    <rect x="312" y="974" width="661" height="43"/>
+    <line x1="614" y1="976" x2="614" y2="1018"/>
+    <line x1="656" y1="976" x2="656" y2="1018"/>
+    <line x1="847" y1="976" x2="847" y2="1018"/>
+    <line x1="972" y1="976" x2="972" y2="1018"/>
+    <line x1="293" y1="973" x2="983" y2="973" stroke-width="9"/>
+    <line x1="305" y1="1020" x2="983" y2="1020" stroke-width="7"/>
+  </g>
+
+  <g id="support-frame" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="7">
+    <polygon points="407 354 434 354 324 974 300 974"/>
+    <polygon points="443 354 468 354 630 973 605 973"/>
+    <line x1="407" y1="354" x2="469" y2="354" stroke-width="9"/>
+    <path d="M525 580 562 580 562 585 528 586M531 601 550 586" fill="none" stroke-width="5"/>
+  </g>
+
+  <g id="handle-linkages" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="5">
+    <path d="M431 298 422 316M462 315 473 324"/>
+    <path d="M418 354 418 329C418 317 425 309 437 309 449 309 457 318 457 329L457 354Z"/>
+    <circle cx="437" cy="329" r="8"/>
+    <path d="M584 385 580 414 588 414 592 390"/>
+    <polygon points="574 413 586 415 560 572 549 570"/>
+    <line x1="550" y1="569" x2="561" y2="570" stroke-width="7"/>
+    <line x1="696" y1="447" x2="755" y2="479"/>
+    <path d="M706 453 697 468M744 472 734 489"/>
+    <path d="M701 507C701 495 694 489 695 480 696 469 704 462 715 462 727 462 736 471 735 482 735 490 728 498 727 507Z"/>
+    <circle cx="714" cy="483" r="8"/>
+    <rect x="701" y="507" width="28" height="43"/>
+  </g>
+
+  <g id="curved-drive-housing" fill="none" stroke="#000" stroke-linejoin="round" stroke-width="6">
+    <path d="M561 569C649 570 721 583 760 615 780 631 782 659 772 693"/>
+  </g>
+
+  <g id="rear-wheel-linkage" fill="#fff" stroke="#000" stroke-width="4">
+    <rect x="754" y="754" width="48" height="12"/>
+    <circle cx="714" cy="760" r="12"/>
+  </g>
+
+  <g id="large-wheel" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="4">
+    <circle cx="850" cy="758" r="67"/>
+    <circle cx="850" cy="758" r="57"/>
+    <polygon points="815 717 824 710 846 743 869 709 878 715 858 746 904 746 904 764 859 764 879 800 870 807 851 772 826 808 816 801 840 765 797 765 797 748 839 748"/>
+    <circle cx="849" cy="758" r="9"/>
+  </g>
+
+  <g id="machine-housing" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="4">
+    <path d="M646 721C662 695 684 681 714 681 745 681 773 694 809 705L793 738 793 819 925 819C946 819 959 832 959 851 959 862 952 872 942 879 892 914 837 937 755 949L681 964 638 964 638 846Z"/>
+    <line x1="638" y1="846" x2="638" y2="964"/>
+    <line x1="875" y1="916" x2="875" y2="970"/>
+  </g>
+
+  <g id="sloping-platform" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="4">
+    <path d="M509 721 675 721 675 850C609 839 543 815 490 782 478 774 472 764 473 751 474 734 488 721 509 721Z"/>
+    <path d="M758 819 925 819C946 819 959 832 959 851 959 862 952 872 942 879 888 917 833 938 758 949Z"/>
+  </g>
+
+  <g id="front-guide" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="4">
+    <rect x="676" y="694" width="81" height="261"/>
+    <line x1="676" y1="694" x2="756" y2="694"/>
+    <path d="M697 855 737 855 737 888C737 901 728 910 717 910 706 910 697 901 697 888Z"/>
+    <circle cx="717" cy="891" r="10"/>
+  </g>
+
+  <g id="vertical-connecting-rod" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="4">
+    <rect x="707" y="504" width="15" height="351"/>
+    <line x1="707" y1="523" x2="722" y2="523"/>
+    <line x1="707" y1="560" x2="722" y2="560"/>
+  </g>
+
+  <g id="crank-wheel" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="4">
+    <circle cx="850" cy="758" r="57"/>
+    <circle cx="850" cy="758" r="48"/>
+    <polygon points="816 716 825 710 849 743 869 710 878 715 858 747 904 747 904 764 858 764 879 800 870 807 851 772 826 808 817 801 840 765 797 765 797 748 839 748"/>
+    <circle cx="850" cy="758" r="8"/>
+  </g>
+
+  <g id="right-crank-bearing" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="5">
+    <polygon points="904 902 938 933 951 914 950 872"/>
+    <path d="M938 961 930 970 983 970 977 961"/>
+    <circle cx="957" cy="935" r="26"/>
+    <circle cx="957" cy="935" r="17"/>
+    <circle cx="957" cy="935" r="9"/>
+    <circle cx="957" cy="935" r="4" fill="#000" stroke="none"/>
+    <line x1="952" y1="961" x2="952" y2="970"/>
+    <line x1="964" y1="961" x2="964" y2="970"/>
+  </g>
+
+  <g id="handle" fill="#fff" stroke="#000" stroke-linejoin="round" stroke-width="4">
+    <path d="M266 97 802 397C813 404 816 413 809 425L784 470C778 480 768 483 757 477L220 178Z"/>
+    <path d="M212 5C220 0 228 1 237 6L276 28C290 37 293 50 285 65L98 386C92 396 83 400 73 395L52 384C43 379 41 372 41 361L39 316 45 266 55 221 76 165 105 112 136 73Z"/>
+  </g>
+
+  <g id="handle-grip-openings" fill="none" stroke="#000" stroke-width="4">
+    <rect x="206" y="35" width="39" height="29" rx="15" transform="translate(60 -107) rotate(31)"/>
+    <rect x="180" y="80" width="39" height="29" rx="15" transform="translate(85 -91) rotate(31)"/>
+    <rect x="154" y="126" width="39" height="29" rx="15" transform="translate(111 -71) rotate(31)"/>
+    <rect x="128" y="172" width="39" height="29" rx="15" transform="translate(138 -51) rotate(31)"/>
+    <rect x="101" y="218" width="39" height="29" rx="15" transform="translate(164 -26) rotate(31)"/>
+    <rect x="76" y="263" width="39" height="29" rx="15" transform="translate(188 -2) rotate(31)"/>
+  </g>
+
+  <g id="numbered-leaders" fill="none" stroke="#000" stroke-linejoin="miter" marker-end="url(#arrowhead)" stroke-width="3">
+    <polyline points="501 34 482 34 317 180"/>
+    <polyline points="622 115 603 115 476 481"/>
+    <polyline points="755 215 736 215 576 445"/>
+    <polyline points="885 389 862 389 735 600"/>
+    <polyline points="908 547 888 547 776 719"/>
+  </g>
+
+  <g id="numbered-labels" fill="#000" font-family="Arial, sans-serif" font-size="29" font-weight="bold">
+    <text x="511" y="45">1</text>
+    <text x="639" y="125">2</text>
+    <text x="780" y="226">3</text>
+    <text x="898" y="399">4</text>
+    <text x="927" y="558">5</text>
+  </g>
+</svg>
+</g></g>
+</svg>

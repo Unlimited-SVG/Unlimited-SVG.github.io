@@ -4,6 +4,16 @@
     "label": "Nature",
     "cases": [
       {
+        "title": "City skyline with traffic light trails",
+        "ext": ".jpg",
+        "width": 1024,
+        "height": 683,
+        "shapes": 403,
+        "asset": "case-gallery/assets/28b862fa92e58333cd00b64a",
+        "preview": "case-gallery/assets/28b862fa92e58333cd00b64a-preview.webp",
+        "video": "case-gallery/assets/28b862fa92e58333cd00b64a.mp4"
+      },
+      {
         "title": "Rainbow over the valley",
         "ext": ".jpg",
         "width": 1536,
@@ -339,14 +349,6 @@
     "label": "Calligraphy",
     "cases": [
       {
-        "title": "Four characters in ink",
-        "ext": ".jpg",
-        "width": 690,
-        "height": 326,
-        "shapes": 54,
-        "asset": "case-gallery/assets/87d73c4b685ceb51598cb7f4"
-      },
-      {
         "title": "Changes in brush weight",
         "ext": ".jpg",
         "width": 3400,
@@ -383,15 +385,6 @@
         "preview": "case-gallery/assets/2df1edf0962f29831930322c-preview.webp"
       },
       {
-        "title": "Writing across a fold",
-        "ext": ".jpg",
-        "width": 3400,
-        "height": 2550,
-        "shapes": 144,
-        "asset": "case-gallery/assets/49b75932caf6f8d36b34be02",
-        "preview": "case-gallery/assets/49b75932caf6f8d36b34be02-preview.webp"
-      },
-      {
         "title": "Two columns on brown paper",
         "ext": ".jpg",
         "width": 3400,
@@ -408,15 +401,6 @@
         "shapes": 151,
         "asset": "case-gallery/assets/b2036e4cddfbed0c04999bb6",
         "preview": "case-gallery/assets/b2036e4cddfbed0c04999bb6-preview.webp"
-      },
-      {
-        "title": "The long handscroll",
-        "ext": ".jpg",
-        "width": 3400,
-        "height": 514,
-        "shapes": 180,
-        "asset": "case-gallery/assets/c5b19983870e345c7ea37c19",
-        "preview": "case-gallery/assets/c5b19983870e345c7ea37c19-preview.webp"
       },
       {
         "title": "An open manuscript",
@@ -656,28 +640,12 @@
     "label": "Charts",
     "cases": [
       {
-        "title": "Age groups around a circle",
-        "ext": ".png",
-        "width": 800,
-        "height": 557,
-        "shapes": 45,
-        "asset": "case-gallery/assets/3ad0743f9f02f6728f3d4864"
-      },
-      {
         "title": "A ranking by region",
         "ext": ".png",
         "width": 800,
         "height": 956,
         "shapes": 100,
         "asset": "case-gallery/assets/75f5d06f54d3bb650389b70c"
-      },
-      {
-        "title": "Three country profiles",
-        "ext": ".png",
-        "width": 850,
-        "height": 600,
-        "shapes": 27,
-        "asset": "case-gallery/assets/059748140093a7f1b860b39d"
       },
       {
         "title": "Net profit and growth",
@@ -747,6 +715,46 @@
         "shapes": 22,
         "asset": "case-gallery/assets/f853c208ff4d0c967576d59e",
         "video": "case-gallery/assets/f853c208ff4d0c967576d59e.mp4"
+      },
+      {
+        "title": "Heated water-bath apparatus",
+        "ext": ".png",
+        "width": 336,
+        "height": 730,
+        "shapes": 48,
+        "asset": "case-gallery/assets/a57ddd631d9be1ba224aabc1",
+        "preview": "case-gallery/assets/a57ddd631d9be1ba224aabc1-preview.webp",
+        "video": "case-gallery/assets/a57ddd631d9be1ba224aabc1.mp4"
+      },
+      {
+        "title": "Resistor circuit with meters and switches",
+        "ext": ".png",
+        "width": 783,
+        "height": 608,
+        "shapes": 55,
+        "asset": "case-gallery/assets/d7bf271ca9221d3d2df971cb",
+        "preview": "case-gallery/assets/d7bf271ca9221d3d2df971cb-preview.webp",
+        "video": "case-gallery/assets/d7bf271ca9221d3d2df971cb.mp4"
+      },
+      {
+        "title": "Oil pumpjack mechanism",
+        "ext": ".png",
+        "width": 1904,
+        "height": 2053,
+        "shapes": 73,
+        "asset": "case-gallery/assets/a54987c8842162ad0a0b06bd",
+        "preview": "case-gallery/assets/a54987c8842162ad0a0b06bd-preview.webp",
+        "video": "case-gallery/assets/a54987c8842162ad0a0b06bd.mp4"
+      },
+      {
+        "title": "Rotating coil between magnetic poles",
+        "ext": ".png",
+        "width": 779,
+        "height": 805,
+        "shapes": 48,
+        "asset": "case-gallery/assets/75e08d0acb9c29efd67052b9",
+        "preview": "case-gallery/assets/75e08d0acb9c29efd67052b9-preview.webp",
+        "video": "case-gallery/assets/75e08d0acb9c29efd67052b9.mp4"
       }
     ]
   },

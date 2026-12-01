@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="730" viewBox="0 0 336 730" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="336" height="730"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(-196.68292682927 0) scale(0.71261930010604 0.712890625)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>支架固定的滴管、盛液烧瓶及浸入烧瓶中的液体。</title>
+
+  <g id="support-stand" fill="white" stroke="black" stroke-width="7">
+    <rect x="366" y="0" width="11" height="964"/>
+    <rect x="300" y="65" width="363" height="14"/>
+    <rect x="300" y="263" width="209" height="14"/>
+    <rect x="300" y="659" width="190" height="11"/>
+    <rect x="352" y="59" width="40" height="27"/>
+    <rect x="352" y="256" width="40" height="27"/>
+    <rect x="352" y="652" width="40" height="27"/>
+  </g>
+
+  <g id="upper-support" fill="none" stroke="black" stroke-width="7">
+    <line x1="600" y1="79" x2="600" y2="124"/>
+    <circle cx="600" cy="133" r="9" fill="white"/>
+  </g>
+
+  <g id="thermometer" fill="none" stroke="black" stroke-width="7">
+    <path d="M591 179V153Q591 142 600 142 609 142 609 153V554Q609 575 600 575 591 575 591 554Z"/>
+    <line x1="600" y1="174" x2="600" y2="529"/>
+    <path d="M573 208H632V563Q632 592 600 592 573 592 573 563Z"/>
+    <line x1="600" y1="528" x2="600" y2="549" stroke-width="11"/>
+  </g>
+
+  <g id="support-clamp" fill="white" stroke="black" stroke-width="7">
+    <path d="M510 263Q510 257 517 257H657Q664 257 664 264V277Q664 284 657 284H517Q510 284 510 278"/>
+  </g>
+
+  <g id="round-bottom-flask" fill="none" stroke="black" stroke-width="7">
+    <path d="M490 399H709L698 415V633Q698 652 679 652H508Q487 652 487 633V434Q487 415 463 414 472 399 490 399Z"/>
+    <line x1="487" y1="500" x2="698" y2="500"/>
+    <rect x="487" y="652" width="210" height="22" fill="white"/>
+  </g>
+
+  <g id="flask-liquid" fill="none" stroke="black" stroke-width="7">
+    <path d="M489 520H516M533 520H567M581 520H605M620 520H658M676 520H698"/>
+    <path d="M489 542H508M525 542H555M571 542H602M618 542H651M667 542H698"/>
+    <path d="M489 566H516M534 566H567M583 566H609M625 566H658M676 566H698"/>
+    <path d="M489 589H508M525 589H555M571 589H605M621 589H655M671 589H698"/>
+    <path d="M489 613H516M534 613H567M583 613H616M632 613H663M679 613H698"/>
+    <path d="M489 635H508M525 635H555M573 635H605M621 635H655M671 635H698"/>
+  </g>
+
+  <g id="flask-outlet-and-filament" fill="none" stroke="black" stroke-width="6">
+    <path d="M525 675Q547 691 553 722 559 747 580 756"/>
+    <path d="M553 675Q570 689 570 720L577 744"/>
+    <path d="M580 756Q571 730 580 705L588 682Q605 700 600 735L594 753"/>
+    <path d="M588 697Q594 718 586 747"/>
+    <path d="M602 753Q608 735 608 714 609 687 630 679L652 675"/>
+    <path d="M602 756Q622 747 626 727 633 694 673 682"/>
+    <path d="M577 753 588 730 596 753Z" fill="black" stroke-width="3"/>
+  </g>
+
+  <g id="affodil" fill="white" stroke="black" stroke-width="6">
+    <path d="M558 777 558 813Q558 822 550 827L499 852Q481 861 483 869L523 947 517 961H657L649 947 691 869Q694 861 677 852L628 827Q618 822 618 813L618 777Z"/>
+    <rect x="558" y="760" width="58" height="15"/>
+    <rect x="559" y="775" width="55" height="42"/>
+    <path d="M567 780H608L602 816H573Z"/>
+  </g>
+
+  <g id="flask-bottom-liquid" fill="none" stroke="black" stroke-width="6">
+    <line x1="484" y1="869" x2="690" y2="869"/>
+    <path d="M496 885H577M608 885H685"/>
+    <path d="M504 899H577M611 899H679"/>
+    <path d="M510 913H561M577 913H671"/>
+    <path d="M516 927H577M605 927H666"/>
+    <path d="M523 941H661"/>
+    <path d="M526 953H651"/>
+    <path d="M503 888 513 906M516 916 526 935M530 941 538 953M670 888 661 906M657 916 648 935M645 941 638 953" stroke-width="4"/>
+  </g>
+
+  <g id="lower-filament" fill="none" stroke="black" stroke-width="6">
+    <path d="M588 819Q577 841 577 866 574 892 591 905 611 918 620 932"/>
+    <path d="M600 819Q588 846 588 869 586 889 602 900 625 912 629 927 632 939 618 943 605 946 599 939"/>
+    <path d="M586 830 594 837M583 848 590 855M583 867 588 875M584 885 593 893M594 902 605 910M612 916 622 924" stroke-width="4"/>
+  </g>
+
+  <g id="stand-base" fill="white" stroke="black" stroke-width="7">
+    <path d="M280 980 305 965H728L745 980V1022H664L652 1006H372L361 1022H280Z"/>
+    <line x1="280" y1="980" x2="745" y2="980"/>
+  </g>
+</svg>
+</g></g>
+</svg>

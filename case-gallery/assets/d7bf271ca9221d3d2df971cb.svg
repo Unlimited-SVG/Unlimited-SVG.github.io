@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="783" height="608" viewBox="0 0 783 608" overflow="hidden">
+<defs><clipPath id="svg-canvas-crop" clipPathUnits="userSpaceOnUse"><rect width="783" height="608"/></clipPath></defs>
+<g clip-path="url(#svg-canvas-crop)"><g transform="translate(0 -87.567295597484) scale(0.7646484375 0.76477987421384)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <circle id="junction" r="13" cy="115"/>
+    <circle id="terminal" r="16" fill="#ffffbf" stroke="#080808" cy="115" stroke-width="5"/>
+  </defs>
+
+  <g id="background">
+    <path d="M0 115H1024V909H0Z" fill="#fff"/>
+  </g>
+
+  <g id="circuit-wires" fill="none" stroke="#080808" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <path d="M132 188H29V868H966V509"/>
+    <path d="M219 186H474"/>
+    <path d="M500 186H606"/>
+    <path d="M705 184H963V422"/>
+    <path d="M29 371H203"/>
+    <path d="M302 369H739"/>
+    <path d="M889 371H966"/>
+    <path d="M29 567H114"/>
+    <path d="M214 566H345"/>
+    <path d="M433 563H612"/>
+    <path d="M763 563H966"/>
+    <path d="M29 710H439"/>
+    <path d="M539 708H966"/>
+    <path d="M526 369V563"/>
+  </g>
+
+  <g id="battery" fill="none" stroke="#080808" stroke-linecap="round" stroke-width="5">
+    <path d="M474 136V234"/>
+    <path d="M500 158V214"/>
+  </g>
+
+  <g id="contact-marks" fill="none" stroke="#080808" stroke-linecap="round" stroke-width="5">
+    <path d="M141 180 223 148"/>
+    <path d="M353 557 436 524"/>
+    <path d="M966 441 1004 512"/>
+  </g>
+
+  <g id="components" fill="#ffffbf" stroke="#080808" stroke-width="5">
+    <circle cx="655" cy="184" r="50"/>
+    <circle cx="253" cy="370" r="50"/>
+    <circle cx="164" cy="567" r="50"/>
+    <circle cx="489" cy="708" r="50"/>
+    <path d="M739 352H889V391H739Z"/>
+    <path d="M612 543H763V583H612Z"/>
+    <path d="M433 850H583V889H433Z"/>
+  </g>
+
+  <g id="terminal-contacts" font-size="21">
+    <use href="#terminal" x="147" y="75"/>
+    <use href="#terminal" x="360" y="450"/>
+    <use href="#terminal" x="963" y="322"/>
+  </g>
+
+  <g id="power-direction" fill="#080808" font-size="21">
+    <path d="M686 551V452H840V547H835V457H691V512H686Z"/>
+    <path d="M672 504 688 513 705 504 688 540Z"/>
+    <text x="618" y="528" font-family="Times New Roman, Times, serif" font-size="75" data-ocr="P">P</text>
+  </g>
+
+  <g id="junctions" fill="#000" font-size="21">
+    <use href="#junction" x="30" y="257"/>
+    <use href="#junction" x="526" y="255"/>
+    <use href="#junction" x="966" y="257"/>
+    <use href="#junction" x="30" y="454"/>
+    <use href="#junction" x="526" y="448"/>
+    <use href="#junction" x="835" y="444"/>
+    <use href="#junction" x="966" y="448"/>
+    <use href="#junction" x="30" y="593"/>
+    <use href="#junction" x="964" y="595"/>
+  </g>
+
+  <g id="component-labels" fill="#000" font-family="Times New Roman, Times, serif" font-size="75" text-anchor="middle">
+    <text x="655" y="203" data-ocr="A1">A<tspan font-size="45" baseline-shift="sub">1</tspan></text>
+    <text x="253" y="394" data-ocr="V1">V<tspan font-size="45" baseline-shift="sub">1</tspan></text>
+    <text x="164" y="588" data-ocr="A2">A<tspan font-size="45" baseline-shift="sub">2</tspan></text>
+    <text x="489" y="733" data-ocr="V2">V<tspan font-size="45" baseline-shift="sub">2</tspan></text>
+  </g>
+
+  <g id="terminal-labels" fill="#000" font-family="Times New Roman, Times, serif" font-size="71">
+    <text x="184" y="254" data-ocr="S1">S<tspan font-size="45" baseline-shift="sub">1</tspan></text>
+    <text x="378" y="644" data-ocr="S2">S<tspan font-size="45" baseline-shift="sub">2</tspan></text>
+    <text x="893" y="508" data-ocr="S3">S<tspan font-size="45" baseline-shift="sub">3</tspan></text>
+  </g>
+
+  <g id="resistor-labels" fill="#000" font-family="Times New Roman, Times, serif" font-size="71" text-anchor="middle">
+    <text x="812" y="329" data-ocr="R1"><tspan font-style="italic">R</tspan><tspan font-size="45" baseline-shift="sub">1</tspan></text>
+    <text x="701" y="645" data-ocr="R2"><tspan font-style="italic">R</tspan><tspan font-size="45" baseline-shift="sub">2</tspan></text>
+    <text x="527" y="827" data-ocr="R3"><tspan font-style="italic">R</tspan><tspan font-size="45" baseline-shift="sub">3</tspan></text>
+  </g>
+</svg>
+</g></g>
+</svg>
