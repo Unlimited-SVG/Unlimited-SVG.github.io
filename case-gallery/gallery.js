@@ -349,7 +349,9 @@ bindRow(strip, n => {
 
 async function start() {
   try {
-    const response = await fetch(new URL('./catalog.json', import.meta.url), { cache: 'no-cache' });
+    const catalogUrl = new URL('./catalog.json', import.meta.url);
+    catalogUrl.search = new URL(import.meta.url).search;
+    const response = await fetch(catalogUrl, { cache: 'no-cache' });
     if (!response.ok) throw new Error('Catalog unavailable');
     catalog = await response.json();
     scenes.replaceChildren(...catalog.map((group, i) => {

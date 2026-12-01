@@ -5,158 +5,122 @@
     "cases": [
       {
         "title": "Rainbow over the valley",
-        "caption": "A rainbow meets a patchwork of green fields at the edge of town.",
-        "asset": "new_categories095/dense/dense_00364",
         "ext": ".jpg",
         "width": 1536,
         "height": 1024,
         "shapes": 301,
-        "score": 0.9535601186764829,
-        "video": "new_categories095/rendered/videos/dense/dense_00364.mp4",
-        "preview": "case-gallery/originals/dense_00364.webp",
-        "source_group": "dense"
+        "asset": "case-gallery/assets/1056d11ef10ff8c11396cf7f",
+        "preview": "case-gallery/assets/1056d11ef10ff8c11396cf7f-preview.webp",
+        "video": "case-gallery/assets/1056d11ef10ff8c11396cf7f.mp4"
       },
       {
         "title": "CCTV Headquarters at dusk",
-        "caption": "An illuminated angular building rises above intersecting trails of traffic.",
-        "asset": "human/prepared/human_04",
         "ext": ".jpg",
         "width": 826,
         "height": 1174,
         "shapes": 213,
-        "score": 0.9039153405672629,
-        "preview": "case-gallery/originals/human_04.webp",
-        "video": "human/rendered/videos/human_04.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/7de1d404313a527e24866cf4",
+        "preview": "case-gallery/assets/7de1d404313a527e24866cf4-preview.webp",
+        "video": "case-gallery/assets/7de1d404313a527e24866cf4.mp4"
       },
       {
         "title": "Shanghai skyline by the river",
-        "caption": "The Oriental Pearl Tower and riverside skyline rise above a garden and reflective sculpture.",
-        "asset": "human/prepared/human_07",
         "ext": ".jpg",
         "width": 747,
         "height": 996,
         "shapes": 464,
-        "score": 0.9235400652337025,
-        "preview": "case-gallery/originals/human_07.webp",
-        "video": "human/rendered/videos/human_07.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/eaade9ed9f2936ce4607f5b8",
+        "preview": "case-gallery/assets/eaade9ed9f2936ce4607f5b8-preview.webp",
+        "video": "case-gallery/assets/eaade9ed9f2936ce4607f5b8.mp4"
       },
       {
         "title": "Golden fish on a platter",
-        "caption": "A crisp golden fish with a raised tail, red sauce and a green garnish.",
-        "asset": "human/prepared/human_05",
         "ext": ".jpg",
         "width": 640,
         "height": 1058,
         "shapes": 227,
-        "score": 0.9377642752768629,
-        "preview": "case-gallery/originals/human_05.webp",
-        "video": "human/rendered/videos/human_05.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/d177dffd664997b4dead945d",
+        "preview": "case-gallery/assets/d177dffd664997b4dead945d-preview.webp",
+        "video": "case-gallery/assets/d177dffd664997b4dead945d.mp4"
       },
       {
         "title": "White blossoms and green buds",
-        "caption": "White flowers and pale green buds on a leafy stem against a soft gray background.",
-        "asset": "human/prepared/human_11",
         "ext": ".png",
         "width": 266,
         "height": 328,
         "shapes": 114,
-        "score": 0.9002834947312243,
-        "preview": "case-gallery/originals/human_11.webp",
-        "video": "human/rendered/videos/human_11.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/f1ab39f62bc282a684288298",
+        "preview": "case-gallery/assets/f1ab39f62bc282a684288298-preview.webp",
+        "video": "case-gallery/assets/f1ab39f62bc282a684288298.mp4"
       },
       {
         "title": "Natural image · 01",
-        "caption": "Natural image, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/natural/natural_00003",
         "ext": ".jpg",
         "width": 595,
         "height": 719,
         "shapes": 87,
-        "score": 0.9669234238731808,
-        "video": "new_categories095/rendered/videos/natural/natural_00003.mp4",
-        "preview": "case-gallery/originals/natural_00003.webp",
-        "source_group": "natural"
+        "asset": "case-gallery/assets/d57de0cfd43e1747dcfb6b8f",
+        "preview": "case-gallery/assets/d57de0cfd43e1747dcfb6b8f-preview.webp",
+        "video": "case-gallery/assets/d57de0cfd43e1747dcfb6b8f.mp4"
       },
       {
         "title": "Natural image · 02",
-        "caption": "Natural image, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/natural/natural_00007",
         "ext": ".jpg",
         "width": 1000,
         "height": 750,
         "shapes": 124,
-        "score": 0.9633622890023683,
-        "video": "new_categories095/rendered/videos/natural/natural_00007.mp4",
-        "preview": "case-gallery/originals/natural_00007.webp",
-        "source_group": "natural"
+        "asset": "case-gallery/assets/8fa453c7dd02b4403e05d811",
+        "preview": "case-gallery/assets/8fa453c7dd02b4403e05d811-preview.webp",
+        "video": "case-gallery/assets/8fa453c7dd02b4403e05d811.mp4"
       },
       {
         "title": "Natural image · 03",
-        "caption": "Natural image, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/natural/natural_00015",
         "ext": ".jpg",
         "width": 1536,
         "height": 983,
         "shapes": 255,
-        "score": 0.9502295868675741,
-        "video": "new_categories095/rendered/videos/natural/natural_00015.mp4",
-        "preview": "case-gallery/originals/natural_00015.webp",
-        "source_group": "natural"
+        "asset": "case-gallery/assets/4ddd674dbd58765b726a0d8e",
+        "preview": "case-gallery/assets/4ddd674dbd58765b726a0d8e-preview.webp",
+        "video": "case-gallery/assets/4ddd674dbd58765b726a0d8e.mp4"
       },
       {
         "title": "Natural image · 05",
-        "caption": "Natural image, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/natural/natural_00041",
         "ext": ".jpg",
         "width": 1024,
         "height": 1536,
         "shapes": 118,
-        "score": 0.9599442164499687,
-        "video": "new_categories095/rendered/videos/natural/natural_00041.mp4",
-        "preview": "case-gallery/originals/natural_00041.webp",
-        "source_group": "natural"
+        "asset": "case-gallery/assets/3f106a3343e404b8911cfec8",
+        "preview": "case-gallery/assets/3f106a3343e404b8911cfec8-preview.webp",
+        "video": "case-gallery/assets/3f106a3343e404b8911cfec8.mp4"
       },
       {
         "title": "Natural image · 08",
-        "caption": "Natural image, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/natural/natural_00048",
         "ext": ".jpg",
         "width": 1152,
         "height": 1536,
         "shapes": 67,
-        "score": 0.9559277511910564,
-        "video": "new_categories095/rendered/videos/natural/natural_00048.mp4",
-        "preview": "case-gallery/originals/natural_00048.webp",
-        "source_group": "natural"
+        "asset": "case-gallery/assets/957eb8b852a17c8442765630",
+        "preview": "case-gallery/assets/957eb8b852a17c8442765630-preview.webp",
+        "video": "case-gallery/assets/957eb8b852a17c8442765630.mp4"
       },
       {
         "title": "A visitor among the flowers",
-        "caption": "A small bird perches above a loose band of pink blossoms.",
-        "asset": "new_categories095/natural/natural_00058",
         "ext": ".jpg",
         "width": 1536,
         "height": 1024,
         "shapes": 226,
-        "score": 0.9549,
-        "preview": "case-gallery/originals/natural_00058.webp",
-        "source_group": "lifestyle"
+        "asset": "case-gallery/assets/13e116f6f3f6749b9484abd5",
+        "preview": "case-gallery/assets/13e116f6f3f6749b9484abd5-preview.webp"
       },
       {
         "title": "A path out to sea",
-        "caption": "A narrow walkway winds between dark rocks before meeting the pale horizon.",
-        "asset": "new_categories095/dense/dense_00366",
         "ext": ".jpg",
         "width": 1536,
         "height": 1024,
         "shapes": 199,
-        "score": 0.9574740170200893,
-        "video": "new_categories095/rendered/videos/dense/dense_00366.mp4",
-        "preview": "case-gallery/originals/dense_00366.webp",
-        "source_group": "dense"
+        "asset": "case-gallery/assets/f476711087fa9ad5337f8ad7",
+        "preview": "case-gallery/assets/f476711087fa9ad5337f8ad7-preview.webp",
+        "video": "case-gallery/assets/f476711087fa9ad5337f8ad7.mp4"
       }
     ]
   },
@@ -165,150 +129,104 @@
     "label": "Scenes",
     "cases": [
       {
-        "asset": "accepted095_verified/embodied/embodied_embodied_107",
+        "title": "Dining table with plates and utensils in warm indoor light.",
         "ext": ".jpg",
         "width": 1920,
         "height": 1080,
         "shapes": 100,
-        "score": 0.9861538695077583,
-        "svg_source": "training_reference",
-        "source_group": "embodied",
-        "title": "Dining table with plates and utensils in warm indoor light.",
-        "caption": "A tabletop arrangement of plates and utensils viewed from above.",
-        "video": "accepted095_verified/rendered/videos/embodied/embodied_embodied_107.mp4"
+        "asset": "case-gallery/assets/871adebdd3ff7c58eaa5e745",
+        "video": "case-gallery/assets/871adebdd3ff7c58eaa5e745.mp4"
       },
       {
-        "asset": "accepted095_verified/embodied/embodied_embodied_139",
+        "title": "Hands working at a desk beside a monitor.",
         "ext": ".jpg",
         "width": 1920,
         "height": 1080,
         "shapes": 141,
-        "score": 0.9726270137279778,
-        "svg_source": "training_reference",
-        "source_group": "embodied",
-        "title": "Hands working at a desk beside a monitor.",
-        "caption": "A close overhead view of hands manipulating an object on a desk.",
-        "video": "accepted095_verified/rendered/videos/embodied/embodied_embodied_139.mp4"
+        "asset": "case-gallery/assets/f0074b2b642f577b6d643361",
+        "video": "case-gallery/assets/f0074b2b642f577b6d643361.mp4"
       },
       {
-        "asset": "accepted095_verified/embodied/embodied_embodied_016",
+        "title": "Bathroom counter with twin sinks and toiletries.",
         "ext": ".jpg",
         "width": 1920,
         "height": 1080,
         "shapes": 126,
-        "score": 0.9807106253461096,
-        "svg_source": "training_reference",
-        "source_group": "embodied",
-        "title": "Bathroom counter with twin sinks and toiletries.",
-        "caption": "A bathroom counter framed by two sinks, soap, and grooming items.",
-        "video": "accepted095_verified/rendered/videos/embodied/embodied_embodied_016.mp4"
+        "asset": "case-gallery/assets/985f0dca251e27f132d76e53",
+        "video": "case-gallery/assets/985f0dca251e27f132d76e53.mp4"
       },
       {
-        "asset": "accepted095_verified/embodied/embodied_extra_0386",
+        "title": "Bright gym with stationary exercise equipment.",
         "ext": ".jpg",
         "width": 1600,
         "height": 900,
         "shapes": 222,
-        "score": 0.9730188443817014,
-        "svg_source": "training_reference",
-        "source_group": "embodied",
-        "title": "Bright gym with stationary exercise equipment.",
-        "caption": "A well-lit exercise room with a stationary bike, bench, and mats.",
-        "video": "accepted095_verified/rendered/videos/embodied/embodied_extra_0386.mp4"
+        "asset": "case-gallery/assets/be67371ccade3b9a444abc3f",
+        "video": "case-gallery/assets/be67371ccade3b9a444abc3f.mp4"
       },
       {
-        "asset": "accepted095_verified/embodied/embodied_extra_0094",
+        "title": "Colorful skates and protective gear on a wood floor.",
         "ext": ".jpg",
         "width": 1920,
         "height": 1080,
         "shapes": 243,
-        "score": 0.9847913131311418,
-        "svg_source": "training_reference",
-        "source_group": "embodied",
-        "title": "Colorful skates and protective gear on a wood floor.",
-        "caption": "A floor-level view of colorful skates and related protective gear.",
-        "video": "accepted095_verified/rendered/videos/embodied/embodied_extra_0094.mp4"
+        "asset": "case-gallery/assets/6b49f0eb0d5ad298dd8bce6a",
+        "video": "case-gallery/assets/6b49f0eb0d5ad298dd8bce6a.mp4"
       },
       {
-        "asset": "accepted095_verified/autodrive/autodrive_autodrive_062",
+        "title": "Daylight industrial parking area.",
         "ext": ".jpg",
         "width": 1280,
         "height": 720,
         "shapes": 173,
-        "score": 0.9830896245045528,
-        "svg_source": "training_reference",
-        "source_group": "driving",
-        "title": "Daylight industrial parking area.",
-        "caption": "A forward-facing daylight view of an industrial building and parked cars.",
-        "video": "accepted095_verified/rendered/videos/autodrive/autodrive_autodrive_062.mp4"
+        "asset": "case-gallery/assets/ae2c73d486415e3df423d177",
+        "video": "case-gallery/assets/ae2c73d486415e3df423d177.mp4"
       },
       {
-        "asset": "accepted095_verified/autodrive/autodrive_autodrive_008",
+        "title": "Rainy divided highway with illuminated bridge cables.",
         "ext": ".jpg",
         "width": 1280,
         "height": 720,
         "shapes": 175,
-        "score": 0.9804003680243911,
-        "svg_source": "training_reference",
-        "source_group": "driving",
-        "title": "Rainy divided highway with illuminated bridge cables.",
-        "caption": "Night driving on a wet multi-lane road with bright reflections and bridge lights.",
-        "video": "accepted095_verified/rendered/videos/autodrive/autodrive_autodrive_008.mp4"
+        "asset": "case-gallery/assets/7a361382f7c16c6a2452f9fc",
+        "video": "case-gallery/assets/7a361382f7c16c6a2452f9fc.mp4"
       },
       {
-        "asset": "accepted095_verified/autodrive/autodrive_extra_0129",
+        "title": "Night city avenue approaching a wide zebra crossing.",
         "ext": ".jpg",
         "width": 1280,
         "height": 720,
         "shapes": 191,
-        "score": 0.9800781379295248,
-        "svg_source": "training_reference",
-        "source_group": "driving",
-        "title": "Night city avenue approaching a wide zebra crossing.",
-        "caption": "A downtown street view centered on a broad zebra crossing and signalized intersection.",
-        "video": "accepted095_verified/rendered/videos/autodrive/autodrive_extra_0129.mp4"
+        "asset": "case-gallery/assets/49f3939e2188930095dd78c3",
+        "video": "case-gallery/assets/49f3939e2188930095dd78c3.mp4"
       },
       {
-        "asset": "accepted095_verified/autodrive/autodrive_extra_0185",
+        "title": "Twilight single-lane road bordered by hedges.",
         "ext": ".jpg",
         "width": 1600,
         "height": 900,
         "shapes": 119,
-        "score": 0.9835086505149698,
-        "svg_source": "training_reference",
-        "source_group": "driving",
-        "title": "Twilight single-lane road bordered by hedges.",
-        "caption": "A dim twilight drive along a narrow road with hedges and a painted edge line.",
-        "video": "accepted095_verified/rendered/videos/autodrive/autodrive_extra_0185.mp4"
+        "asset": "case-gallery/assets/146d56019b1c69d936da0ac5",
+        "video": "case-gallery/assets/146d56019b1c69d936da0ac5.mp4"
       },
       {
-        "asset": "accepted095_verified/autodrive/autodrive_extra_0388",
+        "title": "Night highway interchange with overhead direction signs.",
         "ext": ".jpg",
         "width": 1280,
         "height": 720,
         "shapes": 175,
-        "score": 0.9859399428587203,
-        "svg_source": "training_reference",
-        "source_group": "driving",
-        "title": "Night highway interchange with overhead direction signs.",
-        "caption": "A multi-lane highway scene with overhead directional signs and traffic.",
-        "video": "accepted095_verified/rendered/videos/autodrive/autodrive_extra_0388.mp4"
+        "asset": "case-gallery/assets/30674b9c42d08596ad408cf3",
+        "video": "case-gallery/assets/30674b9c42d08596ad408cf3.mp4"
       },
       {
-        "asset": "add_case/prepared/scenes1",
+        "title": "Cyclist on a tree-lined street",
         "ext": ".jpg",
         "width": 1448,
         "height": 938,
         "shapes": 258,
-        "corr": 0.9408039641778492,
-        "mae": 0.057082654915603936,
-        "score": 0.9415436474951406,
-        "source_group": "add_case",
-        "svg_source": "user_supplied",
-        "title": "Cyclist on a tree-lined street",
-        "caption": "A cyclist passes parked cars on a residential street bordered by trees.",
-        "preview": "case-gallery/originals/add_case_scenes1.webp",
-        "video": "add_case/rendered/videos/scenes1.mp4"
+        "asset": "case-gallery/assets/b889a6048b3e9bfbad7d3554",
+        "preview": "case-gallery/assets/b889a6048b3e9bfbad7d3554-preview.webp",
+        "video": "case-gallery/assets/b889a6048b3e9bfbad7d3554.mp4"
       }
     ]
   },
@@ -318,133 +236,101 @@
     "cases": [
       {
         "title": "Portrait in ceremonial dress",
-        "caption": "A red hat and embroidered robe against an ornate golden backdrop.",
-        "asset": "human/prepared/human_01",
         "ext": ".jpg",
         "width": 1033,
         "height": 800,
         "shapes": 293,
-        "score": 0.8641371540225198,
-        "preview": "case-gallery/originals/human_01.webp",
-        "video": "human/rendered/videos/human_01.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/e9fce4062c5047f6fa866e32",
+        "preview": "case-gallery/assets/e9fce4062c5047f6fa866e32-preview.webp",
+        "video": "case-gallery/assets/e9fce4062c5047f6fa866e32.mp4"
       },
       {
         "title": "Portrait with dark hair",
-        "caption": "A close-up portrait framed by long dark hair against a pale background.",
-        "asset": "human/prepared/human_02",
         "ext": ".jpg",
         "width": 550,
         "height": 542,
         "shapes": 206,
-        "score": 0.9144809800402336,
-        "preview": "case-gallery/originals/human_02.webp",
-        "video": "human/rendered/videos/human_02.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/5d2469f2a15f920fa9b0eba2",
+        "preview": "case-gallery/assets/5d2469f2a15f920fa9b0eba2-preview.webp",
+        "video": "case-gallery/assets/5d2469f2a15f920fa9b0eba2.mp4"
       },
       {
         "title": "Character against an explosion",
-        "caption": "A helmeted game character stands before a bright explosion and a steel bridge.",
-        "asset": "human/prepared/human_03",
         "ext": ".jpg",
         "width": 1920,
         "height": 1080,
         "shapes": 394,
-        "score": 0.9180074937871796,
-        "preview": "case-gallery/originals/human_03.webp",
-        "video": "human/rendered/videos/human_03.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/a071a727c401e77dea920424",
+        "preview": "case-gallery/assets/a071a727c401e77dea920424-preview.webp",
+        "video": "case-gallery/assets/a071a727c401e77dea920424.mp4"
       },
       {
         "title": "Portrait in a navy suit",
-        "caption": "A formal portrait with a white shirt and navy jacket against a dark gray background.",
-        "asset": "human/prepared/human_06",
         "ext": ".jpg",
         "width": 1011,
         "height": 1080,
         "shapes": 199,
-        "score": 0.9397156176139473,
-        "preview": "case-gallery/originals/human_06.webp",
-        "video": "human/rendered/videos/human_06.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/e9843df0bc502069b3bacee3",
+        "preview": "case-gallery/assets/e9843df0bc502069b3bacee3-preview.webp",
+        "video": "case-gallery/assets/e9843df0bc502069b3bacee3.mp4"
       },
       {
         "title": "Portrait with folded arms",
-        "caption": "A smiling portrait in a dark suit and white shirt against a pale background.",
-        "asset": "human/prepared/human_08",
         "ext": ".jpg",
         "width": 1242,
         "height": 1116,
         "shapes": 227,
-        "score": 0.968597789956058,
-        "preview": "case-gallery/originals/human_08.webp",
-        "video": "human/rendered/videos/human_08.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/f16e29664bbe62c9690dfaaf",
+        "preview": "case-gallery/assets/f16e29664bbe62c9690dfaaf-preview.webp",
+        "video": "case-gallery/assets/f16e29664bbe62c9690dfaaf.mp4"
       },
       {
         "title": "Portrait in a striped shirt",
-        "caption": "A close-up portrait with dark hair and a cream striped shirt against a warm neutral background.",
-        "asset": "human/prepared/human_09",
         "ext": ".jpg",
         "width": 690,
         "height": 1227,
         "shapes": 332,
-        "score": 0.9168986318373895,
-        "preview": "case-gallery/originals/human_09.webp",
-        "video": "human/rendered/videos/human_09.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/945a858e8d40d9f1a6e0b182",
+        "preview": "case-gallery/assets/945a858e8d40d9f1a6e0b182-preview.webp",
+        "video": "case-gallery/assets/945a858e8d40d9f1a6e0b182.mp4"
       },
       {
         "title": "Portrait with a yellow tie",
-        "caption": "A dark suit and striped yellow tie against a warm orange and gold background.",
-        "asset": "human/prepared/human_10",
         "ext": ".jpg",
         "width": 640,
         "height": 821,
         "shapes": 235,
-        "score": 0.9509430621209327,
-        "preview": "case-gallery/originals/human_10.webp",
-        "video": "human/rendered/videos/human_10.mp4",
-        "source_group": "human"
+        "asset": "case-gallery/assets/7b446f1fe9f3a9ba7bd81f17",
+        "preview": "case-gallery/assets/7b446f1fe9f3a9ba7bd81f17-preview.webp",
+        "video": "case-gallery/assets/7b446f1fe9f3a9ba7bd81f17.mp4"
       },
       {
         "title": "Basketball portrait",
-        "caption": "A person in a dark top holding a basketball, reconstructed by the demo model.",
-        "asset": "human/prepared/human_12",
         "ext": ".jpeg",
         "width": 1999,
         "height": 1280,
         "shapes": 142,
-        "score": 0.9648829653274458,
-        "source_group": "human",
-        "svg_source": "demo_model_inference",
-        "preview": "case-gallery/originals/human_12.webp",
-        "video": "human/rendered/videos/human_12.mp4"
+        "asset": "case-gallery/assets/148ee710c02b9988927fa401",
+        "preview": "case-gallery/assets/148ee710c02b9988927fa401-preview.webp",
+        "video": "case-gallery/assets/148ee710c02b9988927fa401.mp4"
       },
       {
         "title": "Natural image · 06",
-        "caption": "Natural image, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/natural/natural_00045",
         "ext": ".jpg",
         "width": 512,
         "height": 512,
         "shapes": 103,
-        "score": 0.9567141968817644,
-        "video": "new_categories095/rendered/videos/natural/natural_00045.mp4",
-        "preview": "case-gallery/originals/natural_00045.webp",
-        "source_group": "natural"
+        "asset": "case-gallery/assets/78b1aca981fba1ff23b454c1",
+        "preview": "case-gallery/assets/78b1aca981fba1ff23b454c1-preview.webp",
+        "video": "case-gallery/assets/78b1aca981fba1ff23b454c1.mp4"
       },
       {
         "title": "Basketball figurine",
-        "caption": "A numbered jersey and bright blue shoes stand out against a plain white ground.",
-        "asset": "new_categories095/natural/natural_00046",
         "ext": ".jpg",
         "width": 512,
         "height": 512,
         "shapes": 108,
-        "score": 0.9577,
-        "framing": "contain",
-        "source_group": "lifestyle"
+        "asset": "case-gallery/assets/d1942792bcb56dcbe08aa8e5"
       }
     ]
   },
@@ -454,122 +340,92 @@
     "cases": [
       {
         "title": "Four characters in ink",
-        "caption": "Four bold characters span warm orange paper beneath a small red seal.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_014",
         "ext": ".jpg",
         "width": 690,
         "height": 326,
         "shapes": 54,
-        "score": 0.9751,
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/87d73c4b685ceb51598cb7f4"
       },
       {
         "title": "Changes in brush weight",
-        "caption": "A broad sweep of black ink gives way to columns of finer writing.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_154",
         "ext": ".jpg",
         "width": 3400,
         "height": 1780,
         "shapes": 72,
-        "score": 0.978,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_154.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/2691840b57ba6c4b5bbd7bbd",
+        "preview": "case-gallery/assets/2691840b57ba6c4b5bbd7bbd-preview.webp"
       },
       {
         "title": "A circular inscription",
-        "caption": "Vertical lines of ink sit inside a round field with a wide pale mount.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_121",
         "ext": ".jpg",
         "width": 3400,
         "height": 2807,
         "shapes": 119,
-        "score": 0.9746,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_121.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/5a19a48a97e1c0fd13192024",
+        "preview": "case-gallery/assets/5a19a48a97e1c0fd13192024-preview.webp"
       },
       {
         "title": "The narrow hanging scroll",
-        "caption": "A dark outer mount frames a slender column of brushwork.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_160",
         "ext": ".jpg",
         "width": 834,
         "height": 3400,
         "shapes": 129,
-        "score": 0.9808,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_160.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/26eb1e305d2cf17c0d634a63",
+        "preview": "case-gallery/assets/26eb1e305d2cf17c0d634a63-preview.webp"
       },
       {
         "title": "Impressions in red",
-        "caption": "Two red seal impressions punctuate the grain of pale paper.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_162",
         "ext": ".jpg",
         "width": 1765,
         "height": 3400,
         "shapes": 98,
-        "score": 0.9787,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_162.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/2df1edf0962f29831930322c",
+        "preview": "case-gallery/assets/2df1edf0962f29831930322c-preview.webp"
       },
       {
         "title": "Writing across a fold",
-        "caption": "Rows of flowing script span the visible join in the sheet.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_197",
         "ext": ".jpg",
         "width": 3400,
         "height": 2550,
         "shapes": 144,
-        "score": 0.9696,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_197.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/49b75932caf6f8d36b34be02",
+        "preview": "case-gallery/assets/49b75932caf6f8d36b34be02-preview.webp"
       },
       {
         "title": "Two columns on brown paper",
-        "caption": "Fine characters and a small seal sit against a warm, mottled ground.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_125",
         "ext": ".jpg",
         "width": 3400,
         "height": 3258,
         "shapes": 138,
-        "score": 0.9693,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_125.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/120822bce595a9cdf24c6c69",
+        "preview": "case-gallery/assets/120822bce595a9cdf24c6c69-preview.webp"
       },
       {
         "title": "A vertical inscription",
-        "caption": "Spaced black characters descend through a tall, pale strip.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_216",
         "ext": ".jpg",
         "width": 859,
         "height": 3400,
         "shapes": 151,
-        "score": 0.9861,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_216.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/b2036e4cddfbed0c04999bb6",
+        "preview": "case-gallery/assets/b2036e4cddfbed0c04999bb6-preview.webp"
       },
       {
         "title": "The long handscroll",
-        "caption": "Many short columns read across an unusually wide strip of paper.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_calligraphy_166",
         "ext": ".jpg",
         "width": 3400,
         "height": 514,
         "shapes": 180,
-        "score": 0.968,
-        "preview": "case-gallery/originals/calligraphy_calligraphy_166.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/c5b19983870e345c7ea37c19",
+        "preview": "case-gallery/assets/c5b19983870e345c7ea37c19-preview.webp"
       },
       {
         "title": "An open manuscript",
-        "caption": "Sparse writing on one page is set against the ruled lines of the facing leaf.",
-        "asset": "accepted095_verified/calligraphy/calligraphy_extra_0330",
         "ext": ".jpg",
         "width": 2000,
         "height": 1915,
         "shapes": 77,
-        "score": 0.9788,
-        "preview": "case-gallery/originals/calligraphy_extra_0330.webp",
-        "source_group": "calligraphy"
+        "asset": "case-gallery/assets/016eaec2fdbd991268f42273",
+        "preview": "case-gallery/assets/016eaec2fdbd991268f42273-preview.webp"
       }
     ]
   },
@@ -579,149 +435,113 @@
     "cases": [
       {
         "title": "Science diagram · 01",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00006",
         "ext": ".png",
         "width": 520,
         "height": 329,
         "shapes": 44,
-        "score": 0.9513810100149253,
-        "video": "new_categories095/rendered/videos/science/science_00006.mp4",
-        "preview": "case-gallery/originals/science_00006.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/364cf0115f240fe1d2f924f9",
+        "preview": "case-gallery/assets/364cf0115f240fe1d2f924f9-preview.webp",
+        "video": "case-gallery/assets/364cf0115f240fe1d2f924f9.mp4"
       },
       {
         "title": "Science diagram · 02",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00007",
         "ext": ".png",
         "width": 702,
         "height": 440,
         "shapes": 45,
-        "score": 0.9674057808367988,
-        "video": "new_categories095/rendered/videos/science/science_00007.mp4",
-        "preview": "case-gallery/originals/science_00007.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/2030811686f5c3d59bbe9edf",
+        "preview": "case-gallery/assets/2030811686f5c3d59bbe9edf-preview.webp",
+        "video": "case-gallery/assets/2030811686f5c3d59bbe9edf.mp4"
       },
       {
         "title": "Science diagram · 03",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00031",
         "ext": ".png",
         "width": 580,
         "height": 438,
         "shapes": 123,
-        "score": 0.9768979998585874,
-        "video": "new_categories095/rendered/videos/science/science_00031.mp4",
-        "preview": "case-gallery/originals/science_00031.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/1ea05c4c3ae4ff2a3ddc3a02",
+        "preview": "case-gallery/assets/1ea05c4c3ae4ff2a3ddc3a02-preview.webp",
+        "video": "case-gallery/assets/1ea05c4c3ae4ff2a3ddc3a02.mp4"
       },
       {
         "title": "Science diagram · 04",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00032",
         "ext": ".png",
         "width": 836,
         "height": 800,
         "shapes": 204,
-        "score": 0.9830636876138208,
-        "video": "new_categories095/rendered/videos/science/science_00032.mp4",
-        "preview": "case-gallery/originals/science_00032.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/e73fd3a32de21d8bad7ce9ff",
+        "preview": "case-gallery/assets/e73fd3a32de21d8bad7ce9ff-preview.webp",
+        "video": "case-gallery/assets/e73fd3a32de21d8bad7ce9ff.mp4"
       },
       {
         "title": "Science diagram · 05",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00042",
         "ext": ".png",
         "width": 947,
         "height": 575,
         "shapes": 68,
-        "score": 0.9584439296451391,
-        "video": "new_categories095/rendered/videos/science/science_00042.mp4",
-        "preview": "case-gallery/originals/science_00042.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/b7b998f172d2fa231645451b",
+        "preview": "case-gallery/assets/b7b998f172d2fa231645451b-preview.webp",
+        "video": "case-gallery/assets/b7b998f172d2fa231645451b.mp4"
       },
       {
         "title": "Science diagram · 06",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00045",
         "ext": ".png",
         "width": 500,
         "height": 248,
         "shapes": 67,
-        "score": 0.9526346141795909,
-        "video": "new_categories095/rendered/videos/science/science_00045.mp4",
-        "preview": "case-gallery/originals/science_00045.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/048df1f770679568e9702c06",
+        "preview": "case-gallery/assets/048df1f770679568e9702c06-preview.webp",
+        "video": "case-gallery/assets/048df1f770679568e9702c06.mp4"
       },
       {
         "title": "Science diagram · 07",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00056",
         "ext": ".png",
         "width": 1500,
         "height": 1125,
         "shapes": 110,
-        "score": 0.9671921066066708,
-        "video": "new_categories095/rendered/videos/science/science_00056.mp4",
-        "preview": "case-gallery/originals/science_00056.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/9159758ccca814ccd4297dea",
+        "preview": "case-gallery/assets/9159758ccca814ccd4297dea-preview.webp",
+        "video": "case-gallery/assets/9159758ccca814ccd4297dea.mp4"
       },
       {
         "title": "Science diagram · 08",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00058",
         "ext": ".png",
         "width": 545,
         "height": 432,
         "shapes": 37,
-        "score": 0.984782219600378,
-        "video": "new_categories095/rendered/videos/science/science_00058.mp4",
-        "preview": "case-gallery/originals/science_00058.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/6fd06b5d5340156db8a17389",
+        "preview": "case-gallery/assets/6fd06b5d5340156db8a17389-preview.webp",
+        "video": "case-gallery/assets/6fd06b5d5340156db8a17389.mp4"
       },
       {
         "title": "Science diagram · 09",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00059",
         "ext": ".png",
         "width": 550,
         "height": 408,
         "shapes": 22,
-        "score": 0.9632770703287983,
-        "video": "new_categories095/rendered/videos/science/science_00059.mp4",
-        "preview": "case-gallery/originals/science_00059.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/de0ddeb5f071b75239b3339d",
+        "preview": "case-gallery/assets/de0ddeb5f071b75239b3339d-preview.webp",
+        "video": "case-gallery/assets/de0ddeb5f071b75239b3339d.mp4"
       },
       {
         "title": "Science diagram · 10",
-        "caption": "Science diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/science/science_00068",
         "ext": ".png",
         "width": 632,
         "height": 420,
         "shapes": 67,
-        "score": 0.9718288981697647,
-        "video": "new_categories095/rendered/videos/science/science_00068.mp4",
-        "preview": "case-gallery/originals/science_00068.webp",
-        "source_group": "science"
+        "asset": "case-gallery/assets/27c66f50ff7a53ac2f09fcf0",
+        "preview": "case-gallery/assets/27c66f50ff7a53ac2f09fcf0-preview.webp",
+        "video": "case-gallery/assets/27c66f50ff7a53ac2f09fcf0.mp4"
       },
       {
-        "asset": "add_case/prepared/science1",
+        "title": "Solution A and Solution B",
         "ext": ".png",
         "width": 378,
         "height": 251,
         "shapes": 32,
-        "corr": 0.8585474768904613,
-        "mae": 0.022190488553514666,
-        "score": 0.9002891889850697,
-        "source_group": "add_case",
-        "svg_source": "user_supplied",
-        "title": "Solution A and Solution B",
-        "caption": "Two beakers with yellow solute particles, each containing 45 mL of solvent.",
-        "preview": "case-gallery/originals/add_case_science1.webp",
-        "video": "add_case/rendered/videos/science1.mp4"
+        "asset": "case-gallery/assets/5020499af64a3a1b94714b5a",
+        "preview": "case-gallery/assets/5020499af64a3a1b94714b5a-preview.webp",
+        "video": "case-gallery/assets/5020499af64a3a1b94714b5a.mp4"
       }
     ]
   },
@@ -731,157 +551,103 @@
     "cases": [
       {
         "title": "Research architecture diagram · 01",
-        "caption": "Research architecture diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/architecture/architecture_00001",
         "ext": ".png",
         "width": 1258,
         "height": 282,
         "shapes": 53,
-        "score": 0.9641277938543654,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00001.mp4",
-        "preview": "case-gallery/originals/architecture_00001.webp",
-        "source_group": "architecture"
+        "asset": "case-gallery/assets/dfd833fde0e616d19bf7d23d",
+        "preview": "case-gallery/assets/dfd833fde0e616d19bf7d23d-preview.webp",
+        "video": "case-gallery/assets/dfd833fde0e616d19bf7d23d.mp4"
       },
       {
         "title": "Research architecture diagram · 02",
-        "caption": "Research architecture diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/architecture/architecture_00011",
         "ext": ".png",
         "width": 1072,
         "height": 460,
         "shapes": 135,
-        "score": 0.9622566156228505,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00011.mp4",
-        "preview": "case-gallery/originals/architecture_00011.webp",
-        "source_group": "architecture"
+        "asset": "case-gallery/assets/55065997e8b5ab77cf4a6471",
+        "preview": "case-gallery/assets/55065997e8b5ab77cf4a6471-preview.webp",
+        "video": "case-gallery/assets/55065997e8b5ab77cf4a6471.mp4"
       },
       {
         "title": "Research architecture diagram · 03",
-        "caption": "Research architecture diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/architecture/architecture_00017",
         "ext": ".png",
         "width": 915,
         "height": 292,
         "shapes": 150,
-        "score": 0.975380819661027,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00017.mp4",
-        "preview": "case-gallery/originals/architecture_00017.webp",
-        "source_group": "architecture"
+        "asset": "case-gallery/assets/511ac0f3d463eccda25c4e71",
+        "preview": "case-gallery/assets/511ac0f3d463eccda25c4e71-preview.webp",
+        "video": "case-gallery/assets/511ac0f3d463eccda25c4e71.mp4"
       },
       {
         "title": "Research architecture diagram · 04",
-        "caption": "Research architecture diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/architecture/architecture_00018",
         "ext": ".png",
         "width": 962,
         "height": 295,
         "shapes": 99,
-        "score": 0.9594685476933968,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00018.mp4",
-        "preview": "case-gallery/originals/architecture_00018.webp",
-        "source_group": "architecture"
+        "asset": "case-gallery/assets/bc5b09f1c931fd7283a92325",
+        "preview": "case-gallery/assets/bc5b09f1c931fd7283a92325-preview.webp",
+        "video": "case-gallery/assets/bc5b09f1c931fd7283a92325.mp4"
       },
       {
         "title": "Research architecture diagram · 05",
-        "caption": "Research architecture diagram, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/architecture/architecture_00022",
         "ext": ".png",
         "width": 566,
         "height": 451,
         "shapes": 28,
-        "score": 0.9506173382889839,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00022.mp4",
-        "preview": "case-gallery/originals/architecture_00022.webp",
-        "source_group": "architecture"
+        "asset": "case-gallery/assets/6e8bdc6884883afbb3d8fd44",
+        "preview": "case-gallery/assets/6e8bdc6884883afbb3d8fd44-preview.webp",
+        "video": "case-gallery/assets/6e8bdc6884883afbb3d8fd44.mp4"
       },
       {
         "title": "Cotton flowering network linking leaf light signals to shoot-apex regulation",
-        "caption": "Leaf photoreceptors and the circadian clock regulate GhFT transport to the shoot apical meristem, where gibberellin, DELLA and floral regulators form interacting promotion and inhibition pathways.",
-        "asset": "new_categories095/biology/biology_00221",
         "ext": ".jpg",
         "width": 790,
         "height": 1143,
         "shapes": 97,
-        "score": 0.9763040827265392,
-        "video": "new_categories095/rendered/videos/biology/biology_00221.mp4",
-        "preview": "case-gallery/originals/biology_00221.webp",
-        "source_group": "biology",
-        "svg_source": "training_reference",
-        "provenance": {
-          "dataset": "bio2svg_paper_sol_20261118_svg",
-          "archive": "/home/slurm/data/bmu_mm1/zhaoxin58/bio2svg_paper_sol_20261118_svg/part-00000.tar",
-          "member": "part-00000-000000000220.json",
-          "uri": "bos://bmu-mm/qnt-data/zhaoxin/svg/photo_orig/bio_biomedica_diagram/ae70bd27c3fffb570a511be180b88293.jpg",
-          "image_sha256": "efe831ed18635ed77ae42c813470245d5fdd093a80a4d787c012425800bf7d31"
-        }
+        "asset": "case-gallery/assets/c4b01874eeab0599514bfe8f",
+        "preview": "case-gallery/assets/c4b01874eeab0599514bfe8f-preview.webp",
+        "video": "case-gallery/assets/c4b01874eeab0599514bfe8f.mp4"
       },
       {
         "title": "PointNet++ affordance network with FiLM conditioning",
-        "caption": "A point-cloud encoder combines three set-abstraction levels with embodiment-conditioned FiLM modules, skip connections and feature propagation to predict grasp affordances.",
-        "asset": "new_categories095/architecture/architecture_00046",
         "ext": ".png",
         "width": 1029,
         "height": 366,
         "shapes": 89,
-        "score": 0.9785529885630821,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00046.mp4",
-        "preview": "case-gallery/originals/architecture_00046.webp",
-        "source_group": "architecture",
-        "svg_source": "training_reference",
-        "provenance": {
-          "dataset": "arch2svg_paper_sol_20261121",
-          "archive": "/home/slurm/data/bmu_mm1/zhaoxin58/arch2svg_paper_sol_20261121/part-00000.tar",
-          "member": "part-00000-000000000045.json",
-          "uri": "bos://bmu-mm/qnt-data/zhaoxin/svg/photo_orig/conf_arch2_20261121/a542562218532d6fcb4869ad168a9895.png",
-          "image_sha256": "8de973fd6713283a080c2d7ba0f049073d772641eeb71960bd96346d0bf4e4a7"
-        }
+        "asset": "case-gallery/assets/4148ea22724a18a43bc4bbaf",
+        "preview": "case-gallery/assets/4148ea22724a18a43bc4bbaf-preview.webp",
+        "video": "case-gallery/assets/4148ea22724a18a43bc4bbaf.mp4"
       },
       {
         "title": "GPT-2 generator and discriminator with prefix branches",
-        "caption": "Shared, style and content prefix branches feed a GPT-2 generator, alongside expanded prefix-layer diagrams and a separate GPT-2 discriminator with projection and embedding layers.",
-        "asset": "new_categories095/architecture/architecture_00057",
         "ext": ".png",
         "width": 1098,
         "height": 381,
         "shapes": 187,
-        "score": 0.9505556099970148,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00057.mp4",
-        "preview": "case-gallery/originals/architecture_00057.webp",
-        "source_group": "architecture",
-        "svg_source": "training_reference",
-        "provenance": {
-          "dataset": "arch2svg_paper_sol_20261121",
-          "archive": "/home/slurm/data/bmu_mm1/zhaoxin58/arch2svg_paper_sol_20261121/part-00000.tar",
-          "member": "part-00000-000000000056.json",
-          "uri": "bos://bmu-mm/qnt-data/zhaoxin/svg/photo_orig/conf_arch_20261121/123429bd958a7f3873e31c18a83f8d82.png",
-          "image_sha256": "944ad516b32a28afda58b55d669c7c62882a46262763f94a6f0cc9a5d9d84017"
-        }
+        "asset": "case-gallery/assets/23f127b99bf0e087ced3d514",
+        "preview": "case-gallery/assets/23f127b99bf0e087ced3d514-preview.webp",
+        "video": "case-gallery/assets/23f127b99bf0e087ced3d514.mp4"
       },
       {
         "title": "Biological and chemical research figure · 01",
-        "caption": "Biological and chemical research figure, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/biology/biology_00028",
         "ext": ".jpg",
         "width": 753,
         "height": 378,
         "shapes": 80,
-        "score": 0.9732671103109674,
-        "video": "new_categories095/rendered/videos/biology/biology_00028.mp4",
-        "preview": "case-gallery/originals/biology_00028.webp",
-        "source_group": "biology"
+        "asset": "case-gallery/assets/40a8954aad19125870a9322b",
+        "preview": "case-gallery/assets/40a8954aad19125870a9322b-preview.webp",
+        "video": "case-gallery/assets/40a8954aad19125870a9322b.mp4"
       },
       {
         "title": "State and move-history network",
-        "caption": "State features and move history feed a concatenation module, fully connected layers and multiple softmax outputs.",
-        "asset": "new_categories095/architecture/architecture_00029",
         "ext": ".png",
         "width": 1030,
         "height": 544,
         "shapes": 76,
-        "score": 0.9770212872601783,
-        "video": "new_categories095/rendered/videos/architecture/architecture_00029.mp4",
-        "preview": "case-gallery/originals/architecture_00029.webp",
-        "source_group": "architecture"
+        "asset": "case-gallery/assets/581415cf138cccfadfdcd904",
+        "preview": "case-gallery/assets/581415cf138cccfadfdcd904-preview.webp",
+        "video": "case-gallery/assets/581415cf138cccfadfdcd904.mp4"
       }
     ]
   },
@@ -891,141 +657,96 @@
     "cases": [
       {
         "title": "Age groups around a circle",
-        "caption": "Six colored sectors divide a circle by age group, with labels outside the rim.",
-        "asset": "new_categories095/charts/charts_00010",
         "ext": ".png",
         "width": 800,
         "height": 557,
         "shapes": 45,
-        "score": 0.9959,
-        "source_group": "charts"
+        "asset": "case-gallery/assets/3ad0743f9f02f6728f3d4864"
       },
       {
         "title": "A ranking by region",
-        "caption": "Horizontal blue bars line up against regional labels along a common scale.",
-        "asset": "new_categories095/charts/charts_00001",
         "ext": ".png",
         "width": 800,
         "height": 956,
         "shapes": 100,
-        "score": 0.9908,
-        "source_group": "charts"
+        "asset": "case-gallery/assets/75f5d06f54d3bb650389b70c"
       },
       {
         "title": "Three country profiles",
-        "caption": "Three horizontal bars compare per-person alcohol consumption on the same scale.",
-        "asset": "new_categories095/charts/charts_00005",
         "ext": ".png",
         "width": 850,
         "height": 600,
         "shapes": 27,
-        "score": 0.9841,
-        "source_group": "charts"
+        "asset": "case-gallery/assets/059748140093a7f1b860b39d"
       },
       {
-        "asset": "add_case/prepared/chart1",
+        "title": "Net profit and growth",
         "ext": ".png",
         "width": 678,
         "height": 606,
         "shapes": 113,
-        "corr": 0.8698898783324549,
-        "mae": 0.03841524311140472,
-        "score": 0.9019830858271041,
-        "source_group": "add_case",
-        "svg_source": "user_supplied",
-        "title": "Net profit and growth",
-        "caption": "Financial chart comparing net profit bars with a year-over-year growth line.",
-        "preview": "case-gallery/originals/add_case_chart1.webp",
-        "video": "add_case/rendered/videos/chart1.mp4"
+        "asset": "case-gallery/assets/4b11f9f9011579b2beaa802b",
+        "preview": "case-gallery/assets/4b11f9f9011579b2beaa802b-preview.webp",
+        "video": "case-gallery/assets/4b11f9f9011579b2beaa802b.mp4"
       },
       {
-        "asset": "add_case/prepared/chart4",
+        "title": "Revenue and growth",
         "ext": ".png",
         "width": 710,
         "height": 524,
         "shapes": 78,
-        "corr": 0.8910917655220448,
-        "mae": 0.024806701435762295,
-        "score": 0.9205273020868123,
-        "source_group": "add_case",
-        "svg_source": "user_supplied",
-        "title": "Revenue and growth",
-        "caption": "Financial chart comparing revenue bars with a year-over-year growth line.",
-        "preview": "case-gallery/originals/add_case_chart4.webp",
-        "video": "add_case/rendered/videos/chart4.mp4"
+        "asset": "case-gallery/assets/010e8a685face982250f2065",
+        "preview": "case-gallery/assets/010e8a685face982250f2065-preview.webp",
+        "video": "case-gallery/assets/010e8a685face982250f2065.mp4"
       },
       {
         "title": "Mathematical figure · 01",
-        "caption": "Mathematical figure, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/geometry/geometry_00007",
         "ext": ".jpg",
         "width": 848,
         "height": 306,
         "shapes": 25,
-        "score": 0.971488434856848,
-        "video": "new_categories095/rendered/videos/geometry/geometry_00007.mp4",
-        "preview": "case-gallery/originals/geometry_00007.webp",
-        "source_group": "geometry"
+        "asset": "case-gallery/assets/19e595f424487e933753ee1d",
+        "preview": "case-gallery/assets/19e595f424487e933753ee1d-preview.webp",
+        "video": "case-gallery/assets/19e595f424487e933753ee1d.mp4"
       },
       {
         "title": "Two arrangements of unit cubes",
-        "caption": "A complete cuboid and an open stepped arrangement show contrasting 3D assemblies of unit cubes. Training-reference SVG.",
-        "asset": "new_categories095/geometry/geometry_00008",
         "ext": ".jpg",
         "width": 605,
         "height": 220,
         "shapes": 16,
-        "score": 0.9686932543772053,
-        "video": "new_categories095/rendered/videos/geometry/geometry_00008.mp4",
-        "preview": "case-gallery/originals/geometry_00008.webp",
-        "source_group": "geometry",
-        "svg_source": "training_reference"
+        "asset": "case-gallery/assets/8e62a6a40918565e253bd4b4",
+        "preview": "case-gallery/assets/8e62a6a40918565e253bd4b4-preview.webp",
+        "video": "case-gallery/assets/8e62a6a40918565e253bd4b4.mp4"
       },
       {
         "title": "Chemical structure · 01",
-        "caption": "Chemical structure, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/chemistry/chemistry_00002",
         "ext": ".png",
         "width": 1041,
         "height": 882,
         "shapes": 25,
-        "score": 0.9774517374936669,
-        "video": "new_categories095/rendered/videos/chemistry/chemistry_00002.mp4",
-        "preview": "case-gallery/originals/chemistry_00002.webp",
-        "source_group": "chemistry"
+        "asset": "case-gallery/assets/8f29fb2d7c1bc86ad75fcd42",
+        "preview": "case-gallery/assets/8f29fb2d7c1bc86ad75fcd42-preview.webp",
+        "video": "case-gallery/assets/8f29fb2d7c1bc86ad75fcd42.mp4"
       },
       {
         "title": "Chemical structure · 03",
-        "caption": "Chemical structure, reconstructed as a training-reference SVG.",
-        "asset": "new_categories095/chemistry/chemistry_00007",
         "ext": ".png",
         "width": 1302,
         "height": 858,
         "shapes": 37,
-        "score": 0.9769725751250254,
-        "video": "new_categories095/rendered/videos/chemistry/chemistry_00007.mp4",
-        "preview": "case-gallery/originals/chemistry_00007.webp",
-        "source_group": "chemistry"
+        "asset": "case-gallery/assets/19b91e6de685bbdb5e95a5f0",
+        "preview": "case-gallery/assets/19b91e6de685bbdb5e95a5f0-preview.webp",
+        "video": "case-gallery/assets/19b91e6de685bbdb5e95a5f0.mp4"
       },
       {
-        "asset": "new_categories095_pool/geometry/00029",
+        "title": "Octahedron inside a wireframe cube",
         "ext": ".jpg",
         "width": 543,
         "height": 426,
         "shapes": 22,
-        "score": 0.9705989712761683,
-        "source_group": "geometry",
-        "svg_source": "training_reference",
-        "provenance": {
-          "dataset": "benchmark/mathvision_fewshot_base",
-          "archive": "/home/slurm/data/bmu_mm1/zhaoxin58/benchmark/mathvision_fewshot_base/part-00000.tar",
-          "member": "part-00000-000000000028.json",
-          "uri": "bos://bmu-mm/qnt-data/zhaoxin/svg/mathvision_fewshot_base/input/evaluated/images/test/decoded_image/000312.jpg",
-          "image_sha256": "726b641f7de4fc1b22af8ae78315d098a7001d6871e76716e2826b1f022664fa"
-        },
-        "title": "Octahedron inside a wireframe cube",
-        "caption": "A shaded octahedron sits inside a wireframe cube, with six marked vertices, crossing construction lines and dashed hidden edges. Training-reference SVG.",
-        "video": "new_categories095_pool/geometry/rendered/videos/00029.mp4"
+        "asset": "case-gallery/assets/f853c208ff4d0c967576d59e",
+        "video": "case-gallery/assets/f853c208ff4d0c967576d59e.mp4"
       }
     ]
   },
@@ -1035,161 +756,113 @@
     "cases": [
       {
         "title": "Cylindrical tank",
-        "caption": "Side and end views align the curved tank, its supports and the fittings above it.",
-        "asset": "accepted095_verified/cad/cad_batch_cad2_920",
         "ext": ".png",
         "width": 2000,
         "height": 1413,
         "shapes": 271,
-        "score": 0.9902,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/6a547248066a586bb4b8fffa"
       },
       {
         "title": "Ring in three views",
-        "caption": "Concentric circles in the plan view correspond to the thin edge of a dark ring.",
-        "asset": "accepted095_verified/cad/cad_batch_cad3_2868",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 107,
-        "score": 0.976,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/8b5c68afc094318c20547456"
       },
       {
         "title": "Open cabinet frame",
-        "caption": "Colored outlines separate the posts and panels across the four views.",
-        "asset": "accepted095_verified/cad/cad_batch_cad3_1761",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 163,
-        "score": 0.9666,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/a949301df178b7b3174f5d86"
       },
       {
         "title": "The bored block",
-        "caption": "A circular opening passes through the face of the magenta block.",
-        "asset": "accepted095_verified/cad/cad_cad_597",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 128,
-        "score": 0.9642,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/664a0cbccf1f1ea7569de2e3"
       },
       {
         "title": "An open housing",
-        "caption": "A green perspective view shows how the cutouts in the orthographic views meet.",
-        "asset": "accepted095_verified/cad/cad_batch_cad2_1038",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 371,
-        "score": 0.9582,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/1a117cfc874d21ebb25d8981"
       },
       {
         "title": "Stepped base",
-        "caption": "Concentric raised sections sit above a square base in a single outline drawing.",
-        "asset": "accepted095_verified/cad/cad_extra_0335",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 55,
-        "score": 0.9557,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/f5f82268976061db67809bc2"
       },
       {
         "title": "Red adjustment post",
-        "caption": "A small red solid accompanies its circular and rectangular projections.",
-        "asset": "accepted095_verified/cad/cad_batch_cad2_1571",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 60,
-        "score": 0.9634,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/ab9136d19c5332ece372afed"
       },
       {
         "title": "Flanged bushing",
-        "caption": "A flanged cylindrical part sits beside its end view and cross section.",
-        "asset": "accepted095_verified/cad/cad_batch_cad3_2289",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 117,
-        "score": 0.9525,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/d0bdcfc3b5dcf85b93d69655"
       },
       {
         "title": "Long side elevation",
-        "caption": "A dimension line follows the full span of a shallow mechanical profile.",
-        "asset": "accepted095_verified/cad/cad_extra_1171",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 169,
-        "score": 0.9605,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/dfc6992f3d49895e688dc8fa"
       },
       {
         "title": "Bent bracket",
-        "caption": "The teal perspective drawing makes the bend in the dimensioned views visible.",
-        "asset": "accepted095_verified/cad/cad_batch_cad2_1611",
         "ext": ".png",
         "width": 2000,
         "height": 1415,
         "shapes": 127,
-        "score": 0.9551,
-        "source_group": "cad"
+        "asset": "case-gallery/assets/212c653c6a7381b001e5b0c6"
       },
       {
-        "asset": "add_case/prepared/cad1",
+        "title": "Gearbox assembly",
         "ext": ".png",
         "width": 627,
         "height": 841,
         "shapes": 266,
-        "corr": 0.5291318525615679,
-        "mae": 0.06049567951875574,
-        "score": 0.6727622163334546,
-        "source_group": "add_case",
-        "svg_source": "user_supplied",
-        "title": "Gearbox assembly",
-        "caption": "Sectioned gearbox assembly with dimension lines and numbered components.",
-        "preview": "case-gallery/originals/add_case_cad1.webp",
-        "video": "add_case/rendered/videos/cad1.mp4"
+        "asset": "case-gallery/assets/9f7b1ddce2b03f29af1b5dfd",
+        "preview": "case-gallery/assets/9f7b1ddce2b03f29af1b5dfd-preview.webp",
+        "video": "case-gallery/assets/9f7b1ddce2b03f29af1b5dfd.mp4"
       },
       {
-        "asset": "add_case/prepared/cad2",
+        "title": "Hub dimensions",
         "ext": ".png",
         "width": 480,
         "height": 307,
         "shapes": 26,
-        "corr": 0.7211035622955689,
-        "mae": 0.01957856720569087,
-        "score": 0.811864816970128,
-        "source_group": "add_case",
-        "svg_source": "user_supplied",
-        "title": "Hub dimensions",
-        "caption": "Sectioned hub showing depth, length, and inside and outside diameters.",
-        "preview": "case-gallery/originals/add_case_cad2.webp",
-        "video": "add_case/rendered/videos/cad2.mp4"
+        "asset": "case-gallery/assets/9814b04dbf92dbf50d39bf3e",
+        "preview": "case-gallery/assets/9814b04dbf92dbf50d39bf3e-preview.webp",
+        "video": "case-gallery/assets/9814b04dbf92dbf50d39bf3e.mp4"
       },
       {
-        "asset": "add_case/prepared/cad3",
+        "title": "Three-bedroom floor plan",
         "ext": ".jpg",
         "width": 931,
         "height": 1397,
         "shapes": 169,
-        "corr": 0.9233881146304255,
-        "mae": 0.03888865826176662,
-        "score": 0.9365912441181583,
-        "source_group": "add_case",
-        "svg_source": "user_supplied",
-        "title": "Three-bedroom floor plan",
-        "caption": "Furnished apartment floor plan with three bedrooms, balconies, and room areas.",
-        "preview": "case-gallery/originals/add_case_cad3.webp",
-        "video": "add_case/rendered/videos/cad3.mp4"
+        "asset": "case-gallery/assets/3a2592c394ffcac283b14874",
+        "preview": "case-gallery/assets/3a2592c394ffcac283b14874-preview.webp",
+        "video": "case-gallery/assets/3a2592c394ffcac283b14874.mp4"
       }
     ]
   }
